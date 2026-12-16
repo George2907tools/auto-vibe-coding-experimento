@@ -1,0 +1,62 @@
+$ node --test tests/efectos.test.js   (antes de corregir BUG-014: escena sin efectos)
+✖ BUG-014: un golpe dibuja la chispa entre los dos luchadores (34.3577ms)
+✖ BUG-014: bloquear dibuja el destello de bloqueo (23.6509ms)
+✖ BUG-014: aterrizar levanta polvo, que se apaga solo y se limpia al reiniciar (15.2472ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 0
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 351.0445
+
+✖ failing tests:
+
+test at tests\efectos.test.js:64:1
+✖ BUG-014: un golpe dibuja la chispa entre los dos luchadores (34.3577ms)
+  AssertionError [ERR_ASSERTION]: sin chispa
+      at TestContext.<anonymous> (file:///<CARPETA_EXPERIMENTO>/trabajador/tests/efectos.test.js:70:10)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\efectos.test.js:78:1
+✖ BUG-014: bloquear dibuja el destello de bloqueo (23.6509ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(efectosDibujados(pelea).some((e) => e.fila === FILA.bloqueo))
+  
+      at TestContext.<anonymous> (file:///<CARPETA_EXPERIMENTO>/trabajador/tests/efectos.test.js:82:10)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\efectos.test.js:86:1
+✖ BUG-014: aterrizar levanta polvo, que se apaga solo y se limpia al reiniciar (15.2472ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(efectosDibujados(pelea).some((e) => e.fila === FILA.polvo))
+  
+      at TestContext.<anonymous> (file:///<CARPETA_EXPERIMENTO>/trabajador/tests/efectos.test.js:90:10)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

@@ -1,0 +1,29 @@
+test_1_cada_ataque_conecta (test_combate.PruebaCombate.test_1_cada_ataque_conecta) ... ok
+test_2_bloqueo_correcto_e_incorrecto (test_combate.PruebaCombate.test_2_bloqueo_correcto_e_incorrecto) ... ok
+test_1_los_16_especiales_j1 (test_especiales.PruebaEspeciales.test_1_los_16_especiales_j1) ... ok
+test_2_especiales_j2 (test_especiales.PruebaEspeciales.test_2_especiales_j2) ... ok
+test_3_energia_ganada_peleando (test_especiales.PruebaEspeciales.test_3_energia_ganada_peleando) ... ok
+test_4_combo_de_3 (test_especiales.PruebaEspeciales.test_4_combo_de_3) ... ok
+test_bug_006_espera_los_cuadros_aunque_tarden_en_llegar (test_humo.PruebaHumo.test_bug_006_espera_los_cuadros_aunque_tarden_en_llegar) ... ok
+test_detecta_canvas_sin_dibujo (test_humo.PruebaHumo.test_detecta_canvas_sin_dibujo) ... ok
+test_detecta_console_error (test_humo.PruebaHumo.test_detecta_console_error) ... ok
+test_detecta_excepcion_no_capturada (test_humo.PruebaHumo.test_detecta_excepcion_no_capturada) ... ok
+test_detecta_peticion_fallida (test_humo.PruebaHumo.test_detecta_peticion_fallida) ... ok
+test_detecta_recurso_404 (test_humo.PruebaHumo.test_detecta_recurso_404) ... ok
+test_inicio_dibuja_sin_errores (test_humo.PruebaHumo.test_inicio_dibuja_sin_errores) ... ok
+test_1_parametro (test_ia.PruebaIA.test_1_parametro) ... ok
+test_2_reproducible_al_reiniciar (test_ia.PruebaIA.test_2_reproducible_al_reiniciar) ... ok
+test_3_conductas_en_los_3_niveles (test_ia.PruebaIA.test_3_conductas_en_los_3_niveles) ... ok
+test_4_dificil_bloquea_un_ataque_del_teclado (test_ia.PruebaIA.test_4_dificil_bloquea_un_ataque_del_teclado) ... ok
+test_5_pelea_completa (test_ia.PruebaIA.test_5_pelea_completa) ... ok
+test_1_caminar_saltar_agacharse (test_movimiento.PruebaMovimiento.test_1_caminar_saltar_agacharse) ... ok
+test_2_voltear_saltando_por_encima (test_movimiento.PruebaMovimiento.test_2_voltear_saltando_por_encima) ... ok
+test_3_bordes_camara_y_separacion (test_movimiento.PruebaMovimiento.test_3_bordes_camara_y_separacion) ... ok
+test_4_reasignar_tecla_y_recargar (test_movimiento.PruebaMovimiento.test_4_reasignar_tecla_y_recargar) ... ok
+test_5_identificadores_invalidos (test_movimiento.PruebaMovimiento.test_5_identificadores_invalidos) ... ok
+test_pelea_completa (test_rounds.PruebaRounds.test_pelea_completa) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 221.131s
+
+OK

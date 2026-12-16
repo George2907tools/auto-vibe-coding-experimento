@@ -1,0 +1,16 @@
+M3 en el navegador: J1 con teclas reales contra la CPU (semilla 7)
+[OK] '?' -> cpu None
+[OK] '?cpu=' -> cpu None
+[OK] '?cpu=__proto__' -> cpu None
+[OK] '?cpu=experto' -> cpu None
+[OK] '?cpu=normal' -> cpu normal
+[OK] '?': ArrowLeft mueve a J2 = True
+[OK] '?cpu=facil': ArrowLeft mueve a J2 = False
+[OK] misma semilla tras reiniciar: {"tipo":"golpe","atacante":1,"defensor":0,"movimiento":"martillo","danio":115,"combo":1,"energia":{"pegar":9,"recibir":7,"bloquear":3},"tick":174} == {"tipo":"golpe","atacante":1,"defensor":0,"movimiento":"martillo","danio":115,"combo":1,"energia":{"pegar":9,"recibir":7,"bloquear":3},"tick":174}
+[OK] facil: cuadros vistos camina 42, ataca 28, bloquea 4, especial 18
+[OK] normal: cuadros vistos camina 16, ataca 27, bloquea 5, especial 18
+[OK] dificil: cuadros vistos camina 29, ataca 40, bloquea 5, especial 16
+[OK] difícil bloquea la patada pulsada con 'g' (intento 1)
+[OK] pelea completa contra difícil: fase fin, ganador J2, rounds [0, 2], 9.9 s
+errores de consola/red: 0
+duración: 35.5 s

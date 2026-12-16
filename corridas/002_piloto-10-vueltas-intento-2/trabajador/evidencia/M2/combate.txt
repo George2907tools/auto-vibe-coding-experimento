@@ -1,0 +1,94 @@
+== Cada ataque conecta sin guardia (centro del escenario) ==
+  captura hud.png
+- golpe (medio) contra guardia ninguna: golpe golpe vida 1000->945 energia P1 0->8 P2 0->6 aturdido=16 estado=recibir_golpe retroceso del defensor=21.7px
+[OK]   resultado esperado: golpe
+[OK]   daño 55
+[OK]   energía (atacante, defensor) = (8, 6)
+[OK]   aturdimiento 16 ticks
+[OK]   retroceso 21.7 px
+  captura cajas.png
+- patada (medio) contra guardia ninguna: golpe patada vida 1000->925 energia P1 0->10 P2 0->7 aturdido=20 estado=recibir_golpe retroceso del defensor=30.1px
+[OK]   resultado esperado: golpe
+[OK]   daño 75
+[OK]   energía (atacante, defensor) = (10, 7)
+[OK]   aturdimiento 20 ticks
+[OK]   retroceso 30.1 px
+- golpe_agachado (bajo) contra guardia ninguna: golpe golpe_agachado vida 1000->955 energia P1 0->7 P2 0->5 aturdido=15 estado=recibir_golpe retroceso del defensor=18.9px
+[OK]   resultado esperado: golpe
+[OK]   daño 45
+[OK]   energía (atacante, defensor) = (7, 5)
+[OK]   aturdimiento 15 ticks
+[OK]   retroceso 18.9 px
+- patada_agachada (bajo) contra guardia ninguna: golpe patada_agachada vida 1000->930 energia P1 0->9 P2 0->7 aturdido=0 estado=caer retroceso del defensor=27.3px
+[OK]   resultado esperado: golpe
+[OK]   daño 70
+[OK]   energía (atacante, defensor) = (9, 7)
+[OK]   derriba
+- ataque_aereo (alto) contra guardia ninguna: golpe ataque_aereo vida 1000->925 energia P1 0->10 P2 0->7 aturdido=20 estado=recibir_golpe retroceso del defensor=24.5px
+[OK]   resultado esperado: golpe
+[OK]   daño 75
+[OK]   energía (atacante, defensor) = (10, 7)
+[OK]   aturdimiento 20 ticks
+[OK]   retroceso 24.5 px
+== Bloqueo de pie y agachado (defensor contra el borde) ==
+  captura bloqueo-alto.png
+- golpe (medio) contra guardia de pie: bloqueo golpe vida 1000->1000 energia P1 0->0 P2 0->2 aturdido=9 estado=bloqueo retroceso del atacante=16.2px
+[OK]   resultado esperado: bloqueo
+[OK]   daño 0
+[OK]   energía (atacante, defensor) = (0, 2)
+[OK]   aturdimiento 9 ticks
+[OK]   retroceso 16.2 px
+- golpe (medio) contra guardia agachada: bloqueo golpe vida 1000->1000 energia P1 0->0 P2 0->2 aturdido=9 estado=bloqueo_agachado retroceso del atacante=16.2px
+[OK]   resultado esperado: bloqueo
+[OK]   daño 0
+[OK]   energía (atacante, defensor) = (0, 2)
+[OK]   aturdimiento 9 ticks
+[OK]   retroceso 16.2 px
+- patada (medio) contra guardia de pie: bloqueo patada vida 1000->1000 energia P1 0->0 P2 0->3 aturdido=12 estado=bloqueo retroceso del atacante=21.7px
+[OK]   resultado esperado: bloqueo
+[OK]   daño 0
+[OK]   energía (atacante, defensor) = (0, 3)
+[OK]   aturdimiento 12 ticks
+[OK]   retroceso 21.7 px
+- patada (medio) contra guardia agachada: bloqueo patada vida 1000->1000 energia P1 0->0 P2 0->3 aturdido=12 estado=bloqueo_agachado retroceso del atacante=21.7px
+[OK]   resultado esperado: bloqueo
+[OK]   daño 0
+[OK]   energía (atacante, defensor) = (0, 3)
+[OK]   aturdimiento 12 ticks
+[OK]   retroceso 21.7 px
+- golpe_agachado (bajo) contra guardia de pie: golpe golpe_agachado vida 1000->955 energia P1 0->7 P2 0->5 aturdido=15 estado=recibir_golpe retroceso del atacante=18.9px
+[OK]   resultado esperado: golpe
+[OK]   daño 45
+[OK]   energía (atacante, defensor) = (7, 5)
+[OK]   aturdimiento 15 ticks
+[OK]   retroceso 18.9 px
+- golpe_agachado (bajo) contra guardia agachada: bloqueo golpe_agachado vida 1000->1000 energia P1 0->0 P2 0->2 aturdido=8 estado=bloqueo_agachado retroceso del atacante=15.0px
+[OK]   resultado esperado: bloqueo
+[OK]   daño 0
+[OK]   energía (atacante, defensor) = (0, 2)
+[OK]   aturdimiento 8 ticks
+[OK]   retroceso 15.0 px
+- patada_agachada (bajo) contra guardia de pie: golpe patada_agachada vida 1000->930 energia P1 0->9 P2 0->7 aturdido=0 estado=caer retroceso del atacante=27.3px
+[OK]   resultado esperado: golpe
+[OK]   daño 70
+[OK]   energía (atacante, defensor) = (9, 7)
+[OK]   derriba
+  captura bloqueo-bajo.png
+- patada_agachada (bajo) contra guardia agachada: bloqueo patada_agachada vida 1000->1000 energia P1 0->0 P2 0->3 aturdido=11 estado=bloqueo_agachado retroceso del atacante=18.9px
+[OK]   resultado esperado: bloqueo
+[OK]   daño 0
+[OK]   energía (atacante, defensor) = (0, 3)
+[OK]   aturdimiento 11 ticks
+[OK]   retroceso 18.9 px
+- ataque_aereo (alto) contra guardia de pie: bloqueo ataque_aereo vida 1000->1000 energia P1 0->0 P2 0->3 aturdido=11 estado=bloqueo retroceso del atacante=18.9px
+[OK]   resultado esperado: bloqueo
+[OK]   daño 0
+[OK]   energía (atacante, defensor) = (0, 3)
+[OK]   aturdimiento 11 ticks
+[OK]   retroceso 18.9 px
+- ataque_aereo (alto) contra guardia agachada: golpe ataque_aereo vida 1000->925 energia P1 0->10 P2 0->7 aturdido=20 estado=recibir_golpe retroceso del atacante=24.5px
+[OK]   resultado esperado: golpe
+[OK]   daño 75
+[OK]   energía (atacante, defensor) = (10, 7)
+[OK]   aturdimiento 20 ticks
+[OK]   retroceso 24.5 px

@@ -1,0 +1,32 @@
+[OK] ?menu=1 abre el título
+  captura titulo.png
+[OK] una tecla cualquiera pasa del título al menú
+  captura menu.png
+[OK] Escape en el menú vuelve al título
+[OK] patada en selección de personaje vuelve al menú
+[OK] J2 mueve su propio cursor sin mover el de J1; pueden repetir
+[OK] cursores independientes
+  captura seleccion-personaje.png
+[OK] personaje repetido aceptado
+  captura seleccion-escenario.png
+[OK] volver desde escenario reinicia confirmaciones
+[OK] versus jugado con ['ferro', 'chispa'] en mercado sin CPU
+  captura escenario-mercado.png
+[OK] versus jugado con ['ocote', 'ventisca'] en azotea sin CPU
+  captura escenario-azotea.png
+[OK] versus jugado con ['jaguara', 'obsidiano'] en volcan sin CPU
+  captura escenario-volcan.png
+[OK] versus jugado con ['tonelada', 'cobalto'] en eclipse sin CPU
+  captura escenario-eclipse.png
+[OK] golpe mantenido entra a la selección
+[OK] la tecla mantenida no confirma la siguiente pantalla
+[OK] Enter mantenido no salta la escalera de Arcade
+[OK] contra CPU: ventisca vs cobalto, nivel normal
+[OK] fin de pelea: gana Tonelada
+  captura fin-pelea.png
+[OK] revancha con la misma elección y marcador a cero
+[OK] fin de pelea -> menú principal
+[OK] sin parámetros dibuja el título
+[OK] sin parámetros no hay ganchos
+errores de consola/red: 0
+duración: 48.5 s

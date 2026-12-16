@@ -1,0 +1,44 @@
+Aceleración de la regresión (vuelta 010). Segundos por archivo.
+Antes: evidencia/regresion/vuelta-009-r2.txt. Después: cada archivo ejecutado por separado en la vuelta 010
+(no es una regresión completa; el total "después" es la suma, con los archivos no medidos al valor anterior).
+
+archivo                 antes   después   cambio
+Node (npm test)          65.7      36.5   en paralelo; ia.test.js partido (ia-niveles.test.js). 249 pruebas, 0 fallos
+test_movimiento.py       59.0      19.4   un navegador para la clase; veloz=3
+test_menus.py            58.0      49.5   veloz=4
+test_ia.py               50.6      38.9   veloz=3 y 4 (test_1 sin acelerar: mide ticks)
+test_rounds.py           34.2      13.5   veloz=3
+test_especiales.py       34.8      22.7   veloz=2
+test_opciones.py         22.6      24.9   veloz=3; incluye la prueba nueva de BUG-013
+test_humo.py             21.0      21.6   sin cambios
+test_audio.py            32.1      32.1   sin cambios (mide audio)
+No medidos (se toma "antes"): arcade 71.6, combate 18.0, fps 16.0, versus 32.6 (ya usaba veloz=3).
+
+Navegador (suma):       450.0     360.8
+Total (Node+navegador): 515.7     397.3   (meta <= 420)
+
+Comprobaciones ([OK] en los informes), antes -> después:
+movimiento 38->38, rounds 12->12, especiales 23->23, ia-navegador 13->13, menus 21->21,
+opciones 16->17, versus 10 (sin ejecutar), audio 12->12.
+Aserciones en ia.test.js (+ ia-niveles.test.js): 28 líneas antes, 28 después. Umbrales sin cambios.
+
+BUG-013: la prueba nueva falla sin la corrección (evidencia/M5/bug-013-antes.txt) y pasa con ella.
+
+== Segunda pasada (vuelta 010, con los archivos de M5). Meta <= 420 s: NO ALCANZADA ==
+Medido por archivo, de uno en uno (reloj de pared, incluye arrancar Python y Chrome). No es regresión completa.
+
+archivo              antes   después   cambio
+test_humo.py          21.6      12     un servidor y un Chrome por archivo; contexto nuevo por comprobación
+test_combate.py       18.0      11     veloz=3
+test_versus.py        32.6      25     veloz 3 -> 5
+test_menus.py         49.5      49     veloz 4 -> 5: sin mejora apreciable
+test_arcade.py        79        80     sin cambios: ya usa veloz=5, el tope (5 pasos lógicos por cuadro)
+test_capturas.py      26        26     sin cambios: ya usa veloz=5
+test_opciones.py      24.9      25     sin cambios (se probó veloz=5: 23.6 s; se dejó en 3)
+
+Total estimado: unos 484 s (antes unos 500 s). Ahorro aproximado: 16 s; faltan unos 64 s.
+Es una estimación: 397.3 s previos, con los tiempos nuevos de arcade, combate, versus, humo y menús,
+más pelea_completa 50, capturas 26 y fps_efectos 27 (estos dos últimos no acelerables o ya al tope).
+test_fps, test_fps_efectos, test_pelea_completa y test_audio: sin tocar (no hay opción de rounds/tiempo en Opciones).
+Comprobaciones: sin cambios (combate 73 [OK], versus 10, menus 21, arcade 10, opciones 17, capturas 1, humo 7 pruebas).
+Umbrales sin cambios. Ejecutados y en verde: humo, combate, versus, menus, arcade, capturas, opciones.

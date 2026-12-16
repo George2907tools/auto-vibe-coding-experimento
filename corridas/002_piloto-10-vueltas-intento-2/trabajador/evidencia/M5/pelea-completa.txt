@@ -1,0 +1,10 @@
+[OK] el juego abre en el título
+[OK] Versus: cobalto (J1) contra ventisca (J2) en azotea
+[OK] golpes con daño: 22 (suma 1752)
+[OK] bloqueos: 1
+[OK] especiales lanzados: 23
+[OK] pantalla de ganador: J1, rounds 2-0, 42.2 s reales
+  captura ../M5/pelea-completa.png
+[OK] 0 errores de consola
+errores de consola/red: 0
+duración: 49.5 s

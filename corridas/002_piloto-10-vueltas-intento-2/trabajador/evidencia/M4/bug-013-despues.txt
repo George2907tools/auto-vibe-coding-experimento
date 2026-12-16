@@ -1,0 +1,8 @@
+test_1_pausa (test_opciones.PruebaOpciones.test_1_pausa) ... ok
+test_2_reasignar_y_jugar (test_opciones.PruebaOpciones.test_2_reasignar_y_jugar) ... ok
+test_3_persistencia_y_datos_invalidos (test_opciones.PruebaOpciones.test_3_persistencia_y_datos_invalidos) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 22.471s
+
+OK

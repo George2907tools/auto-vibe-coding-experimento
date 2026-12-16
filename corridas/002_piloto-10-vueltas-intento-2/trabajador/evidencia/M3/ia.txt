@@ -1,0 +1,20 @@
+INFORME DE LA IA (generado por tests/ia.test.js)
+
+ACCIONES (IA contra el mismo nivel; 8 personajes x 2 lados; semillas 100-107 y 200-207)
+  facil: camina 817, ataca 362, bloquea 21, especiales 74 (2.7 por minuto de combate), golpes encadenados en combo 63
+  normal: camina 711, ataca 423, bloquea 106, especiales 193 (10.4 por minuto de combate), golpes encadenados en combo 191
+  dificil: camina 737, ataca 414, bloquea 106, especiales 171 (11.6 por minuto de combate), golpes encadenados en combo 207
+
+DEFENSA (bloqueado o evitado / ataques que HABRÍAN conectado; semillas 1000-2799 y, como comprobación aparte, 50000-51799; lado alterno)
+  Ataques: golpe, patada, golpe y patada agachados, aéreo y especiales (salvo la postura de contraataque).
+  El umbral se mide SOLO con arranque >= 6 ticks. Los rápidos (< 6) se informan sin umbral.
+  [1000] facil (retardo 16 ticks): arranque >= 6: 12.8 % (95/741); rápidos (sin umbral): 12.7 % (48/378)
+  [1000] normal (retardo 6 ticks): arranque >= 6: 43.3 % (236/545); rápidos (sin umbral): 10.1 % (22/218)
+  [1000] dificil (retardo 6 ticks): arranque >= 6: 56.4 % (310/550); rápidos (sin umbral): 4.5 % (12/266)
+  [50000] facil (retardo 16 ticks): arranque >= 6: 14.3 % (105/735); rápidos (sin umbral): 13.6 % (50/369)
+  [50000] normal (retardo 6 ticks): arranque >= 6: 43.8 % (229/523); rápidos (sin umbral): 7.4 % (18/242)
+  [50000] dificil (retardo 6 ticks): arranque >= 6: 57.5 % (310/539); rápidos (sin umbral): 5.1 % (13/256)
+
+CONTROL (difícil, patada de Tonelada (arranque 9) a corta distancia, semillas 1-40): con ataque se cubre en 37/40; sin ataque, 0/40. No cambia ninguna decisión antes de cumplirse el retardo.
+
+ROBUSTEZ: 24 peleas completas (semillas 900-923) terminadas, sin estados inválidos.

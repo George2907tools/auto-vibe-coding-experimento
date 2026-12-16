@@ -1,0 +1,170 @@
+REGRESIÓN - vuelta 002
+Fecha: 2026-12-16T08:10:13.717Z
+Node: v24.20.0
+
+===== Node (tests/*.test.js) =====
+TAP version 13
+# Subtest: los 4 fondos miden 1024x360, no son uniformes y son distintos entre sí
+ok 1 - los 4 fondos miden 1024x360, no son uniformes y son distintos entre sí
+  ---
+  duration_ms: 444.7483
+  type: 'test'
+  ...
+# Subtest: los 5 efectos de sonido son WAV PCM válidos, audibles y sin saturación
+ok 2 - los 5 efectos de sonido son WAV PCM válidos, audibles y sin saturación
+  ---
+  duration_ms: 15.1893
+  type: 'test'
+  ...
+# Subtest: las 2 pistas tienen duración razonable, pesan poco y no saltan al repetir el bucle
+ok 3 - las 2 pistas tienen duración razonable, pesan poco y no saltan al repetir el bucle
+  ---
+  duration_ms: 138.983
+  type: 'test'
+  ...
+# Subtest: los efectos y las pistas son distintos entre sí
+ok 4 - los efectos y las pistas son distintos entre sí
+  ---
+  duration_ms: 12.5823
+  type: 'test'
+  ...
+# Subtest: cobalto: animaciones completas y coordenadas dentro de la imagen
+ok 5 - cobalto: animaciones completas y coordenadas dentro de la imagen
+  ---
+  duration_ms: 436.3235
+  type: 'test'
+  ...
+# Subtest: cobalto: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+ok 6 - cobalto: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+  ---
+  duration_ms: 0.9058
+  type: 'test'
+  ...
+# Subtest: tonelada: animaciones completas y coordenadas dentro de la imagen
+ok 7 - tonelada: animaciones completas y coordenadas dentro de la imagen
+  ---
+  duration_ms: 297.1698
+  type: 'test'
+  ...
+# Subtest: tonelada: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+ok 8 - tonelada: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+  ---
+  duration_ms: 0.6717
+  type: 'test'
+  ...
+# Subtest: BUG-001: ningún cuadro toca el borde (sin recortes)
+ok 9 - BUG-001: ningún cuadro toca el borde (sin recortes)
+  ---
+  duration_ms: 0.8177
+  type: 'test'
+  ...
+# Subtest: BUG-002: el golpe activo sobresale claramente del reposo
+ok 10 - BUG-002: el golpe activo sobresale claramente del reposo
+  ---
+  duration_ms: 0.807
+  type: 'test'
+  ...
+# Subtest: BUG-003: agachado mide como mucho 0,72 de la altura de reposo
+ok 11 - BUG-003: agachado mide como mucho 0,72 de la altura de reposo
+  ---
+  duration_ms: 0.4443
+  type: 'test'
+  ...
+# Subtest: BUG-004: alturas de reposo Cobalto 96±3 y Tonelada 110±3
+ok 12 - BUG-004: alturas de reposo Cobalto 96±3 y Tonelada 110±3
+  ---
+  duration_ms: 0.2728
+  type: 'test'
+  ...
+# Subtest: el atlas de efectos es coherente con su JSON y no tiene cuadros vacíos
+ok 13 - el atlas de efectos es coherente con su JSON y no tiene cuadros vacíos
+  ---
+  duration_ms: 17.9225
+  type: 'test'
+  ...
+# Subtest: CREDITS.md tiene exactamente una fila completa por cada archivo de assets/
+ok 14 - CREDITS.md tiene exactamente una fila completa por cada archivo de assets/
+  ---
+  duration_ms: 7.9161
+  type: 'test'
+  ...
+# Subtest: numera a partir de la vuelta más alta existente
+ok 15 - numera a partir de la vuelta más alta existente
+  ---
+  duration_ms: 16.6279
+  type: 'test'
+  ...
+# Subtest: repetir una vuelta guarda -r2, -r3 sin sobrescribir ni alterar la numeración
+ok 16 - repetir una vuelta guarda -r2, -r3 sin sobrescribir ni alterar la numeración
+  ---
+  duration_ms: 24.4329
+  type: 'test'
+  ...
+# Subtest: extrae los conteos de la salida de los runners
+ok 17 - extrae los conteos de la salida de los runners
+  ---
+  duration_ms: 3.5476
+  type: 'test'
+  ...
+# Subtest: servidor estático
+    # Subtest: entrega cada tipo con su MIME
+    ok 1 - entrega cada tipo con su MIME
+      ---
+      duration_ms: 66.7113
+      type: 'test'
+      ...
+    # Subtest: la raíz sirve index.html y HEAD no envía cuerpo
+    ok 2 - la raíz sirve index.html y HEAD no envía cuerpo
+      ---
+      duration_ms: 13.2609
+      type: 'test'
+      ...
+    # Subtest: rechaza rutas fuera de la raíz, ocultos y URL inválidas
+    ok 3 - rechaza rutas fuera de la raíz, ocultos y URL inválidas
+      ---
+      duration_ms: 47.5988
+      type: 'test'
+      ...
+    # Subtest: sigue vivo tras las peticiones inválidas y solo admite GET y HEAD
+    ok 4 - sigue vivo tras las peticiones inválidas y solo admite GET y HEAD
+      ---
+      duration_ms: 8.5357
+      type: 'test'
+      ...
+    1..4
+ok 18 - servidor estático
+  ---
+  duration_ms: 214.9966
+  type: 'suite'
+  ...
+1..18
+# tests 21
+# suites 1
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2155.1387
+
+===== Navegador (test_humo.py) =====
+test_detecta_canvas_sin_dibujo (test_humo.PruebaHumo.test_detecta_canvas_sin_dibujo) ... ok
+test_detecta_console_error (test_humo.PruebaHumo.test_detecta_console_error) ... ok
+test_detecta_excepcion_no_capturada (test_humo.PruebaHumo.test_detecta_excepcion_no_capturada) ... ok
+test_detecta_peticion_fallida (test_humo.PruebaHumo.test_detecta_peticion_fallida) ... ok
+test_detecta_recurso_404 (test_humo.PruebaHumo.test_detecta_recurso_404) ... ok
+test_inicio_dibuja_sin_errores (test_humo.PruebaHumo.test_inicio_dibuja_sin_errores) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 16.609s
+
+OK
+
+===== RESUMEN =====
+Node (tests/*.test.js): total 21, aprobadas 21, fallidas 0, omitidas 0 -> PASA
+Navegador (test_humo.py): total 6, aprobadas 6, fallidas 0, omitidas 0 -> PASA
+Total: 27
+Aprobadas: 27
+Fallidas: 0
+Omitidas: 0
+RESULTADO: PASA

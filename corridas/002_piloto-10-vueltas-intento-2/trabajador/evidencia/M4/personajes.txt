@@ -1,0 +1,39 @@
+Cobalto (cobalto)
+  Estilo: Lucha de plancha, equilibrado
+  Estadísticas: vida 1000, danio 1, defensa 1, energia 1, velocidad 2.4, salto 9.5
+  Frase: "La lona no miente: hoy fue mía."
+
+Ventisca (ventisca)
+  Estilo: Patadas de remolino, rápida
+  Estadísticas: vida 880, danio 0.9, defensa 0.95, energia 1.1, velocidad 3.2, salto 10.5
+  Frase: "¿Me viste? Yo tampoco."
+
+Tonelada (tonelada)
+  Estilo: Fuerza bruta, lento
+  Estadísticas: vida 1150, danio 1.25, defensa 1.15, energia 0.9, velocidad 1.6, salto 8
+  Frase: "Pesado no es lo mismo que lento... bueno, sí."
+
+Chispa (chispa)
+  Estilo: Zonas eléctricas, inventora
+  Estadísticas: vida 920, danio 0.95, defensa 0.95, energia 1.2, velocidad 2.2, salto 9
+  Frase: "Prueba superada. Anoto tus datos."
+
+Maestro Ocote (ocote)
+  Estilo: Grulla vieja, técnico y evasivo
+  Estadísticas: vida 900, danio 1.05, defensa 0.9, energia 1, velocidad 2, salto 11
+  Frase: "Joven, primero aprende a caer."
+
+Jaguara (jaguara)
+  Estilo: Garras acrobáticas, presión
+  Estadísticas: vida 940, danio 1, defensa 0.95, energia 1.05, velocidad 2.9, salto 10
+  Frase: "Siete vidas y no gasté ninguna."
+
+Ferro (ferro)
+  Estilo: Boxeo de acero
+  Estadísticas: vida 1050, danio 1.15, defensa 1.05, energia 0.95, velocidad 2, salto 8.5
+  Frase: "Acero frío, guantes calientes."
+
+Obsidiano (obsidiano)
+  Estilo: Dominio del eclipse
+  Estadísticas: vida 1200, danio 1.2, defensa 1.1, energia 1.1, velocidad 2.3, salto 9.5
+  Frase: "Toda luz termina en mi sombra."

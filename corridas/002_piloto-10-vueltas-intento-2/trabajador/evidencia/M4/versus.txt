@@ -1,0 +1,15 @@
+[OK] J1 elige cobalto y J2 jaguara; versus sin CPU
+[OK] J1 golpea a J2 con sus teclas
+[OK] J2 bloquea a J1 manteniendo atrás
+[OK] J2 golpea a J1 con sus teclas
+[OK] J1 bloquea a J2 manteniendo atrás
+  captura versus.png
+[OK] gana J1 (Cobalto), rounds [2, 0], frase: "La lona no miente: hoy fue mía."
+  captura victoria.png
+[OK] revancha: marcador a cero
+[OK] gana J2 (Jaguara), rounds [0, 2], frase: "Siete vidas y no gasté ninguna."
+[OK] fin de pelea -> menú principal
+[OK] espejo: J2 usa la paleta 'alt'
+  captura espejo.png
+errores de consola/red: 0
+duración: 24.2 s

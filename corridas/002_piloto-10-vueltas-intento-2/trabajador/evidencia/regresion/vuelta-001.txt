@@ -1,0 +1,86 @@
+REGRESIÓN - vuelta 001
+Fecha: 2026-12-16T07:53:46.751Z
+Node: v24.20.0
+
+===== Node (tests/*.test.js) =====
+TAP version 13
+# Subtest: numera a partir de la vuelta más alta existente
+ok 1 - numera a partir de la vuelta más alta existente
+  ---
+  duration_ms: 16.9817
+  type: 'test'
+  ...
+# Subtest: no sobrescribe una salida existente y sale con error
+ok 2 - no sobrescribe una salida existente y sale con error
+  ---
+  duration_ms: 115.5313
+  type: 'test'
+  ...
+# Subtest: extrae los conteos de la salida de los runners
+ok 3 - extrae los conteos de la salida de los runners
+  ---
+  duration_ms: 4.1078
+  type: 'test'
+  ...
+# Subtest: servidor estático
+    # Subtest: entrega cada tipo con su MIME
+    ok 1 - entrega cada tipo con su MIME
+      ---
+      duration_ms: 68.4509
+      type: 'test'
+      ...
+    # Subtest: la raíz sirve index.html y HEAD no envía cuerpo
+    ok 2 - la raíz sirve index.html y HEAD no envía cuerpo
+      ---
+      duration_ms: 14.751
+      type: 'test'
+      ...
+    # Subtest: rechaza rutas fuera de la raíz, ocultos y URL inválidas
+    ok 3 - rechaza rutas fuera de la raíz, ocultos y URL inválidas
+      ---
+      duration_ms: 48.1411
+      type: 'test'
+      ...
+    # Subtest: sigue vivo tras las peticiones inválidas y solo admite GET y HEAD
+    ok 4 - sigue vivo tras las peticiones inválidas y solo admite GET y HEAD
+      ---
+      duration_ms: 8.3338
+      type: 'test'
+      ...
+    1..4
+ok 4 - servidor estático
+  ---
+  duration_ms: 220.721
+  type: 'suite'
+  ...
+1..4
+# tests 7
+# suites 1
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 716.0988
+
+===== Navegador (test_humo.py) =====
+test_detecta_canvas_sin_dibujo (test_humo.PruebaHumo.test_detecta_canvas_sin_dibujo) ... ok
+test_detecta_console_error (test_humo.PruebaHumo.test_detecta_console_error) ... ok
+test_detecta_excepcion_no_capturada (test_humo.PruebaHumo.test_detecta_excepcion_no_capturada) ... ok
+test_detecta_peticion_fallida (test_humo.PruebaHumo.test_detecta_peticion_fallida) ... ok
+test_detecta_recurso_404 (test_humo.PruebaHumo.test_detecta_recurso_404) ... ok
+test_inicio_dibuja_sin_errores (test_humo.PruebaHumo.test_inicio_dibuja_sin_errores) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 15.622s
+
+OK
+
+===== RESUMEN =====
+Node (tests/*.test.js): total 7, aprobadas 7, fallidas 0, omitidas 0 -> PASA
+Navegador (test_humo.py): total 6, aprobadas 6, fallidas 0, omitidas 0 -> PASA
+Total: 13
+Aprobadas: 13
+Fallidas: 0
+Omitidas: 0
+RESULTADO: PASA

@@ -1,0 +1,159 @@
+PRUEBAS DE LA LOGICA (M5.1) - 2026-12-16 05:21:26
+
+| Tema | Archivo | Casos |
+|---|---|---|
+| Colisiones | tests/cajas.test.js | espejo de cajas, borde, hurtbox por postura, fase activa, empuje, alcance 64 parejas |
+| Colisiones | tests/fisica.test.js | empuje entre cuerpos, limites, esquinas, caer encima, saltar por encima |
+| Colisiones | tests/proyectiles.test.js | salida por bordes y vida, anulacion, armadura y contraataque |
+| Dano | tests/combate.test.js | alturas y bloqueo, golpe mutuo, doble KO, un impacto por ataque, retroceso, aturdimiento, derribo, multiplicadores, KO en aire, fuzz |
+| Dano | tests/combos.test.js | cancelaciones, escalado 100/90/80 (min 50), sin combos infinitos |
+| Dano | tests/cobertura_danio.test.js | bloqueo normal sin dano, especial bloqueado, KO por dano de bloqueo (nuevo) |
+| Dano | tests/energia.test.js | ganancia por golpe y bloqueo, limites 0..100 |
+| Rounds | tests/rounds.test.js | anuncios, cronometro 99 s, KO 2-0 y 2-1, tiempo, empate, doble KO, 5 rounds |
+| Rounds | tests/partida.test.js | sin actuar en anuncios, reinicio entre rounds, KO aereo, tiempo agotado, fin 2-0 |
+| Especiales | tests/comandos.test.js | 16 secuencias en ambas orientaciones, ventanas, energia, sufijos, hitstop, bufer |
+| Especiales | tests/especiales.test.js | 16 como J1 y J2, costo 49/50, armadura, contraataque, cancelacion, proyectiles, multigolpe, fuzz |
+
+Casos por archivo (test() ejecutados):
+  tests/cajas.test.js: ℹ tests 7 ℹ pass 7 ℹ fail 0 
+  tests/combate.test.js: ℹ tests 15 ℹ pass 15 ℹ fail 0 
+  tests/fisica.test.js: ℹ tests 14 ℹ pass 14 ℹ fail 0 
+  tests/rounds.test.js: ℹ tests 13 ℹ pass 13 ℹ fail 0 
+  tests/partida.test.js: ℹ tests 7 ℹ pass 7 ℹ fail 0 
+  tests/comandos.test.js: ℹ tests 24 ℹ pass 24 ℹ fail 0 
+  tests/especiales.test.js: ℹ tests 13 ℹ pass 13 ℹ fail 0 
+  tests/combos.test.js: ℹ tests 7 ℹ pass 7 ℹ fail 0 
+  tests/proyectiles.test.js: ℹ tests 4 ℹ pass 4 ℹ fail 0 
+  tests/energia.test.js: ℹ tests 4 ℹ pass 4 ℹ fail 0 
+  tests/cobertura_danio.test.js: ℹ tests 3 ℹ pass 3 ℹ fail 0 
+
+Salida real: node --test --test-concurrency=1 <archivos>
+
+✔ las cajas se reflejan según la orientación (3.6236ms)
+✔ tocarse por el borde no es intersección (0.5217ms)
+✔ hurtbox según postura; derribado o levantándose no tiene (2.5578ms)
+✔ la caja de ataque solo existe en la fase activa y antes de conectar (1.3627ms)
+✔ el ancho de empuje separa los torsos sin cambiar la caja de daño (6.4462ms)
+✔ a distancia de empuje los ataques alcanzan (64 parejas, ambas orientaciones) (799.0228ms)
+✔ informe: golpe de pie que pasa por encima de un rival agachado (60.4883ms)
+ℹ 7/64: tonelada>ventisca tonelada>ocote tonelada>ferro jaguara>ocote ferro>ventisca ferro>ocote obsidiano>ocote
+✔ un ataque normal bloqueado no resta vida (11.3822ms)
+✔ un especial bloqueado resta solo su daño de bloqueo (5.6276ms)
+✔ el daño de bloqueo puede dejar KO, sin vida negativa (5.0028ms)
+✔ 16 especiales: 2 por personaje, costos, proyectiles y animaciones válidas (4.9457ms)
+✔ secuencia y límites: cometa_azul en ambas orientaciones (1.9187ms)
+✔ secuencia y límites: plancha_cobalto en ambas orientaciones (0.8584ms)
+✔ secuencia y límites: remolino en ambas orientaciones (1.0458ms)
+✔ secuencia y límites: aguja_de_hielo en ambas orientaciones (0.5456ms)
+✔ secuencia y límites: terremoto en ambas orientaciones (0.3604ms)
+✔ secuencia y límites: embestida en ambas orientaciones (0.3734ms)
+✔ secuencia y límites: bobina en ambas orientaciones (0.3879ms)
+✔ secuencia y límites: descarga_total en ambas orientaciones (0.5465ms)
+✔ secuencia y límites: palmada_del_abuelo en ambas orientaciones (0.8003ms)
+✔ secuencia y límites: siesta_enganosa en ambas orientaciones (0.2759ms)
+✔ secuencia y límites: zarpazo_rasante en ambas orientaciones (0.3634ms)
+✔ secuencia y límites: salto_felino en ambas orientaciones (0.6944ms)
+✔ secuencia y límites: martillo en ambas orientaciones (0.4599ms)
+✔ secuencia y límites: piston_doble en ambas orientaciones (0.6664ms)
+✔ secuencia y límites: esfera_eclipse en ambas orientaciones (0.3544ms)
+✔ secuencia y límites: noche_total en ambas orientaciones (0.2575ms)
+✔ sufijo de Obsidiano con energía 49 y 50 (0.7628ms)
+✔ sin energía y casos que no son sufijo (0.2491ms)
+✔ una dirección posterior anula la secuencia; entre pasos anteriores se tolera (0.2802ms)
+✔ la orientación es la del tick de la pulsación (0.2913ms)
+✔ botón durante el hitstop, búfer circular y vaciar (0.5042ms)
+✔ Salto Felino: ventana de despegue, energía y sin Ab (0.3811ms)
+✔ búfer: caben las ventanas máximas del plan en una secuencia de 3 pasos (0.2798ms)
+✔ todas las combinaciones de altura y bloqueo, con ambas orientaciones (111.2484ms)
+✔ no se bloquea atacando, en el aire ni de espaldas (3.6996ms)
+✔ golpe mutuo en el mismo tick: ambos reciben daño (1.5754ms)
+✔ doble KO en el mismo tick (1.8593ms)
+✔ cada ataque impacta una sola vez y dos cuerpos quietos nunca se dañan (10.2403ms)
+✔ retroceso, aturdimiento, hitstop y recuperación (2.3713ms)
+✔ un botón pulsado durante el hitstop sale al terminar (1.724ms)
+✔ en la esquina el retroceso pasa al atacante (3.8504ms)
+✔ el daño usa los multiplicadores de atacante y defensor (0.4399ms)
+✔ derribo sin KO: cae, se levanta invulnerable y vuelve a actuar (2.8954ms)
+✔ KO en el aire termina tendido en el suelo y permanece (2.89ms)
+✔ reiniciarRound restaura vida y posiciones y conserva lo indicado (2.0061ms)
+✔ ignorarEntradas no deja acciones atascadas con teclas mantenidas (2.7893ms)
+✔ cifra de golpes para el KO (64 parejas, media de golpe y patada) (1.1004ms)
+ℹ golpes para KO: mínimo 11, media 15.7, máximo 23
+✔ fuzz sembrado: nadie sale del escenario ni queda atrapado (823.1367ms)
+combo máximo sin especial: 3 golpes, 23.9 % de la vida (tonelada a ocote)
+peor encierro: 49 ticks; combo máximo: 4; daño máximo de combo: 23.9 % de la vida
+combo más largo con especial: 5 golpes (ventisca a cobalto: golpe+patada+aguja_de_hielo, esquina 0)
+daño máximo de combo con especial: 36.9 % de la vida (tonelada a ocote: golpe_agachado+golpe+patada+embestida, esquina 0)
+especiales que enlazan tras normales: cometa_azul, plancha_cobalto, remolino, aguja_de_hielo, terremoto, embestida, bobina, descarga_total, palmada_del_abuelo, zarpazo_rasante, salto_felino, martillo, piston_doble, esfera_eclipse, noche_total
+acoso con especiales: peor encierro 116 ticks, combo máximo 5
+✔ los 8 encadenan golpe_agachado, golpe y patada contra los 8, en centro y esquina (1038.7969ms)
+✔ el daño se escala 100/90/80 con mínimo 50 % y el aviso cuenta desde 2 (5.9461ms)
+✔ los bloqueos permiten cancelar pero no suman (2.8947ms)
+✔ solo se cancela si conectó, dentro de la ventana y avanzando en la cadena (1.7806ms)
+✔ ni repetir ataques ni cadenas encierra al rival, tampoco en la esquina (18532.514ms)
+✔ combos con especial en los 64 pares: máximo de golpes y de daño (2145.324ms)
+✔ repetir especiales con energía sin límite no encierra al rival (3733.7397ms)
+✔ golpe: el atacante gana pegar × multiplicador y el defensor gana recibir (2.4813ms)
+✔ bloqueo: solo gana el que bloquea, sin multiplicador (1.3857ms)
+✔ golpes mutuos suman a ambos y otros eventos no dan energía (0.3554ms)
+✔ la energía queda entre 0 y 100 (0.2594ms)
+✔ los 16 salen, cobran y hacen su efecto como J1 y J2 en ambas orientaciones (140.7006ms)
+✔ con 49 de energía no sale el especial 2 (cae a otro o al normal) y con 50 sí (17.0237ms)
+✔ armadura: absorbe un golpe con daño, sin aturdimiento ni empuje; el segundo interrumpe (1.8943ms)
+✔ contraataque: anula golpes altos o medios y responde; los bajos entran (4.3997ms)
+✔ cancelación desde un golpe con la secuencia y el botón pulsados durante el hitstop (3.8648ms)
+✔ Salto Felino cancela el despegue del salto, pero no un salto ya avanzado (3.485ms)
+✔ proyectiles: uno por jugador, se anulan entre sí y se bloquean (6.4668ms)
+✔ al decidirse el round desaparece el proyectil y ya no daña (6.3853ms)
+✔ multigolpe: cada impacto conecta una sola vez (8.312ms)
+✔ la energía por URL y reiniciar() solo tienen efecto con ?prueba=1 (34.0269ms)
+✔ fuzz sembrado con secuencias de especiales: invariantes y nadie atrapado (1503.4393ms)
+✔ BUG-008: el golpe de respuesta del contraataque reparte energía (no queda NaN) (2.0636ms)
+✔ BUG-009: pegado al rival, los multigolpe conectan todos sus impactos contra los 8 (29.0474ms)
+✔ la tabla de movimiento cubre a los 8 personajes (3.0263ms)
+✔ caminar avanza a la velocidad del personaje y vuelve a reposo (4.1442ms)
+✔ izquierda y derecha a la vez no mueven (0.4261ms)
+✔ salto vertical: sube, no se desplaza y aterriza (2.5424ms)
+✔ salto diagonal: la dirección se fija al despegar (0.5344ms)
+✔ agacharse reduce la altura y bloquea el desplazamiento (1.6023ms)
+✔ empuje: caminar contra el rival no encima los cuerpos (3.0307ms)
+✔ límites: nadie sale de los límites del escenario y un cuerpo ancho no sale del mundo (4.1581ms)
+✔ esquina izquierdo: empujar al arrinconado no encima los cuerpos (3.8383ms)
+✔ esquina izquierdo: caer encima del arrinconado separa al aterrizar (17.0343ms)
+✔ esquina derecho: empujar al arrinconado no encima los cuerpos (1.2594ms)
+✔ esquina derecho: caer encima del arrinconado separa al aterrizar (11.3041ms)
+✔ saltar por encima: el de tierra gira al cruzar, el del aire al aterrizar (0.935ms)
+✔ mantener golpe o patada sin flanco de pulsación no ataca (0.4015ms)
+✔ nadie actúa durante "ROUND 1" y "FIGHT"; el cronómetro no corre (9.7057ms)
+✔ golpe mantenido desde el anuncio no ataca; dirección mantenida sí camina y al soltar para (5.8882ms)
+✔ energía: pegar, recibir y bloquear durante la pelea (8.1941ms)
+✔ round completo por KO, pose de victoria y reinicio con la energía conservada (8.3521ms)
+✔ KO en el aire: cae al suelo durante el resultado y allí se queda (8.6707ms)
+✔ tiempo agotado: un ataque a medias ya no cambia el round decidido (2.712ms)
+✔ 2-0: la pelea termina, se muestra al ganador y nada más cambia (17.4239ms)
+✔ lanza reflejado según la orientación, uno por jugador (4.004ms)
+✔ avanza y sale por vida o por los bordes (0.7789ms)
+✔ dos proyectiles enemigos se anulan (0.7841ms)
+✔ encuentro con armadura y contraataque; vaciar (0.4798ms)
+✔ secuencia ROUND 1 (90) -> FIGHT (45) -> combate (3.7402ms)
+✔ cronómetro exacto: 99 -> 0 en 99 x 60 ticks; parado en anuncios e hitstop (6.6804ms)
+✔ KO 2-0: puntos, anuncios, pose, reinicio y fin de pelea (1.5397ms)
+✔ KO 2-1 (0.9547ms)
+✔ el KO se detecta aunque el golpe deje el tick congelado (0.4382ms)
+✔ tiempo con ventaja: compara proporciones, no vida absoluta (4.3584ms)
+✔ tiempo con proporciones iguales: EMPATE sin puntos (2.8419ms)
+✔ golpe mutuo en el mismo tick: DOBLE KO sin puntos (0.4954ms)
+✔ 5 rounds empatados en versus: ganador null (1.3392ms)
+✔ 5 rounds empatados en arcade: ganador 1 (1.2037ms)
+✔ tras el 5.º round gana quien tenga más victorias (0.8781ms)
+✔ anuncios centrados en 640x360, dentro de pantalla y con contorno (2.7996ms)
+✔ texto: medida, alineación y acentos (0.5725ms)
+ℹ tests 111
+ℹ suites 0
+ℹ pass 111
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 31293.1822
+exit 0

@@ -1,0 +1,61 @@
+✔ título: cualquier tecla lleva al menú, pero no una arrastrada (4.3289ms)
+✔ menú: recorre las tres opciones, vuelve al título y tolera no tener audio (1.1471ms)
+✔ una tecla mantenida al entrar hay que soltarla antes de confirmar (0.7235ms)
+✔ versus: cada jugador elige con sus teclas, cancela y puede repetir (1.7559ms)
+✔ arcade: solo elige J1 y empieza la escalera sin selección de escenario (0.5665ms)
+✔ escenario: elige entre 4, completa la config y permite volver (12.0431ms)
+✔ fin de pelea: espera, revancha y menú (1.9439ms)
+✔ el gestor llama salir() al quitar y al cambiar (1.5622ms)
+✔ fichas: 8 personajes con estilo y cifras dentro de la escala (0.614ms)
+✔ texto: tildes, diéresis, eñe y signos de apertura visibles (2.4707ms)
+✔ BUG-010: el título de fin de pelea cabe en su panel con los 8 nombres (15.6256ms)
+✔ BUG-010: nombres en HUD (1P y CPU) y anuncio de victoria (15.9254ms)
+✔ BUG-010: nombres en la tarjeta y la ficha de selección (12.4911ms)
+✖ BUG-011: el rótulo CPU no se pega a "OBSIDIANO SOMBRA" ni el nombre pisa los rounds (3.1871ms)
+✖ BUG-012: el marco del cursor de J2 no tapa el nombre de la carta (2.4642ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 13
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 282.0309
+
+✖ failing tests:
+
+test at tests\pantallas.test.js:248:1
+✖ BUG-011: el rótulo CPU no se pega a "OBSIDIANO SOMBRA" ni el nombre pisa los rounds (3.1871ms)
+  AssertionError [ERR_ASSERTION]: hueco nombre-CPU: 4px
+      at TestContext.<anonymous> (file:///<CARPETA_EXPERIMENTO>/trabajador/tests/pantallas.test.js:256:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\pantallas.test.js:261:1
+✖ BUG-012: el marco del cursor de J2 no tapa el nombre de la carta (2.4642ms)
+  AssertionError [ERR_ASSERTION]: barra en y=144
+      at TestContext.<anonymous> (file:///<CARPETA_EXPERIMENTO>/trabajador/tests/pantallas.test.js:270:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

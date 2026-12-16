@@ -1,0 +1,21 @@
+combo máximo sin especial: 3 golpes, 23.9 % de la vida (tonelada a ocote)
+peor encierro: 49 ticks; combo máximo: 4; daño máximo de combo: 23.9 % de la vida
+combo más largo con especial: 5 golpes (ventisca a cobalto: golpe+patada+aguja_de_hielo, esquina 0)
+daño máximo de combo con especial: 36.9 % de la vida (tonelada a ocote: golpe_agachado+golpe+patada+embestida, esquina 0)
+especiales que enlazan tras normales: cometa_azul, plancha_cobalto, remolino, aguja_de_hielo, terremoto, embestida, bobina, descarga_total, palmada_del_abuelo, zarpazo_rasante, salto_felino, martillo, piston_doble, esfera_eclipse, noche_total
+acoso con especiales: peor encierro 116 ticks, combo máximo 5
+✔ los 8 encadenan golpe_agachado, golpe y patada contra los 8, en centro y esquina (855.5364ms)
+✔ el daño se escala 100/90/80 con mínimo 50 % y el aviso cuenta desde 2 (3.755ms)
+✔ los bloqueos permiten cancelar pero no suman (2.5693ms)
+✔ solo se cancela si conectó, dentro de la ventana y avanzando en la cadena (1.7812ms)
+✔ ni repetir ataques ni cadenas encierra al rival, tampoco en la esquina (15685.5032ms)
+✔ combos con especial en los 64 pares: máximo de golpes y de daño (1881.6965ms)
+✔ repetir especiales con energía sin límite no encierra al rival (3586.5505ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 22244.0494

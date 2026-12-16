@@ -1,0 +1,32 @@
+== Intento con npm: npm install --save-dev playwright@1.66.0 --fetch-retries=0 --fetch-timeout=30000 (un solo intento, límite 75 s) ==
+npm error code ECONNRESET
+npm error syscall read
+npm error errno ECONNRESET
+npm error network request to https://registry.npmjs.org/playwright failed, reason: read ECONNRESET
+npm error network This is a problem related to network connectivity.
+npm error network In most cases you are behind a proxy or have bad network settings.
+npm error network
+npm error network If you are behind a proxy, please make sure that the 'proxy' config is set properly.  See: 'npm help config'
+npm error A complete log of this run can be found in: C:\Users\usuario\AppData\Local\npm-cache\_logs\2026-12-16T07_49_05_878Z-debug-0.log
+Resultado: FALLÓ (código 1). package.json quedó sin dependencias; no hay node_modules ni package-lock.json.
+
+== Vía Python: py -3.12 -m venv .venv; pip install --no-cache-dir playwright==1.66.0 ==
+Collecting playwright==1.66.0
+  Downloading playwright-1.66.0-py3-none-win_amd64.whl.metadata (3.9 kB)
+Collecting greenlet<4.0.0,>=3.1.1 (from playwright==1.66.0)
+  Downloading greenlet-3.5.6-cp312-cp312-win_amd64.whl.metadata (3.9 kB)
+Downloading playwright-1.66.0-py3-none-win_amd64.whl (42.7 MB)
+   ---------------------------------------- 42.7/42.7 MB 34.8 MB/s eta 0:00:00
+Downloading greenlet-3.5.6-cp312-cp312-win_amd64.whl (324 kB)
+Installing collected packages: greenlet, playwright
+Successfully installed greenlet-3.5.6 playwright-1.66.0
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: <CARPETA_EXPERIMENTO>\trabajador\.venv\Scripts\python.exe -m pip install --upgrade pip
+
+== Versiones ==
+Node v24.20.0, npm 11.19.0
+Python 3.12.10
+greenlet==3.5.6
+playwright==1.66.0
+Chrome del sistema (channel=chrome): 159.0.8154.59

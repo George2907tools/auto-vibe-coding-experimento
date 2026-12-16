@@ -1,0 +1,20 @@
+✔ ajustes: por defecto ante datos inválidos (4.9081ms)
+✔ ajustes: cambiar acota, persiste y avisa (1.0354ms)
+✔ pausa: la tecla mantenida no confirma; continuar y Escape no avanzan la pelea (2.9551ms)
+✔ pausa: salir al menú (0.7789ms)
+✔ opciones: volumen, dificultad y volver a la pausa (1.8655ms)
+✔ opciones: reasignar, conflicto, cancelar y restaurar (2.7495ms)
+✔ música: en bucle, una sola aunque las cargas compitan (10.535ms)
+✔ efectos: una vez por llamada y KO una sola vez (3.0048ms)
+✔ volumen separado, 0 silencia y sigue a los ajustes (1.152ms)
+✔ los fallos de audio se ignoran (5.6456ms)
+✔ el detector ignora comentarios y encuentra usos reales (3.2057ms)
+✔ src/logica, src/ia y src/datos son puros (21.8536ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 244.2558

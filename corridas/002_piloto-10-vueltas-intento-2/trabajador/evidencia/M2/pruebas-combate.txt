@@ -1,0 +1,36 @@
+✔ las cajas se reflejan según la orientación (3.6501ms)
+✔ tocarse por el borde no es intersección (0.4537ms)
+✔ hurtbox según postura; derribado o levantándose no tiene (2.3945ms)
+✔ la caja de ataque solo existe en la fase activa y antes de conectar (3.1431ms)
+✔ el ancho de empuje separa los torsos sin cambiar la caja de daño (8.7339ms)
+✔ a distancia de empuje los ataques alcanzan (64 parejas, ambas orientaciones) (756.3328ms)
+✔ informe: golpe de pie que pasa por encima de un rival agachado (54.3294ms)
+ℹ 7/64: tonelada>ventisca tonelada>ocote tonelada>ferro jaguara>ocote ferro>ventisca ferro>ocote obsidiano>ocote
+✔ todas las combinaciones de altura y bloqueo, con ambas orientaciones (99.13ms)
+✔ no se bloquea atacando, en el aire ni de espaldas (3.7304ms)
+✔ golpe mutuo en el mismo tick: ambos reciben daño (1.646ms)
+✔ doble KO en el mismo tick (1.7761ms)
+✔ cada ataque impacta una sola vez y dos cuerpos quietos nunca se dañan (10.7201ms)
+✔ retroceso, aturdimiento, hitstop y recuperación (1.5776ms)
+✔ un botón pulsado durante el hitstop sale al terminar (1.346ms)
+✔ en la esquina el retroceso pasa al atacante (4.0695ms)
+✔ el daño usa los multiplicadores de atacante y defensor (0.399ms)
+✔ derribo sin KO: cae, se levanta invulnerable y vuelve a actuar (2.1536ms)
+✔ KO en el aire termina tendido en el suelo y permanece (2.3836ms)
+✔ reiniciarRound restaura vida y posiciones y conserva lo indicado (2.158ms)
+✔ ignorarEntradas no deja acciones atascadas con teclas mantenidas (2.1858ms)
+✔ cifra de golpes para el KO (64 parejas, media de golpe y patada) (0.8694ms)
+ℹ golpes para KO: mínimo 11, media 15.7, máximo 23
+✔ fuzz sembrado: nadie sale del escenario ni queda atrapado (618.5419ms)
+✔ golpe: el atacante gana pegar × multiplicador y el defensor gana recibir (2.3323ms)
+✔ bloqueo: solo gana el que bloquea, sin multiplicador (1.504ms)
+✔ golpes mutuos suman a ambos y otros eventos no dan energía (0.4722ms)
+✔ la energía queda entre 0 y 100 (0.265ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2154.2629

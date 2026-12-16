@@ -1,0 +1,41 @@
+✔ título: cualquier tecla lleva al menú, pero no una arrastrada (6.256ms)
+✔ menú: recorre las tres opciones, vuelve al título y tolera no tener audio (1.6302ms)
+✔ una tecla mantenida al entrar hay que soltarla antes de confirmar (0.7173ms)
+✔ versus: cada jugador elige con sus teclas, cancela y puede repetir (2.5321ms)
+✔ arcade: solo elige J1 y el rival sale de la semilla, distinto (14.9703ms)
+✔ escenario: elige entre 4, completa la config y permite volver (12.7217ms)
+✔ fin de pelea: espera, revancha y menú (3.4515ms)
+✔ el gestor llama salir() al quitar y al cambiar (0.7443ms)
+✔ fichas: 8 personajes con estilo y cifras dentro de la escala (0.6543ms)
+✔ texto: tildes, diéresis, eñe y signos de apertura visibles (3.0493ms)
+✖ BUG-010: el título de fin de pelea cabe en su panel con los 8 nombres (11.7401ms)
+✔ BUG-010: nombres en HUD (1P y CPU) y anuncio de victoria (17.4068ms)
+✔ BUG-010: nombres en la tarjeta y la ficha de selección (12.9607ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 12
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 336.0345
+
+✖ failing tests:
+
+test at tests\pantallas.test.js:194:1
+✖ BUG-010: el título de fin de pelea cabe en su panel con los 8 nombres (11.7401ms)
+  AssertionError [ERR_ASSERTION]: Maestro Ocote: 88..96 se sale del panel 100..540
+      at TestContext.<anonymous> (file:///<CARPETA_EXPERIMENTO>/trabajador/tests/pantallas.test.js:202:14)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

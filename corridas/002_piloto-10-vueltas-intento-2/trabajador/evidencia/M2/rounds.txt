@@ -1,0 +1,19 @@
+  captura round-1.png
+[OK] anuncio ROUND 1 sin órdenes
+  captura fight.png
+  round 1: KO tras 10 patadas
+[OK] round 1: KO, vida P2 = 0
+[OK] victorias [1, 0]
+  captura ko.png
+[OK] vida repuesta 1150/920
+[OK] posiciones iniciales [412, 612]
+[OK] energía conservada [90, 70]
+[OK] anuncio ROUND 2
+  round 2: KO tras 10 patadas
+[OK] round 2: KO, vida P2 = 0
+[OK] victorias [2, 0]
+[OK] pose de victoria del ganador
+[OK] fin de la pelea 2-0
+  captura fin-pelea.png
+[OK] eventos fin_round=2 fin_pelea=1
+  duración 12.8 s

@@ -1,0 +1,39 @@
+✔ escalera: 8 personajes y varias semillas (8.9374ms)
+✔ la semilla cambia la escalera (0.4763ms)
+✔ dificultad: la de opciones; el jefe como mínimo normal (0.4816ms)
+✔ derrota y empate repiten la pelea; continuar; completar (0.8226ms)
+✔ escaleras independientes (0.5312ms)
+✔ finales: uno propio por personaje y todo cabe a 640x360 (15.9615ms)
+✔ final-arcade: no acepta teclas arrastradas y vuelve al menú (2.6608ms)
+✔ continuar: cuenta 9 s, confirmar continúa, al agotarse va al menú (7.6941ms)
+✔ arcade-progreso: confirmar pelea, volver abandona, nada fuera de pantalla (17.9988ms)
+✔ el detector ignora comentarios y encuentra usos reales (2.178ms)
+✔ src/logica, src/ia y src/datos son puros (20.5619ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 401.6361
+Escalera cobalto semilla 7
+┌─────────┬─────────────┬─────────────────┬───────┬───────────┬──────────┬───────────┬────────────┐
+│ (index) │ rival       │ nombre          │ jefe  │ escenario │ cpu      │ variante2 │ vidaExtra2 │
+├─────────┼─────────────┼─────────────────┼───────┼───────────┼──────────┼───────────┼────────────┤
+│ 0       │ 'jaguara'   │ 'Jaguara'       │ false │ 'volcan'  │ 'normal' │ null      │ 1          │
+│ 1       │ 'tonelada'  │ 'Tonelada'      │ false │ 'mercado' │ 'normal' │ null      │ 1          │
+│ 2       │ 'chispa'    │ 'Chispa'        │ false │ 'azotea'  │ 'normal' │ null      │ 1          │
+│ 3       │ 'ocote'     │ 'Maestro Ocote' │ false │ 'volcan'  │ 'normal' │ null      │ 1          │
+│ 4       │ 'obsidiano' │ 'Obsidiano'     │ true  │ 'eclipse' │ 'normal' │ null      │ 1          │
+└─────────┴─────────────┴─────────────────┴───────┴───────────┴──────────┴───────────┴────────────┘
+Escalera obsidiano semilla 7
+┌─────────┬─────────────┬────────────────────┬───────┬───────────┬──────────┬───────────┬────────────┐
+│ (index) │ rival       │ nombre             │ jefe  │ escenario │ cpu      │ variante2 │ vidaExtra2 │
+├─────────┼─────────────┼────────────────────┼───────┼───────────┼──────────┼───────────┼────────────┤
+│ 0       │ 'chispa'    │ 'Chispa'           │ false │ 'volcan'  │ 'normal' │ null      │ 1          │
+│ 1       │ 'jaguara'   │ 'Jaguara'          │ false │ 'mercado' │ 'normal' │ null      │ 1          │
+│ 2       │ 'ventisca'  │ 'Ventisca'         │ false │ 'azotea'  │ 'normal' │ null      │ 1          │
+│ 3       │ 'tonelada'  │ 'Tonelada'         │ false │ 'mercado' │ 'normal' │ null      │ 1          │
+│ 4       │ 'obsidiano' │ 'Obsidiano Sombra' │ true  │ 'eclipse' │ 'normal' │ 'sombra'  │ 1.1        │
+└─────────┴─────────────┴────────────────────┴───────┴───────────┴──────────┴───────────┴────────────┘

@@ -1,0 +1,4 @@
+Combo con teclas reales (cobalto a cobalto): S+F, F, G -> 3 golpes, daño 155
+  golpe 1: golpe_agachado daño 45 (tick 147)
+  golpe 2: golpe daño 50 (tick 157)
+  golpe 3: patada daño 60 (tick 170)

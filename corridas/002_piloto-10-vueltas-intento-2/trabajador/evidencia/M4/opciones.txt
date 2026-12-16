@@ -1,0 +1,22 @@
+[OK] pausa con Escape: tick 136 y cronómetro 99 detenidos
+[OK] Escape otra vez continúa la pelea
+[OK] pausa con p: tick 174 y cronómetro 99 detenidos
+  captura pausa.png
+[OK] p otra vez continúa la pelea
+[OK] Continuar con golpe mantenido no provoca ataque
+[OK] opciones desde la pausa
+[OK] salir al menú desde la pausa
+  captura opciones.png
+[OK] captura de tecla activa
+[OK] conflicto avisado: K ya la usa Jugador 2: Golpe
+  captura controles.png
+[OK] golpe de J1 reasignado a R
+[OK] la tecla anterior ya no ataca
+[OK] se ataca con la tecla nueva tras recargar
+[OK] restaurar controles
+[OK] volumen y dificultad persisten: {'musica': 0.5, 'efectos': 0.7, 'dificultad': 'dificil'}
+[OK] datos inválidos -> por defecto ({no es json)
+[OK] datos inválidos -> por defecto ({"musica":9,"efectos)
+[OK] recarga con 8 imágenes retrasadas sin peticiones abortadas []
+errores de consola/red: 0
+duración: 24.0 s

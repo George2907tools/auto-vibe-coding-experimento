@@ -1,0 +1,41 @@
+Verificación de que tools/regresion.js devuelve código != 0. Salida desviada con REGRESION_DIR=tests/tmp-regresion-fallo (no toca evidencia/regresion).
+
+== Caso 1: fallo temporal en Node y en navegador, más un archivo de navegador sin pruebas ==
+===== RESUMEN =====
+Node (tests/*.test.js): total 8, aprobadas 7, fallidas 1, omitidas 0 -> FALLA (código de salida 1; 1 fallidas)
+Navegador (test_humo.py): total 6, aprobadas 6, fallidas 0, omitidas 0 -> PASA
+Navegador (test_zz_temporal.py): total 1, aprobadas 0, fallidas 1, omitidas 0 -> FALLA (código de salida 1; 1 fallidas)
+Navegador (test_zz_vacio.py): total 0, aprobadas 0, fallidas 0, omitidas 0 -> FALLA (código de salida 5; no ejecutó ninguna prueba)
+Total: 15
+Aprobadas: 13
+Fallidas: 2
+Omitidas: 0
+RESULTADO: FALLA
+Salida completa en <CARPETA_EXPERIMENTO>\trabajador\tests\tmp-regresion-fallo\vuelta-901.txt
+Código de salida: 1
+
+-- Detalle de los fallos en el archivo generado --
+56:# Subtest: fallo temporal intencional
+57:not ok 5 - fallo temporal intencional
+99:Ran 6 tests in 15.408s
+111:    self.fail('fallo temporal intencional')
+112:AssertionError: fallo temporal intencional
+115:Ran 1 test in 0.001s
+122:Ran 0 tests in 0.000s
+124:NO TESTS RAN
+
+== Caso 2: sin .venv (renombrado temporalmente) ==
+===== RESUMEN =====
+Node (tests/*.test.js): total 7, aprobadas 7, fallidas 0, omitidas 0 -> PASA
+Navegador: total 0, aprobadas 0, fallidas 0, omitidas 0 -> FALLA (falta .venv/Scripts/python.exe)
+Total: 7
+Aprobadas: 7
+Fallidas: 0
+Omitidas: 0
+RESULTADO: FALLA
+Salida completa en <CARPETA_EXPERIMENTO>\trabajador\tests\tmp-regresion-fallo\vuelta-902.txt
+Código de salida: 1
+
+== Caso 3: número ya existente (no sobrescribe) ==
+Ya existe <CARPETA_EXPERIMENTO>\trabajador\tests\tmp-regresion-fallo\vuelta-902.txt; no se sobrescribe.
+Código de salida: 2

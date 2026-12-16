@@ -1,0 +1,18 @@
+✔ nivel inválido usa normal y la salida tiene el formato del teclado (5.2375ms)
+✔ cada nivel, con los 8 personajes, camina, ataca, bloquea y usa especiales (2245.9785ms)
+✔ defensa (ataques de arranque >= 6 ticks): fácil <=20 %, normal 30-50 %, difícil >=55 % (14397.7351ms)
+✔ retardo real y control: difícil se cubre solo cuando ve un ataque, nunca antes del retardo (50.4308ms)
+✔ no lee entradas, búfer ni azar de la pelea (4.3081ms)
+✔ niveles enfrentados: difícil > normal > fácil, difícil vencible y fácil para principiantes (32862.9085ms)
+✔ robustez: peleas completas entre personajes distintos, sin estados inválidos ni atascos (941.6376ms)
+✔ determinismo: misma semilla, mismo resultado; reiniciar repite (92.6565ms)
+✔ el detector ignora comentarios y encuentra usos reales (2.3629ms)
+✔ src/logica, src/ia y src/datos son puros (18.2823ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 50858.2037

@@ -1,0 +1,32 @@
+M2.6 - especiales con teclas reales en Chrome (defensor: cobalto sin guardia).
+Los 16 con J1 y 5 con J2, con energía inicial 60 puesta por el gancho de pruebas;
+la última sección gana la energía peleando, sin atajo.
+
+| J | Personaje | Especial | Secuencia + botón [teclas] | Efecto, estado | Golpes | Daño | Costo | Energía | Resultado |
+|---|---|---|---|---|---|---|---|---|---|
+| J1 | cobalto | Cometa Azul | abajo adelante + golpe [s d f] | proyectil, especial | 1 | 80 | 0 | 60->69 | OK |
+| J1 | cobalto | Plancha Cobalto | adelante abajo adelante + patada [d s d g] | cuerpo, especial2 | 1 | 130 | 50 | 60->10 | OK |
+| J1 | ventisca | Remolino | abajo atras + patada [s a g] | cuerpo, especial | 1 | 81 | 0 | 60->69.9 | OK |
+| J1 | ventisca | Aguja de Hielo | atras adelante + patada [a d g] | cuerpo, especial2 | 3 | 97 | 50 | 60->10 | OK |
+| J1 | tonelada | Terremoto | abajo abajo + golpe [s s f] | proyectil, especial | 1 | 100 | 0 | 60->68.1 | OK |
+| J1 | tonelada | Embestida | atras adelante + golpe [a d f] | cuerpo, especial2 | 1 | 150 | 50 | 60->10 | OK |
+| J1 | chispa | Bobina | abajo adelante + golpe [s d f] | proyectil, especial | 1 | 67 | 0 | 60->70.8 | OK |
+| J1 | chispa | Descarga Total | abajo atras + golpe [s a f] | cuerpo, especial2 | 1 | 124 | 50 | 60->10 | OK |
+| J1 | ocote | Palmada del Abuelo | adelante abajo adelante + golpe [d s d f] | cuerpo, especial | 1 | 105 | 0 | 60->69 | OK |
+| J1 | ocote | Siesta Engañosa | abajo abajo + patada [s s g (rival: k)] | contraataque, especial2 | 1 | 137 | 50 | 60->10 | OK |
+| J1 | jaguara | Zarpazo Rasante | abajo adelante + patada [s d g] | cuerpo, especial | 1 | 80 | 0 | 60->69.45 | OK |
+| J1 | jaguara | Salto Felino | abajo arriba + golpe [s w f] | cuerpo, especial2 | 1 | 125 | 50 | 60->10 | OK |
+| J1 | ferro | Martillo | atras adelante + golpe [a d f] | cuerpo, especial | 1 | 115 | 0 | 60->68.55 | OK |
+| J1 | ferro | Pistón Doble | abajo abajo + golpe [s s f] | cuerpo, especial2 | 2 | 153 | 50 | 60->10 | OK |
+| J1 | obsidiano | Esfera Eclipse | abajo adelante + golpe [s d f] | proyectil, especial | 1 | 96 | 0 | 60->69.9 | OK |
+| J1 | obsidiano | Noche Total | adelante abajo adelante + golpe [d s d f] | cuerpo, especial2 | 4 | 184 | 50 | 60->10 | OK |
+| J2 | cobalto | Cometa Azul | abajo adelante + golpe [ArrowDown ArrowLeft k] | proyectil, especial | 1 | 80 | 0 | 60->69 | OK |
+| J2 | tonelada | Embestida | atras adelante + golpe [ArrowRight ArrowLeft k] | cuerpo, especial2 | 1 | 150 | 50 | 60->10 | OK |
+| J2 | jaguara | Salto Felino | abajo arriba + golpe [ArrowDown ArrowUp k] | cuerpo, especial2 | 1 | 125 | 50 | 60->10 | OK |
+| J2 | ferro | Pistón Doble | abajo abajo + golpe [ArrowDown ArrowDown k] | cuerpo, especial2 | 2 | 153 | 50 | 60->10 | OK |
+| J2 | obsidiano | Noche Total | adelante abajo adelante + golpe [ArrowLeft ArrowDown ArrowLeft k] | cuerpo, especial2 | 4 | 184 | 50 | 60->10 | OK |
+
+== Energía ganada peleando ==
+[OK] sin atajo: 5 patadas (G) dan 50 de energía
+[OK] Plancha Cobalto [d s d g]: daño 130, energía 50->0
+  captura combo-3.png

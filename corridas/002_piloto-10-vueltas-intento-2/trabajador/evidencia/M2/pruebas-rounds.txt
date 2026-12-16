@@ -1,0 +1,28 @@
+✔ nadie actúa durante "ROUND 1" y "FIGHT"; el cronómetro no corre (8.1345ms)
+✔ golpe mantenido desde el anuncio no ataca; dirección mantenida sí camina y al soltar para (3.8438ms)
+✔ energía: pegar, recibir y bloquear durante la pelea (6.4319ms)
+✔ round completo por KO, pose de victoria y reinicio con la energía conservada (6.7882ms)
+✔ KO en el aire: cae al suelo durante el resultado y allí se queda (8.0645ms)
+✔ tiempo agotado: un ataque a medias ya no cambia el round decidido (1.8413ms)
+✔ 2-0: la pelea termina, se muestra al ganador y nada más cambia (15.3169ms)
+✔ secuencia ROUND 1 (90) -> FIGHT (45) -> combate (3.8048ms)
+✔ cronómetro exacto: 99 -> 0 en 99 x 60 ticks; parado en anuncios e hitstop (6.0752ms)
+✔ KO 2-0: puntos, anuncios, pose, reinicio y fin de pelea (1.4893ms)
+✔ KO 2-1 (0.9984ms)
+✔ el KO se detecta aunque el golpe deje el tick congelado (0.6558ms)
+✔ tiempo con ventaja: compara proporciones, no vida absoluta (4.7486ms)
+✔ tiempo con proporciones iguales: EMPATE sin puntos (3.1852ms)
+✔ golpe mutuo en el mismo tick: DOBLE KO sin puntos (0.5279ms)
+✔ 5 rounds empatados en versus: ganador null (1.4089ms)
+✔ 5 rounds empatados en arcade: ganador 1 (1.3049ms)
+✔ tras el 5.º round gana quien tenga más victorias (0.8466ms)
+✔ anuncios centrados en 640x360, dentro de pantalla y con contorno (3.0344ms)
+✔ texto: medida, alineación y acentos (0.4702ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 459.3652

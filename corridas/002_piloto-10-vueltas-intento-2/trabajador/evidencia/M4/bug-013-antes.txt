@@ -1,0 +1,26 @@
+Extracto de evidencia/regresion/vuelta-009.txt (antes de corregir base_m4.abrir)
+
+
+======================================================================
+FAIL: test_1_pausa (test_opciones.PruebaOpciones.test_1_pausa)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\base_m4.py", line 39, in tearDown
+    self.assertEqual(self.errores, [])
+AssertionError: Lists differ: ['requestfailed: http://127.0.0.1:62476//a[130 chars]ED)'] != []
+
+First list contains 2 additional elements.
+First extra element 0:
+'requestfailed: http://127.0.0.1:62476//assets/sprites/tonelada.png (net::ERR_ABORTED)'
+
++ []
+- ['requestfailed: http://127.0.0.1:62476//assets/sprites/tonelada.png '
+-  '(net::ERR_ABORTED)',
+-  'requestfailed: http://127.0.0.1:62476//assets/efectos/efectos.png '
+-  '(net::ERR_ABORTED)']
+
+======================================================================
+FAIL: test_2_reasignar_y_jugar (test_opciones.PruebaOpciones.test_2_reasignar_y_jugar)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\usuario\OneDrive 

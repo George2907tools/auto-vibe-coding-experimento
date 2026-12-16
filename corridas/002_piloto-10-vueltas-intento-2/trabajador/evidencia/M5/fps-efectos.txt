@@ -1,0 +1,17 @@
+Escena: cobalto vs chispa en volcán, CPU difícil contra CPU difícil, 1280x720, Chrome del sistema
+
+== headless (sin ventana) ==
+duración: 20.29 s, cuadros: 1219
+fps promedio: 60.02 (mínimo 58)
+intervalo p95: 17.00 ms (máximo 20)
+ticks/s: 60.02 (60±1)
+cuadro más lento: 17.30 ms
+paso: promedio 0.159 ms, p95 0.300 ms
+render: promedio 0.380 ms, p95 0.500 ms
+pasos descartados: 0
+efectos durante la medición: {'impacto': 23, 'bloqueo': 5, 'polvo': 17, 'choque': 0}
+proyectiles: máximo simultáneo 1, muestras con alguno 6
+audio: desbloqueado True, pista pelea, RMS máximo 0.5436, sonidos {'golpe': 23, 'bloqueo': 5, 'especial': 9, 'ko': 0, 'menu': 0}
+CPU: J1 dificil, J2 dificil; fases vistas: ['combate']
+errores de consola: 0
+resultado: CUMPLE

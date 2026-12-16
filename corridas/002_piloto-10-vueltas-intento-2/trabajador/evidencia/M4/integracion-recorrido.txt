@@ -1,0 +1,19 @@
+titulo ['menu', 0, 0]
+menu ['menu', 1, 0]
+seleccion-personaje ['menu', 1, 0.124]
+seleccion-escenario ['menu', 1, 0.109]
+pelea ['pelea', 1, 0.067]
+pelea ['pelea', 1, 0.054]
+pausa ['pelea', 1, 0.077]
+congelado True {'seleccion': 0, 'opcion': 'Continuar', 'opciones': ['Continuar', 'Opciones', 'Salir al menú'], 'armado': True}
+pelea ['pelea', 1, 0.115]
+tras continuar con golpe mantenido reposo
+pausa ['pelea', 1, 0.1]
+opciones ['pelea', 1, 0.126]
+pausa ['pelea', 1, 0.097]
+menu ['menu', 1, 0.107]
+fin-pelea ['pelea', 0, 0]
+{'cursor': 0, 'opcion': 'revancha', 'ganador': 1, 'nombre': 'Tonelada', 'activo': False}
+pelea ['pelea', 1, 0.195]
+sin prueba: gancho undefined
+errores []

@@ -1,0 +1,21 @@
+✔ los 16 salen, cobran y hacen su efecto como J1 y J2 en ambas orientaciones (135.7439ms)
+✔ con 49 de energía no sale el especial 2 (cae a otro o al normal) y con 50 sí (14.0097ms)
+✔ armadura: absorbe un golpe con daño, sin aturdimiento ni empuje; el segundo interrumpe (1.3881ms)
+✔ contraataque: anula golpes altos o medios y responde; los bajos entran (4.2823ms)
+✔ cancelación desde un golpe con la secuencia y el botón pulsados durante el hitstop (4.1147ms)
+✔ Salto Felino cancela el despegue del salto, pero no un salto ya avanzado (4.0515ms)
+✔ proyectiles: uno por jugador, se anulan entre sí y se bloquean (7.6292ms)
+✔ al decidirse el round desaparece el proyectil y ya no daña (7.0106ms)
+✔ multigolpe: cada impacto conecta una sola vez (8.015ms)
+✔ la energía por URL y reiniciar() solo tienen efecto con ?prueba=1 (31.4412ms)
+✔ fuzz sembrado con secuencias de especiales: invariantes y nadie atrapado (1385.7446ms)
+✔ BUG-008: el golpe de respuesta del contraataque reparte energía (no queda NaN) (1.7464ms)
+✔ BUG-009: pegado al rival, los multigolpe conectan todos sus impactos contra los 8 (24.2202ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1851.4944

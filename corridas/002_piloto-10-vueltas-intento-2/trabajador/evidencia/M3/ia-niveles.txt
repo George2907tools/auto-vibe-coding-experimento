@@ -1,0 +1,24 @@
+INFORME DE LA IA (generado por tests/ia-niveles.test.js)
+
+NIVELES ENFRENTADOS (64 peleas por cruce; 8 personajes; lados alternos; espejo)
+  Semillas 500-563 y 7000-7063 se usaron para ajustar la tabla; 12000-12063 no se usaron (comprobación).
+  "principiante": guion que solo se acerca y ataca (golpe y patada alternos cada 20 ticks).
+  [500] dificil contra facil: gana 64, pierde 0, empata 0 (100.0 %)
+  [500] normal contra dificil: gana 12, pierde 52, empata 0 (18.8 %)
+  [500] normal contra facil: gana 64, pierde 0, empata 0 (100.0 %)
+  [500] principiante contra facil: gana 64, pierde 0, empata 0 (100.0 %)
+  [500] principiante contra normal: gana 30, pierde 34, empata 0 (46.9 %)
+  [500] principiante contra dificil: gana 15, pierde 49, empata 0 (23.4 %)
+  [7000] dificil contra facil: gana 64, pierde 0, empata 0 (100.0 %)
+  [7000] normal contra dificil: gana 6, pierde 58, empata 0 (9.4 %)
+  [7000] normal contra facil: gana 64, pierde 0, empata 0 (100.0 %)
+  [7000] principiante contra facil: gana 64, pierde 0, empata 0 (100.0 %)
+  [7000] principiante contra normal: gana 37, pierde 27, empata 0 (57.8 %)
+  [7000] principiante contra dificil: gana 14, pierde 50, empata 0 (21.9 %)
+  [12000] dificil contra facil: gana 64, pierde 0, empata 0 (100.0 %)
+  [12000] normal contra dificil: gana 8, pierde 56, empata 0 (12.5 %)
+  [12000] normal contra facil: gana 64, pierde 0, empata 0 (100.0 %)
+  [12000] principiante contra facil: gana 64, pierde 0, empata 0 (100.0 %)
+  [12000] principiante contra normal: gana 32, pierde 32, empata 0 (50.0 %)
+  [12000] principiante contra dificil: gana 18, pierde 46, empata 0 (28.1 %)
+

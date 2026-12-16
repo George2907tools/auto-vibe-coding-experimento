@@ -1,0 +1,43 @@
+test_4_recarga_con_imagenes_lentas (test_opciones.PruebaOpciones.test_4_recarga_con_imagenes_lentas)
+BUG-013: la recarga de abrir() no debe abortar imágenes aún en descarga. ... FAIL
+test_4_recarga_con_imagenes_lentas (test_opciones.PruebaOpciones.test_4_recarga_con_imagenes_lentas)
+BUG-013: la recarga de abrir() no debe abortar imágenes aún en descarga. ... FAIL
+
+======================================================================
+FAIL: test_4_recarga_con_imagenes_lentas (test_opciones.PruebaOpciones.test_4_recarga_con_imagenes_lentas)
+BUG-013: la recarga de abrir() no debe abortar imágenes aún en descarga.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\test_opciones.py", line 126, in test_4_recarga_con_imagenes_lentas
+    self.ok(bool(lentas) and not self.errores,
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\base_m4.py", line 43, in ok
+    self.assertTrue(condicion, texto)
+AssertionError: False is not true : recarga con 8 imágenes retrasadas sin peticiones abortadas ['requestfailed: http://127.0.0.1:64340//assets/fondos/mercado.png (net::ERR_ABORTED)', 'requestfailed: http://127.0.0.1:64340//assets/sprites/cobalto.png (net::ERR_ABORTED)']
+
+======================================================================
+FAIL: test_4_recarga_con_imagenes_lentas (test_opciones.PruebaOpciones.test_4_recarga_con_imagenes_lentas)
+BUG-013: la recarga de abrir() no debe abortar imágenes aún en descarga.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\base_m4.py", line 39, in tearDown
+    self.assertEqual(self.errores, [])
+AssertionError: Lists differ: ['requestfailed: http://127.0.0.1:64340//a[305 chars]ED)'] != []
+
+First list contains 4 additional elements.
+First extra element 0:
+'requestfailed: http://127.0.0.1:64340//assets/fondos/mercado.png (net::ERR_ABORTED)'
+
++ []
+- ['requestfailed: http://127.0.0.1:64340//assets/fondos/mercado.png '
+-  '(net::ERR_ABORTED)',
+-  'requestfailed: http://127.0.0.1:64340//assets/sprites/cobalto.png '
+-  '(net::ERR_ABORTED)',
+-  'requestfailed: http://127.0.0.1:64340//assets/sprites/tonelada.png '
+-  '(net::ERR_ABORTED)',
+-  'requestfailed: http://127.0.0.1:64340//assets/efectos/efectos.png '
+-  '(net::ERR_ABORTED)']
+
+----------------------------------------------------------------------
+Ran 1 test in 4.886s
+
+FAILED (failures=2)

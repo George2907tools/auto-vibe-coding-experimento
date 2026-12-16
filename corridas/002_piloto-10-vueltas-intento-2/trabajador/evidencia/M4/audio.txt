@@ -1,0 +1,14 @@
+[OK] música de menú con señal real (pico 0.1857)
+[OK] mover el cursor suena 'menu' una vez
+[OK] volumen a cero desde la pantalla: {'musica': 0, 'efectos': 0}
+[OK] volumen 0 silencia la salida (pico 0.000000)
+[OK] el volumen persiste tras recargar
+[OK] sigue en silencio tras recargar
+[OK] música de pelea con señal real
+[OK] golpe: 1 evento, 1 sonido
+[OK] bloqueo: 1 evento, 1 sonido
+[OK] especial: 1 evento, 1 sonido
+[OK] nunca dos músicas a la vez: {'max': 1, 'total': 3, 'vivas': 1}
+[OK] ko: 1 round ganado por KO, 1 sonido
+errores de consola/red: 0
+duración: 31.8 s

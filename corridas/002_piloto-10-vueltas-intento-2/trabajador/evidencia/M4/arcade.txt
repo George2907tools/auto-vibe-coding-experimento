@@ -1,0 +1,23 @@
+[OK] dificultad fácil elegida en Opciones
+pelea 1/5: Jaguara, volcan, CPU facil, rounds 2-0, victoria
+  captura arcade-progreso.png
+pelea 2/5: Tonelada, mercado, CPU facil, rounds 2-0, victoria
+pelea 3/5: Chispa, azotea, CPU facil, rounds 2-0, victoria
+pelea 4/5: Maestro Ocote, volcan, CPU facil, rounds 2-0, victoria
+pelea 5/5: Obsidiano (JEFE), eclipse, CPU normal, rounds 2-0, victoria
+[OK] escalera completa: ['jaguara', 'tonelada', 'chispa', 'ocote', 'obsidiano']
+veces que usó continuar: 0; escalera en 40.2 s
+[OK] final propio del personaje elegido
+  captura final.png
+[OK] final -> menú principal
+[OK] J1 sin tocar el teclado pierde
+  captura continuar.png
+[OK] cuenta agotada sin pulsar nada -> menú principal
+AVISO: lo que sigue FUERZA 4 victorias con reiniciar(), solo para sombra.png
+[OK] el jefe de Obsidiano es Obsidiano Sombra
+[OK] Sombra: variante sombra, vida 1320 contra 1200
+  captura sombra.png
+[OK] continuar mantiene la escalera: [2, 5, 'ventisca', 'Ventisca', 'mercado', False]
+[OK] se repite la misma pelea: ('ventisca', None, 880, 'mercado', 'normal') -> ('ventisca', None, 880, 'mercado', 'normal')
+errores de consola/red: 0
+duración: 78.9 s
