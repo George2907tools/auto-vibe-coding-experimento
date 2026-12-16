@@ -1,0 +1,2 @@
+INFORME DE LA IA (generado por tests/ia.test.js)
+

@@ -1,0 +1,1468 @@
+REGRESIÓN - vuelta 008
+Fecha: 2026-12-16T10:31:35.955Z
+Node: v24.20.0
+
+===== Node (tests/*.test.js) =====
+TAP version 13
+# Subtest: ajustes: por defecto ante datos inválidos
+ok 1 - ajustes: por defecto ante datos inválidos
+  ---
+  duration_ms: 3.3428
+  type: 'test'
+  ...
+# Subtest: ajustes: cambiar acota, persiste y avisa
+ok 2 - ajustes: cambiar acota, persiste y avisa
+  ---
+  duration_ms: 1.8739
+  type: 'test'
+  ...
+# Subtest: pausa: la tecla mantenida no confirma; continuar y Escape no avanzan la pelea
+ok 3 - pausa: la tecla mantenida no confirma; continuar y Escape no avanzan la pelea
+  ---
+  duration_ms: 1.7228
+  type: 'test'
+  ...
+# Subtest: pausa: salir al menú
+ok 4 - pausa: salir al menú
+  ---
+  duration_ms: 0.792
+  type: 'test'
+  ...
+# Subtest: opciones: volumen, dificultad y volver a la pausa
+ok 5 - opciones: volumen, dificultad y volver a la pausa
+  ---
+  duration_ms: 1.4981
+  type: 'test'
+  ...
+# Subtest: opciones: reasignar, conflicto, cancelar y restaurar
+ok 6 - opciones: reasignar, conflicto, cancelar y restaurar
+  ---
+  duration_ms: 2.3164
+  type: 'test'
+  ...
+# Subtest: los 4 fondos miden 1024x360, no son uniformes y son distintos entre sí
+ok 7 - los 4 fondos miden 1024x360, no son uniformes y son distintos entre sí
+  ---
+  duration_ms: 424.5511
+  type: 'test'
+  ...
+# Subtest: los 5 efectos de sonido son WAV PCM válidos, audibles y sin saturación
+ok 8 - los 5 efectos de sonido son WAV PCM válidos, audibles y sin saturación
+  ---
+  duration_ms: 17.3691
+  type: 'test'
+  ...
+# Subtest: las 2 pistas tienen duración razonable, pesan poco y no saltan al repetir el bucle
+ok 9 - las 2 pistas tienen duración razonable, pesan poco y no saltan al repetir el bucle
+  ---
+  duration_ms: 162.3193
+  type: 'test'
+  ...
+# Subtest: los efectos y las pistas son distintos entre sí
+ok 10 - los efectos y las pistas son distintos entre sí
+  ---
+  duration_ms: 15.3653
+  type: 'test'
+  ...
+# Subtest: cobalto: animaciones completas y coordenadas dentro de la imagen
+ok 11 - cobalto: animaciones completas y coordenadas dentro de la imagen
+  ---
+  duration_ms: 496.0376
+  type: 'test'
+  ...
+# Subtest: cobalto: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+ok 12 - cobalto: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+  ---
+  duration_ms: 0.9176
+  type: 'test'
+  ...
+# Subtest: ventisca: animaciones completas y coordenadas dentro de la imagen
+ok 13 - ventisca: animaciones completas y coordenadas dentro de la imagen
+  ---
+  duration_ms: 431.3897
+  type: 'test'
+  ...
+# Subtest: ventisca: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+ok 14 - ventisca: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+  ---
+  duration_ms: 0.6801
+  type: 'test'
+  ...
+# Subtest: tonelada: animaciones completas y coordenadas dentro de la imagen
+ok 15 - tonelada: animaciones completas y coordenadas dentro de la imagen
+  ---
+  duration_ms: 499.1561
+  type: 'test'
+  ...
+# Subtest: tonelada: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+ok 16 - tonelada: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+  ---
+  duration_ms: 1.0026
+  type: 'test'
+  ...
+# Subtest: chispa: animaciones completas y coordenadas dentro de la imagen
+ok 17 - chispa: animaciones completas y coordenadas dentro de la imagen
+  ---
+  duration_ms: 404.607
+  type: 'test'
+  ...
+# Subtest: chispa: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+ok 18 - chispa: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+  ---
+  duration_ms: 0.4076
+  type: 'test'
+  ...
+# Subtest: ocote: animaciones completas y coordenadas dentro de la imagen
+ok 19 - ocote: animaciones completas y coordenadas dentro de la imagen
+  ---
+  duration_ms: 327.1839
+  type: 'test'
+  ...
+# Subtest: ocote: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+ok 20 - ocote: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+  ---
+  duration_ms: 0.6012
+  type: 'test'
+  ...
+# Subtest: jaguara: animaciones completas y coordenadas dentro de la imagen
+ok 21 - jaguara: animaciones completas y coordenadas dentro de la imagen
+  ---
+  duration_ms: 312.945
+  type: 'test'
+  ...
+# Subtest: jaguara: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+ok 22 - jaguara: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+  ---
+  duration_ms: 0.3737
+  type: 'test'
+  ...
+# Subtest: ferro: animaciones completas y coordenadas dentro de la imagen
+ok 23 - ferro: animaciones completas y coordenadas dentro de la imagen
+  ---
+  duration_ms: 329.817
+  type: 'test'
+  ...
+# Subtest: ferro: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+ok 24 - ferro: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+  ---
+  duration_ms: 0.3789
+  type: 'test'
+  ...
+# Subtest: obsidiano: animaciones completas y coordenadas dentro de la imagen
+ok 25 - obsidiano: animaciones completas y coordenadas dentro de la imagen
+  ---
+  duration_ms: 314.1517
+  type: 'test'
+  ...
+# Subtest: obsidiano: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+ok 26 - obsidiano: cuadros no vacíos, pies en el ancla y bbox del JSON correcto
+  ---
+  duration_ms: 0.2839
+  type: 'test'
+  ...
+# Subtest: BUG-001: ningún cuadro toca el borde (sin recortes)
+ok 27 - BUG-001: ningún cuadro toca el borde (sin recortes)
+  ---
+  duration_ms: 3.7476
+  type: 'test'
+  ...
+# Subtest: BUG-002: el golpe activo sobresale claramente del reposo
+ok 28 - BUG-002: el golpe activo sobresale claramente del reposo
+  ---
+  duration_ms: 0.5981
+  type: 'test'
+  ...
+# Subtest: BUG-003: agachado mide como mucho 0,72 de la altura de reposo
+ok 29 - BUG-003: agachado mide como mucho 0,72 de la altura de reposo
+  ---
+  duration_ms: 0.3996
+  type: 'test'
+  ...
+# Subtest: BUG-004: cada personaje mide en reposo lo previsto (±3 px)
+ok 30 - BUG-004: cada personaje mide en reposo lo previsto (±3 px)
+  ---
+  duration_ms: 0.3635
+  type: 'test'
+  ...
+# Subtest: BUG-005: agachado hay apoyo en el suelo delante y detrás del ancla
+ok 31 - BUG-005: agachado hay apoyo en el suelo delante y detrás del ancla
+  ---
+  duration_ms: 2.6037
+  type: 'test'
+  ...
+# Subtest: BUG-005: agachado los dos pies están en la línea del suelo, uno a cada lado
+ok 32 - BUG-005: agachado los dos pies están en la línea del suelo, uno a cada lado
+  ---
+  duration_ms: 0.7594
+  type: 'test'
+  ...
+# Subtest: las siluetas de los 8 personajes se distinguen (IoU < 0,80 en los 28 pares)
+ok 33 - las siluetas de los 8 personajes se distinguen (IoU < 0,80 en los 28 pares)
+  ---
+  duration_ms: 29.9086
+  type: 'test'
+  ...
+# Subtest: el manifiesto apunta a archivos que existen y no omite ningún asset
+ok 34 - el manifiesto apunta a archivos que existen y no omite ningún asset
+  ---
+  duration_ms: 4.7058
+  type: 'test'
+  ...
+# Subtest: el atlas de efectos es coherente con su JSON y no tiene cuadros vacíos
+ok 35 - el atlas de efectos es coherente con su JSON y no tiene cuadros vacíos
+  ---
+  duration_ms: 23.4589
+  type: 'test'
+  ...
+# Subtest: CREDITS.md tiene exactamente una fila completa por cada archivo de assets/
+ok 36 - CREDITS.md tiene exactamente una fila completa por cada archivo de assets/
+  ---
+  duration_ms: 9.118
+  type: 'test'
+  ...
+# Subtest: música: en bucle, una sola aunque las cargas compitan
+ok 37 - música: en bucle, una sola aunque las cargas compitan
+  ---
+  duration_ms: 10.6104
+  type: 'test'
+  ...
+# Subtest: efectos: una vez por llamada y KO una sola vez
+ok 38 - efectos: una vez por llamada y KO una sola vez
+  ---
+  duration_ms: 2.8517
+  type: 'test'
+  ...
+# Subtest: volumen separado, 0 silencia y sigue a los ajustes
+ok 39 - volumen separado, 0 silencia y sigue a los ajustes
+  ---
+  duration_ms: 1.0256
+  type: 'test'
+  ...
+# Subtest: los fallos de audio se ignoran
+ok 40 - los fallos de audio se ignoran
+  ---
+  duration_ms: 6.2898
+  type: 'test'
+  ...
+# Subtest: 10 s a 30 Hz producen 600 pasos sin descartes
+ok 41 - 10 s a 30 Hz producen 600 pasos sin descartes
+  ---
+  duration_ms: 2.4849
+  type: 'test'
+  ...
+# Subtest: 10 s a 60 Hz producen 600 pasos sin descartes
+ok 42 - 10 s a 60 Hz producen 600 pasos sin descartes
+  ---
+  duration_ms: 0.6348
+  type: 'test'
+  ...
+# Subtest: 10 s a 75 Hz producen 600 pasos sin descartes
+ok 43 - 10 s a 75 Hz producen 600 pasos sin descartes
+  ---
+  duration_ms: 0.5448
+  type: 'test'
+  ...
+# Subtest: 10 s a 144 Hz producen 600 pasos sin descartes
+ok 44 - 10 s a 144 Hz producen 600 pasos sin descartes
+  ---
+  duration_ms: 0.7051
+  type: 'test'
+  ...
+# Subtest: rAF a 60 Hz con fluctuación da un paso por cuadro
+ok 45 - rAF a 60 Hz con fluctuación da un paso por cuadro
+  ---
+  duration_ms: 1.6472
+  type: 'test'
+  ...
+# Subtest: tope de 5 pasos y cuenta de descartados
+ok 46 - tope de 5 pasos y cuenta de descartados
+  ---
+  duration_ms: 1.4424
+  type: 'test'
+  ...
+# Subtest: percentil por rango más cercano
+ok 47 - percentil por rango más cercano
+  ---
+  duration_ms: 0.4651
+  type: 'test'
+  ...
+# Subtest: el bucle mide la ventana completa de 10 s y se puede reiniciar
+ok 48 - el bucle mide la ventana completa de 10 s y se puede reiniciar
+  ---
+  duration_ms: 2.7423
+  type: 'test'
+  ...
+# Subtest: escala entera cuando cabe y fraccionaria si no
+ok 49 - escala entera cuando cabe y fraccionaria si no
+  ---
+  duration_ms: 0.6253
+  type: 'test'
+  ...
+# Subtest: gestor de escenas: solo avanza la superior y dibuja todas
+ok 50 - gestor de escenas: solo avanza la superior y dibuja todas
+  ---
+  duration_ms: 1.3724
+  type: 'test'
+  ...
+# Subtest: las cajas se reflejan según la orientación
+ok 51 - las cajas se reflejan según la orientación
+  ---
+  duration_ms: 2.8642
+  type: 'test'
+  ...
+# Subtest: tocarse por el borde no es intersección
+ok 52 - tocarse por el borde no es intersección
+  ---
+  duration_ms: 0.3457
+  type: 'test'
+  ...
+# Subtest: hurtbox según postura; derribado o levantándose no tiene
+ok 53 - hurtbox según postura; derribado o levantándose no tiene
+  ---
+  duration_ms: 1.8234
+  type: 'test'
+  ...
+# Subtest: la caja de ataque solo existe en la fase activa y antes de conectar
+ok 54 - la caja de ataque solo existe en la fase activa y antes de conectar
+  ---
+  duration_ms: 1.2618
+  type: 'test'
+  ...
+# Subtest: el ancho de empuje separa los torsos sin cambiar la caja de daño
+ok 55 - el ancho de empuje separa los torsos sin cambiar la caja de daño
+  ---
+  duration_ms: 7.0866
+  type: 'test'
+  ...
+# Subtest: a distancia de empuje los ataques alcanzan (64 parejas, ambas orientaciones)
+ok 56 - a distancia de empuje los ataques alcanzan (64 parejas, ambas orientaciones)
+  ---
+  duration_ms: 668.2277
+  type: 'test'
+  ...
+# Subtest: informe: golpe de pie que pasa por encima de un rival agachado
+ok 57 - informe: golpe de pie que pasa por encima de un rival agachado
+  ---
+  duration_ms: 47.6158
+  type: 'test'
+  ...
+# 7/64: tonelada>ventisca tonelada>ocote tonelada>ferro jaguara>ocote ferro>ventisca ferro>ocote obsidiano>ocote
+# Subtest: la cámara inicial centra a los dos
+ok 58 - la cámara inicial centra a los dos
+  ---
+  duration_ms: 3.6412
+  type: 'test'
+  ...
+# Subtest: la cámara sigue el punto medio
+ok 59 - la cámara sigue el punto medio
+  ---
+  duration_ms: 4.8199
+  type: 'test'
+  ...
+# Subtest: la cámara se detiene en los dos bordes
+ok 60 - la cámara se detiene en los dos bordes
+  ---
+  duration_ms: 17.141
+  type: 'test'
+  ...
+# Subtest: separación máxima al caminar y al saltar en sentidos opuestos
+ok 61 - separación máxima al caminar y al saltar en sentidos opuestos
+  ---
+  duration_ms: 19.8724
+  type: 'test'
+  ...
+# Subtest: quien se queda quieto no es arrastrado por la separación máxima
+ok 62 - quien se queda quieto no es arrastrado por la separación máxima
+  ---
+  duration_ms: 4.3788
+  type: 'test'
+  ...
+# Subtest: invariantes con entradas aleatorias sembradas (64 parejas, miles de ticks)
+ok 63 - invariantes con entradas aleatorias sembradas (64 parejas, miles de ticks)
+  ---
+  duration_ms: 523.2492
+  type: 'test'
+  ...
+# Subtest: 16 especiales: 2 por personaje, costos, proyectiles y animaciones válidas
+ok 64 - 16 especiales: 2 por personaje, costos, proyectiles y animaciones válidas
+  ---
+  duration_ms: 4.9045
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: cometa_azul en ambas orientaciones
+ok 65 - secuencia y límites: cometa_azul en ambas orientaciones
+  ---
+  duration_ms: 1.8404
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: plancha_cobalto en ambas orientaciones
+ok 66 - secuencia y límites: plancha_cobalto en ambas orientaciones
+  ---
+  duration_ms: 2.0918
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: remolino en ambas orientaciones
+ok 67 - secuencia y límites: remolino en ambas orientaciones
+  ---
+  duration_ms: 0.8168
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: aguja_de_hielo en ambas orientaciones
+ok 68 - secuencia y límites: aguja_de_hielo en ambas orientaciones
+  ---
+  duration_ms: 0.5194
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: terremoto en ambas orientaciones
+ok 69 - secuencia y límites: terremoto en ambas orientaciones
+  ---
+  duration_ms: 0.3538
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: embestida en ambas orientaciones
+ok 70 - secuencia y límites: embestida en ambas orientaciones
+  ---
+  duration_ms: 0.3323
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: bobina en ambas orientaciones
+ok 71 - secuencia y límites: bobina en ambas orientaciones
+  ---
+  duration_ms: 0.5383
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: descarga_total en ambas orientaciones
+ok 72 - secuencia y límites: descarga_total en ambas orientaciones
+  ---
+  duration_ms: 0.622
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: palmada_del_abuelo en ambas orientaciones
+ok 73 - secuencia y límites: palmada_del_abuelo en ambas orientaciones
+  ---
+  duration_ms: 0.8481
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: siesta_enganosa en ambas orientaciones
+ok 74 - secuencia y límites: siesta_enganosa en ambas orientaciones
+  ---
+  duration_ms: 0.3221
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: zarpazo_rasante en ambas orientaciones
+ok 75 - secuencia y límites: zarpazo_rasante en ambas orientaciones
+  ---
+  duration_ms: 0.2489
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: salto_felino en ambas orientaciones
+ok 76 - secuencia y límites: salto_felino en ambas orientaciones
+  ---
+  duration_ms: 0.5846
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: martillo en ambas orientaciones
+ok 77 - secuencia y límites: martillo en ambas orientaciones
+  ---
+  duration_ms: 0.2718
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: piston_doble en ambas orientaciones
+ok 78 - secuencia y límites: piston_doble en ambas orientaciones
+  ---
+  duration_ms: 0.3351
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: esfera_eclipse en ambas orientaciones
+ok 79 - secuencia y límites: esfera_eclipse en ambas orientaciones
+  ---
+  duration_ms: 0.354
+  type: 'test'
+  ...
+# Subtest: secuencia y límites: noche_total en ambas orientaciones
+ok 80 - secuencia y límites: noche_total en ambas orientaciones
+  ---
+  duration_ms: 0.3378
+  type: 'test'
+  ...
+# Subtest: sufijo de Obsidiano con energía 49 y 50
+ok 81 - sufijo de Obsidiano con energía 49 y 50
+  ---
+  duration_ms: 0.6318
+  type: 'test'
+  ...
+# Subtest: sin energía y casos que no son sufijo
+ok 82 - sin energía y casos que no son sufijo
+  ---
+  duration_ms: 0.3541
+  type: 'test'
+  ...
+# Subtest: una dirección posterior anula la secuencia; entre pasos anteriores se tolera
+ok 83 - una dirección posterior anula la secuencia; entre pasos anteriores se tolera
+  ---
+  duration_ms: 0.2516
+  type: 'test'
+  ...
+# Subtest: la orientación es la del tick de la pulsación
+ok 84 - la orientación es la del tick de la pulsación
+  ---
+  duration_ms: 0.2096
+  type: 'test'
+  ...
+# Subtest: botón durante el hitstop, búfer circular y vaciar
+ok 85 - botón durante el hitstop, búfer circular y vaciar
+  ---
+  duration_ms: 0.4862
+  type: 'test'
+  ...
+# Subtest: Salto Felino: ventana de despegue, energía y sin Ab
+ok 86 - Salto Felino: ventana de despegue, energía y sin Ab
+  ---
+  duration_ms: 0.3782
+  type: 'test'
+  ...
+# Subtest: búfer: caben las ventanas máximas del plan en una secuencia de 3 pasos
+ok 87 - búfer: caben las ventanas máximas del plan en una secuencia de 3 pasos
+  ---
+  duration_ms: 0.2833
+  type: 'test'
+  ...
+# Subtest: todas las combinaciones de altura y bloqueo, con ambas orientaciones
+ok 88 - todas las combinaciones de altura y bloqueo, con ambas orientaciones
+  ---
+  duration_ms: 103.2992
+  type: 'test'
+  ...
+# Subtest: no se bloquea atacando, en el aire ni de espaldas
+ok 89 - no se bloquea atacando, en el aire ni de espaldas
+  ---
+  duration_ms: 3.175
+  type: 'test'
+  ...
+# Subtest: golpe mutuo en el mismo tick: ambos reciben daño
+ok 90 - golpe mutuo en el mismo tick: ambos reciben daño
+  ---
+  duration_ms: 1.9539
+  type: 'test'
+  ...
+# Subtest: doble KO en el mismo tick
+ok 91 - doble KO en el mismo tick
+  ---
+  duration_ms: 1.7656
+  type: 'test'
+  ...
+# Subtest: cada ataque impacta una sola vez y dos cuerpos quietos nunca se dañan
+ok 92 - cada ataque impacta una sola vez y dos cuerpos quietos nunca se dañan
+  ---
+  duration_ms: 9.7438
+  type: 'test'
+  ...
+# Subtest: retroceso, aturdimiento, hitstop y recuperación
+ok 93 - retroceso, aturdimiento, hitstop y recuperación
+  ---
+  duration_ms: 1.6024
+  type: 'test'
+  ...
+# Subtest: un botón pulsado durante el hitstop sale al terminar
+ok 94 - un botón pulsado durante el hitstop sale al terminar
+  ---
+  duration_ms: 1.553
+  type: 'test'
+  ...
+# Subtest: en la esquina el retroceso pasa al atacante
+ok 95 - en la esquina el retroceso pasa al atacante
+  ---
+  duration_ms: 3.6451
+  type: 'test'
+  ...
+# Subtest: el daño usa los multiplicadores de atacante y defensor
+ok 96 - el daño usa los multiplicadores de atacante y defensor
+  ---
+  duration_ms: 0.4243
+  type: 'test'
+  ...
+# Subtest: derribo sin KO: cae, se levanta invulnerable y vuelve a actuar
+ok 97 - derribo sin KO: cae, se levanta invulnerable y vuelve a actuar
+  ---
+  duration_ms: 2.2944
+  type: 'test'
+  ...
+# Subtest: KO en el aire termina tendido en el suelo y permanece
+ok 98 - KO en el aire termina tendido en el suelo y permanece
+  ---
+  duration_ms: 2.944
+  type: 'test'
+  ...
+# Subtest: reiniciarRound restaura vida y posiciones y conserva lo indicado
+ok 99 - reiniciarRound restaura vida y posiciones y conserva lo indicado
+  ---
+  duration_ms: 2.054
+  type: 'test'
+  ...
+# Subtest: ignorarEntradas no deja acciones atascadas con teclas mantenidas
+ok 100 - ignorarEntradas no deja acciones atascadas con teclas mantenidas
+  ---
+  duration_ms: 3.1885
+  type: 'test'
+  ...
+# Subtest: cifra de golpes para el KO (64 parejas, media de golpe y patada)
+ok 101 - cifra de golpes para el KO (64 parejas, media de golpe y patada)
+  ---
+  duration_ms: 0.922
+  type: 'test'
+  ...
+# golpes para KO: mínimo 11, media 15.7, máximo 23
+# Subtest: fuzz sembrado: nadie sale del escenario ni queda atrapado
+ok 102 - fuzz sembrado: nadie sale del escenario ni queda atrapado
+  ---
+  duration_ms: 734.3387
+  type: 'test'
+  ...
+# combo máximo sin especial: 3 golpes, 23.9 % de la vida (tonelada a ocote)
+# peor encierro: 49 ticks; combo máximo: 4; daño máximo de combo: 23.9 % de la vida
+# combo más largo con especial: 5 golpes (ventisca a cobalto: golpe+patada+aguja_de_hielo, esquina 0)
+# daño máximo de combo con especial: 36.9 % de la vida (tonelada a ocote: golpe_agachado+golpe+patada+embestida, esquina 0)
+# especiales que enlazan tras normales: cometa_azul, plancha_cobalto, remolino, aguja_de_hielo, terremoto, embestida, bobina, descarga_total, palmada_del_abuelo, zarpazo_rasante, salto_felino, martillo, piston_doble, esfera_eclipse, noche_total
+# acoso con especiales: peor encierro 116 ticks, combo máximo 5
+# Subtest: los 8 encadenan golpe_agachado, golpe y patada contra los 8, en centro y esquina
+ok 103 - los 8 encadenan golpe_agachado, golpe y patada contra los 8, en centro y esquina
+  ---
+  duration_ms: 858.5053
+  type: 'test'
+  ...
+# Subtest: el daño se escala 100/90/80 con mínimo 50 % y el aviso cuenta desde 2
+ok 104 - el daño se escala 100/90/80 con mínimo 50 % y el aviso cuenta desde 2
+  ---
+  duration_ms: 4.4285
+  type: 'test'
+  ...
+# Subtest: los bloqueos permiten cancelar pero no suman
+ok 105 - los bloqueos permiten cancelar pero no suman
+  ---
+  duration_ms: 3.0418
+  type: 'test'
+  ...
+# Subtest: solo se cancela si conectó, dentro de la ventana y avanzando en la cadena
+ok 106 - solo se cancela si conectó, dentro de la ventana y avanzando en la cadena
+  ---
+  duration_ms: 1.3819
+  type: 'test'
+  ...
+# Subtest: ni repetir ataques ni cadenas encierra al rival, tampoco en la esquina
+ok 107 - ni repetir ataques ni cadenas encierra al rival, tampoco en la esquina
+  ---
+  duration_ms: 16467.3067
+  type: 'test'
+  ...
+# Subtest: combos con especial en los 64 pares: máximo de golpes y de daño
+ok 108 - combos con especial en los 64 pares: máximo de golpes y de daño
+  ---
+  duration_ms: 1852.0173
+  type: 'test'
+  ...
+# Subtest: repetir especiales con energía sin límite no encierra al rival
+ok 109 - repetir especiales con energía sin límite no encierra al rival
+  ---
+  duration_ms: 3394.5646
+  type: 'test'
+  ...
+# Subtest: valores por defecto válidos
+ok 110 - valores por defecto válidos
+  ---
+  duration_ms: 4.8305
+  type: 'test'
+  ...
+# Subtest: reasignar persiste y se recupera al recargar
+ok 111 - reasignar persiste y se recupera al recargar
+  ---
+  duration_ms: 0.7078
+  type: 'test'
+  ...
+# Subtest: rechaza conflictos, teclas de sistema y datos erróneos
+ok 112 - rechaza conflictos, teclas de sistema y datos erróneos
+  ---
+  duration_ms: 0.6767
+  type: 'test'
+  ...
+# Subtest: restaurar vuelve a los valores por defecto y persiste
+ok 113 - restaurar vuelve a los valores por defecto y persiste
+  ---
+  duration_ms: 0.4046
+  type: 'test'
+  ...
+# Subtest: datos guardados inválidos dan los valores por defecto
+ok 114 - datos guardados inválidos dan los valores por defecto
+  ---
+  duration_ms: 0.8939
+  type: 'test'
+  ...
+# Subtest: un almacén que falla no rompe el juego
+ok 115 - un almacén que falla no rompe el juego
+  ---
+  duration_ms: 0.3708
+  type: 'test'
+  ...
+# Subtest: el gancho de pruebas solo existe con ?prueba=1 y reasigna de verdad
+ok 116 - el gancho de pruebas solo existe con ?prueba=1 y reasigna de verdad
+  ---
+  duration_ms: 0.723
+  type: 'test'
+  ...
+# Subtest: BUG-007: quien ataca se dibuja por delante del rival, sea J1 o J2
+ok 117 - BUG-007: quien ataca se dibuja por delante del rival, sea J1 o J2
+  ---
+  duration_ms: 6.6189
+  type: 'test'
+  ...
+# Subtest: golpe: el atacante gana pegar × multiplicador y el defensor gana recibir
+ok 118 - golpe: el atacante gana pegar × multiplicador y el defensor gana recibir
+  ---
+  duration_ms: 2.5098
+  type: 'test'
+  ...
+# Subtest: bloqueo: solo gana el que bloquea, sin multiplicador
+ok 119 - bloqueo: solo gana el que bloquea, sin multiplicador
+  ---
+  duration_ms: 1.3935
+  type: 'test'
+  ...
+# Subtest: golpes mutuos suman a ambos y otros eventos no dan energía
+ok 120 - golpes mutuos suman a ambos y otros eventos no dan energía
+  ---
+  duration_ms: 0.299
+  type: 'test'
+  ...
+# Subtest: la energía queda entre 0 y 100
+ok 121 - la energía queda entre 0 y 100
+  ---
+  duration_ms: 0.2807
+  type: 'test'
+  ...
+# Subtest: forma exacta del estado por jugador
+ok 122 - forma exacta del estado por jugador
+  ---
+  duration_ms: 4.9662
+  type: 'test'
+  ...
+# Subtest: mantenido y flanco, independientes por jugador
+ok 123 - mantenido y flanco, independientes por jugador
+  ---
+  duration_ms: 1.5578
+  type: 'test'
+  ...
+# Subtest: pulsación más corta que un tick no se pierde
+ok 124 - pulsación más corta que un tick no se pierde
+  ---
+  duration_ms: 0.6646
+  type: 'test'
+  ...
+# Subtest: soltar y volver a pulsar entre dos ticks cuenta como nueva pulsación
+ok 125 - soltar y volver a pulsar entre dos ticks cuenta como nueva pulsación
+  ---
+  duration_ms: 0.6413
+  type: 'test'
+  ...
+# Subtest: event.repeat no genera flancos ni revive teclas soltadas
+ok 126 - event.repeat no genera flancos ni revive teclas soltadas
+  ---
+  duration_ms: 0.7303
+  type: 'test'
+  ...
+# Subtest: direcciones opuestas dan neutro y al soltar una vuelve la otra
+ok 127 - direcciones opuestas dan neutro y al soltar una vuelve la otra
+  ---
+  duration_ms: 0.7039
+  type: 'test'
+  ...
+# Subtest: blur y pestaña oculta sueltan todo
+ok 128 - blur y pestaña oculta sueltan todo
+  ---
+  duration_ms: 0.7069
+  type: 'test'
+  ...
+# Subtest: preventDefault solo en teclas asignadas
+ok 129 - preventDefault solo en teclas asignadas
+  ---
+  duration_ms: 0.5288
+  type: 'test'
+  ...
+# Subtest: reasignar cambia la tecla que responde
+ok 130 - reasignar cambia la tecla que responde
+  ---
+  duration_ms: 2.098
+  type: 'test'
+  ...
+# Subtest: destruir deja de escuchar
+ok 131 - destruir deja de escuchar
+  ---
+  duration_ms: 0.6528
+  type: 'test'
+  ...
+# Subtest: sistema: Enter, Escape y pausa con flanco; otras teclas solo como "cualquiera"
+ok 132 - sistema: Enter, Escape y pausa con flanco; otras teclas solo como "cualquiera"
+  ---
+  duration_ms: 0.6605
+  type: 'test'
+  ...
+# Subtest: los 16 salen, cobran y hacen su efecto como J1 y J2 en ambas orientaciones
+ok 133 - los 16 salen, cobran y hacen su efecto como J1 y J2 en ambas orientaciones
+  ---
+  duration_ms: 133.7304
+  type: 'test'
+  ...
+# Subtest: con 49 de energía no sale el especial 2 (cae a otro o al normal) y con 50 sí
+ok 134 - con 49 de energía no sale el especial 2 (cae a otro o al normal) y con 50 sí
+  ---
+  duration_ms: 14.3958
+  type: 'test'
+  ...
+# Subtest: armadura: absorbe un golpe con daño, sin aturdimiento ni empuje; el segundo interrumpe
+ok 135 - armadura: absorbe un golpe con daño, sin aturdimiento ni empuje; el segundo interrumpe
+  ---
+  duration_ms: 1.652
+  type: 'test'
+  ...
+# Subtest: contraataque: anula golpes altos o medios y responde; los bajos entran
+ok 136 - contraataque: anula golpes altos o medios y responde; los bajos entran
+  ---
+  duration_ms: 4.4888
+  type: 'test'
+  ...
+# Subtest: cancelación desde un golpe con la secuencia y el botón pulsados durante el hitstop
+ok 137 - cancelación desde un golpe con la secuencia y el botón pulsados durante el hitstop
+  ---
+  duration_ms: 4.7996
+  type: 'test'
+  ...
+# Subtest: Salto Felino cancela el despegue del salto, pero no un salto ya avanzado
+ok 138 - Salto Felino cancela el despegue del salto, pero no un salto ya avanzado
+  ---
+  duration_ms: 3.6411
+  type: 'test'
+  ...
+# Subtest: proyectiles: uno por jugador, se anulan entre sí y se bloquean
+ok 139 - proyectiles: uno por jugador, se anulan entre sí y se bloquean
+  ---
+  duration_ms: 5.3557
+  type: 'test'
+  ...
+# Subtest: al decidirse el round desaparece el proyectil y ya no daña
+ok 140 - al decidirse el round desaparece el proyectil y ya no daña
+  ---
+  duration_ms: 6.68
+  type: 'test'
+  ...
+# Subtest: multigolpe: cada impacto conecta una sola vez
+ok 141 - multigolpe: cada impacto conecta una sola vez
+  ---
+  duration_ms: 6.7717
+  type: 'test'
+  ...
+# Subtest: la energía por URL y reiniciar() solo tienen efecto con ?prueba=1
+ok 142 - la energía por URL y reiniciar() solo tienen efecto con ?prueba=1
+  ---
+  duration_ms: 33.8892
+  type: 'test'
+  ...
+# Subtest: fuzz sembrado con secuencias de especiales: invariantes y nadie atrapado
+ok 143 - fuzz sembrado con secuencias de especiales: invariantes y nadie atrapado
+  ---
+  duration_ms: 1464.9356
+  type: 'test'
+  ...
+# Subtest: BUG-008: el golpe de respuesta del contraataque reparte energía (no queda NaN)
+ok 144 - BUG-008: el golpe de respuesta del contraataque reparte energía (no queda NaN)
+  ---
+  duration_ms: 2.0223
+  type: 'test'
+  ...
+# Subtest: BUG-009: pegado al rival, los multigolpe conectan todos sus impactos contra los 8
+ok 145 - BUG-009: pegado al rival, los multigolpe conectan todos sus impactos contra los 8
+  ---
+  duration_ms: 24.8356
+  type: 'test'
+  ...
+# Subtest: la tabla de movimiento cubre a los 8 personajes
+ok 146 - la tabla de movimiento cubre a los 8 personajes
+  ---
+  duration_ms: 2.3691
+  type: 'test'
+  ...
+# Subtest: caminar avanza a la velocidad del personaje y vuelve a reposo
+ok 147 - caminar avanza a la velocidad del personaje y vuelve a reposo
+  ---
+  duration_ms: 4.0802
+  type: 'test'
+  ...
+# Subtest: izquierda y derecha a la vez no mueven
+ok 148 - izquierda y derecha a la vez no mueven
+  ---
+  duration_ms: 0.4453
+  type: 'test'
+  ...
+# Subtest: salto vertical: sube, no se desplaza y aterriza
+ok 149 - salto vertical: sube, no se desplaza y aterriza
+  ---
+  duration_ms: 2.9025
+  type: 'test'
+  ...
+# Subtest: salto diagonal: la dirección se fija al despegar
+ok 150 - salto diagonal: la dirección se fija al despegar
+  ---
+  duration_ms: 0.5692
+  type: 'test'
+  ...
+# Subtest: agacharse reduce la altura y bloquea el desplazamiento
+ok 151 - agacharse reduce la altura y bloquea el desplazamiento
+  ---
+  duration_ms: 1.4578
+  type: 'test'
+  ...
+# Subtest: empuje: caminar contra el rival no encima los cuerpos
+ok 152 - empuje: caminar contra el rival no encima los cuerpos
+  ---
+  duration_ms: 3.2445
+  type: 'test'
+  ...
+# Subtest: límites: nadie sale de los límites del escenario y un cuerpo ancho no sale del mundo
+ok 153 - límites: nadie sale de los límites del escenario y un cuerpo ancho no sale del mundo
+  ---
+  duration_ms: 3.2938
+  type: 'test'
+  ...
+# Subtest: esquina izquierdo: empujar al arrinconado no encima los cuerpos
+ok 154 - esquina izquierdo: empujar al arrinconado no encima los cuerpos
+  ---
+  duration_ms: 3.8281
+  type: 'test'
+  ...
+# Subtest: esquina izquierdo: caer encima del arrinconado separa al aterrizar
+ok 155 - esquina izquierdo: caer encima del arrinconado separa al aterrizar
+  ---
+  duration_ms: 15.2048
+  type: 'test'
+  ...
+# Subtest: esquina derecho: empujar al arrinconado no encima los cuerpos
+ok 156 - esquina derecho: empujar al arrinconado no encima los cuerpos
+  ---
+  duration_ms: 1.6608
+  type: 'test'
+  ...
+# Subtest: esquina derecho: caer encima del arrinconado separa al aterrizar
+ok 157 - esquina derecho: caer encima del arrinconado separa al aterrizar
+  ---
+  duration_ms: 9.8771
+  type: 'test'
+  ...
+# Subtest: saltar por encima: el de tierra gira al cruzar, el del aire al aterrizar
+ok 158 - saltar por encima: el de tierra gira al cruzar, el del aire al aterrizar
+  ---
+  duration_ms: 1.0421
+  type: 'test'
+  ...
+# Subtest: mantener golpe o patada sin flanco de pulsación no ataca
+ok 159 - mantener golpe o patada sin flanco de pulsación no ataca
+  ---
+  duration_ms: 0.4303
+  type: 'test'
+  ...
+# Subtest: nivel inválido usa normal y la salida tiene el formato del teclado
+ok 160 - nivel inválido usa normal y la salida tiene el formato del teclado
+  ---
+  duration_ms: 4.1687
+  type: 'test'
+  ...
+# Subtest: cada nivel, con los 8 personajes, camina, ataca, bloquea y usa especiales
+ok 161 - cada nivel, con los 8 personajes, camina, ataca, bloquea y usa especiales
+  ---
+  duration_ms: 2017.4579
+  type: 'test'
+  ...
+# Subtest: defensa (ataques de arranque >= 6 ticks): fácil <=20 %, normal 30-50 %, difícil >=55 %
+ok 162 - defensa (ataques de arranque >= 6 ticks): fácil <=20 %, normal 30-50 %, difícil >=55 %
+  ---
+  duration_ms: 9903.8464
+  type: 'test'
+  ...
+# Subtest: retardo real y control: difícil se cubre solo cuando ve un ataque, nunca antes del retardo
+ok 163 - retardo real y control: difícil se cubre solo cuando ve un ataque, nunca antes del retardo
+  ---
+  duration_ms: 38.2865
+  type: 'test'
+  ...
+# Subtest: no lee entradas, búfer ni azar de la pelea
+ok 164 - no lee entradas, búfer ni azar de la pelea
+  ---
+  duration_ms: 3.0517
+  type: 'test'
+  ...
+# Subtest: niveles enfrentados: difícil > normal > fácil, difícil vencible y fácil para principiantes
+ok 165 - niveles enfrentados: difícil > normal > fácil, difícil vencible y fácil para principiantes
+  ---
+  duration_ms: 19507.3517
+  type: 'test'
+  ...
+# Subtest: robustez: peleas completas entre personajes distintos, sin estados inválidos ni atascos
+ok 166 - robustez: peleas completas entre personajes distintos, sin estados inválidos ni atascos
+  ---
+  duration_ms: 666.4668
+  type: 'test'
+  ...
+# Subtest: determinismo: misma semilla, mismo resultado; reiniciar repite
+ok 167 - determinismo: misma semilla, mismo resultado; reiniciar repite
+  ---
+  duration_ms: 43.3754
+  type: 'test'
+  ...
+# Subtest: título: cualquier tecla lleva al menú, pero no una arrastrada
+ok 168 - título: cualquier tecla lleva al menú, pero no una arrastrada
+  ---
+  duration_ms: 3.9765
+  type: 'test'
+  ...
+# Subtest: menú: recorre las tres opciones, vuelve al título y tolera no tener audio
+ok 169 - menú: recorre las tres opciones, vuelve al título y tolera no tener audio
+  ---
+  duration_ms: 1.2074
+  type: 'test'
+  ...
+# Subtest: una tecla mantenida al entrar hay que soltarla antes de confirmar
+ok 170 - una tecla mantenida al entrar hay que soltarla antes de confirmar
+  ---
+  duration_ms: 0.5552
+  type: 'test'
+  ...
+# Subtest: versus: cada jugador elige con sus teclas, cancela y puede repetir
+ok 171 - versus: cada jugador elige con sus teclas, cancela y puede repetir
+  ---
+  duration_ms: 1.7208
+  type: 'test'
+  ...
+# Subtest: arcade: solo elige J1 y el rival sale de la semilla, distinto
+ok 172 - arcade: solo elige J1 y el rival sale de la semilla, distinto
+  ---
+  duration_ms: 9.9759
+  type: 'test'
+  ...
+# Subtest: escenario: elige entre 4, completa la config y permite volver
+ok 173 - escenario: elige entre 4, completa la config y permite volver
+  ---
+  duration_ms: 9.8265
+  type: 'test'
+  ...
+# Subtest: fin de pelea: espera, revancha y menú
+ok 174 - fin de pelea: espera, revancha y menú
+  ---
+  duration_ms: 2.1422
+  type: 'test'
+  ...
+# Subtest: el gestor llama salir() al quitar y al cambiar
+ok 175 - el gestor llama salir() al quitar y al cambiar
+  ---
+  duration_ms: 0.4548
+  type: 'test'
+  ...
+# Subtest: fichas: 8 personajes con estilo y cifras dentro de la escala
+ok 176 - fichas: 8 personajes con estilo y cifras dentro de la escala
+  ---
+  duration_ms: 0.7707
+  type: 'test'
+  ...
+# Subtest: texto: tildes, diéresis, eñe y signos de apertura visibles
+ok 177 - texto: tildes, diéresis, eñe y signos de apertura visibles
+  ---
+  duration_ms: 2.2665
+  type: 'test'
+  ...
+# Subtest: nadie actúa durante "ROUND 1" y "FIGHT"; el cronómetro no corre
+ok 178 - nadie actúa durante "ROUND 1" y "FIGHT"; el cronómetro no corre
+  ---
+  duration_ms: 8.7738
+  type: 'test'
+  ...
+# Subtest: golpe mantenido desde el anuncio no ataca; dirección mantenida sí camina y al soltar para
+ok 179 - golpe mantenido desde el anuncio no ataca; dirección mantenida sí camina y al soltar para
+  ---
+  duration_ms: 6.2373
+  type: 'test'
+  ...
+# Subtest: energía: pegar, recibir y bloquear durante la pelea
+ok 180 - energía: pegar, recibir y bloquear durante la pelea
+  ---
+  duration_ms: 8.2168
+  type: 'test'
+  ...
+# Subtest: round completo por KO, pose de victoria y reinicio con la energía conservada
+ok 181 - round completo por KO, pose de victoria y reinicio con la energía conservada
+  ---
+  duration_ms: 8.8832
+  type: 'test'
+  ...
+# Subtest: KO en el aire: cae al suelo durante el resultado y allí se queda
+ok 182 - KO en el aire: cae al suelo durante el resultado y allí se queda
+  ---
+  duration_ms: 9.3636
+  type: 'test'
+  ...
+# Subtest: tiempo agotado: un ataque a medias ya no cambia el round decidido
+ok 183 - tiempo agotado: un ataque a medias ya no cambia el round decidido
+  ---
+  duration_ms: 3.7542
+  type: 'test'
+  ...
+# Subtest: 2-0: la pelea termina, se muestra al ganador y nada más cambia
+ok 184 - 2-0: la pelea termina, se muestra al ganador y nada más cambia
+  ---
+  duration_ms: 17.584
+  type: 'test'
+  ...
+# Subtest: lanza reflejado según la orientación, uno por jugador
+ok 185 - lanza reflejado según la orientación, uno por jugador
+  ---
+  duration_ms: 3.0856
+  type: 'test'
+  ...
+# Subtest: avanza y sale por vida o por los bordes
+ok 186 - avanza y sale por vida o por los bordes
+  ---
+  duration_ms: 0.6978
+  type: 'test'
+  ...
+# Subtest: dos proyectiles enemigos se anulan
+ok 187 - dos proyectiles enemigos se anulan
+  ---
+  duration_ms: 0.7707
+  type: 'test'
+  ...
+# Subtest: encuentro con armadura y contraataque; vaciar
+ok 188 - encuentro con armadura y contraataque; vaciar
+  ---
+  duration_ms: 0.352
+  type: 'test'
+  ...
+# Subtest: el detector ignora comentarios y encuentra usos reales
+ok 189 - el detector ignora comentarios y encuentra usos reales
+  ---
+  duration_ms: 2.1259
+  type: 'test'
+  ...
+# Subtest: src/logica, src/ia y src/datos son puros
+ok 190 - src/logica, src/ia y src/datos son puros
+  ---
+  duration_ms: 19.542
+  type: 'test'
+  ...
+# Subtest: numera a partir de la vuelta más alta existente
+ok 191 - numera a partir de la vuelta más alta existente
+  ---
+  duration_ms: 16.1656
+  type: 'test'
+  ...
+# Subtest: repetir una vuelta guarda -r2, -r3 sin sobrescribir ni alterar la numeración
+ok 192 - repetir una vuelta guarda -r2, -r3 sin sobrescribir ni alterar la numeración
+  ---
+  duration_ms: 23.6032
+  type: 'test'
+  ...
+# Subtest: extrae los conteos de la salida de los runners
+ok 193 - extrae los conteos de la salida de los runners
+  ---
+  duration_ms: 3.8646
+  type: 'test'
+  ...
+# Subtest: misma semilla y mismas entradas dan el mismo estado
+ok 194 - misma semilla y mismas entradas dan el mismo estado
+  ---
+  duration_ms: 71.4478
+  type: 'test'
+  ...
+# Subtest: entradas distintas dan estado distinto
+ok 195 - entradas distintas dan estado distinto
+  ---
+  duration_ms: 36.8878
+  type: 'test'
+  ...
+# Subtest: la semilla forma parte del estado
+ok 196 - la semilla forma parte del estado
+  ---
+  duration_ms: 35.3438
+  type: 'test'
+  ...
+# Subtest: misma semilla, misma secuencia en [0,1)
+ok 197 - misma semilla, misma secuencia en [0,1)
+  ---
+  duration_ms: 6.4918
+  type: 'test'
+  ...
+# Subtest: estado() permite reanudar la secuencia
+ok 198 - estado() permite reanudar la secuencia
+  ---
+  duration_ms: 0.4512
+  type: 'test'
+  ...
+# Subtest: secuencia ROUND 1 (90) -> FIGHT (45) -> combate
+ok 199 - secuencia ROUND 1 (90) -> FIGHT (45) -> combate
+  ---
+  duration_ms: 3.6743
+  type: 'test'
+  ...
+# Subtest: cronómetro exacto: 99 -> 0 en 99 x 60 ticks; parado en anuncios e hitstop
+ok 200 - cronómetro exacto: 99 -> 0 en 99 x 60 ticks; parado en anuncios e hitstop
+  ---
+  duration_ms: 6.175
+  type: 'test'
+  ...
+# Subtest: KO 2-0: puntos, anuncios, pose, reinicio y fin de pelea
+ok 201 - KO 2-0: puntos, anuncios, pose, reinicio y fin de pelea
+  ---
+  duration_ms: 1.3968
+  type: 'test'
+  ...
+# Subtest: KO 2-1
+ok 202 - KO 2-1
+  ---
+  duration_ms: 1.0845
+  type: 'test'
+  ...
+# Subtest: el KO se detecta aunque el golpe deje el tick congelado
+ok 203 - el KO se detecta aunque el golpe deje el tick congelado
+  ---
+  duration_ms: 0.5576
+  type: 'test'
+  ...
+# Subtest: tiempo con ventaja: compara proporciones, no vida absoluta
+ok 204 - tiempo con ventaja: compara proporciones, no vida absoluta
+  ---
+  duration_ms: 5.093
+  type: 'test'
+  ...
+# Subtest: tiempo con proporciones iguales: EMPATE sin puntos
+ok 205 - tiempo con proporciones iguales: EMPATE sin puntos
+  ---
+  duration_ms: 3.323
+  type: 'test'
+  ...
+# Subtest: golpe mutuo en el mismo tick: DOBLE KO sin puntos
+ok 206 - golpe mutuo en el mismo tick: DOBLE KO sin puntos
+  ---
+  duration_ms: 0.5465
+  type: 'test'
+  ...
+# Subtest: 5 rounds empatados en versus: ganador null
+ok 207 - 5 rounds empatados en versus: ganador null
+  ---
+  duration_ms: 1.3503
+  type: 'test'
+  ...
+# Subtest: 5 rounds empatados en arcade: ganador 1
+ok 208 - 5 rounds empatados en arcade: ganador 1
+  ---
+  duration_ms: 1.1567
+  type: 'test'
+  ...
+# Subtest: tras el 5.º round gana quien tenga más victorias
+ok 209 - tras el 5.º round gana quien tenga más victorias
+  ---
+  duration_ms: 0.8171
+  type: 'test'
+  ...
+# Subtest: anuncios centrados en 640x360, dentro de pantalla y con contorno
+ok 210 - anuncios centrados en 640x360, dentro de pantalla y con contorno
+  ---
+  duration_ms: 2.6771
+  type: 'test'
+  ...
+# Subtest: texto: medida, alineación y acentos
+ok 211 - texto: medida, alineación y acentos
+  ---
+  duration_ms: 0.4596
+  type: 'test'
+  ...
+# Subtest: servidor estático
+    # Subtest: entrega cada tipo con su MIME
+    ok 1 - entrega cada tipo con su MIME
+      ---
+      duration_ms: 68.6382
+      type: 'test'
+      ...
+    # Subtest: la raíz sirve index.html y HEAD no envía cuerpo
+    ok 2 - la raíz sirve index.html y HEAD no envía cuerpo
+      ---
+      duration_ms: 13.0873
+      type: 'test'
+      ...
+    # Subtest: rechaza rutas fuera de la raíz, ocultos y URL inválidas
+    ok 3 - rechaza rutas fuera de la raíz, ocultos y URL inválidas
+      ---
+      duration_ms: 47.2301
+      type: 'test'
+      ...
+    # Subtest: sigue vivo tras las peticiones inválidas y solo admite GET y HEAD
+    ok 4 - sigue vivo tras las peticiones inválidas y solo admite GET y HEAD
+      ---
+      duration_ms: 7.8503
+      type: 'test'
+      ...
+    1..4
+ok 212 - servidor estático
+  ---
+  duration_ms: 217.1831
+  type: 'suite'
+  ...
+# Subtest: caminar hacia delante avanza y hacia atrás retrocede, en ambas orientaciones
+ok 213 - caminar hacia delante avanza y hacia atrás retrocede, en ambas orientaciones
+  ---
+  duration_ms: 3.3399
+  type: 'test'
+  ...
+# Subtest: saltar elige despegue, subida, cima y bajada; agacharse se queda en el último
+ok 214 - saltar elige despegue, subida, cima y bajada; agacharse se queda en el último
+  ---
+  duration_ms: 0.4935
+  type: 'test'
+  ...
+# Subtest: identificadores inválidos caen al valor por defecto
+ok 215 - identificadores inválidos caen al valor por defecto
+  ---
+  duration_ms: 0.5873
+  type: 'test'
+  ...
+# Subtest: el cuadro de un ataque sigue su fase
+ok 216 - el cuadro de un ataque sigue su fase
+  ---
+  duration_ms: 0.4348
+  type: 'test'
+  ...
+1..216
+# tests 219
+# suites 1
+# pass 219
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 67522.4793
+
+===== Navegador (test_audio.py) =====
+test_1_musica_menu_volumen_y_persistencia (test_audio.PruebaAudio.test_1_musica_menu_volumen_y_persistencia) ... ok
+test_2_efectos_y_una_sola_musica (test_audio.PruebaAudio.test_2_efectos_y_una_sola_musica) ... ok
+test_3_ko (test_audio.PruebaAudio.test_3_ko) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 29.921s
+
+OK
+
+===== Navegador (test_combate.py) =====
+test_1_cada_ataque_conecta (test_combate.PruebaCombate.test_1_cada_ataque_conecta) ... ok
+test_2_bloqueo_correcto_e_incorrecto (test_combate.PruebaCombate.test_2_bloqueo_correcto_e_incorrecto) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 18.135s
+
+OK
+
+===== Navegador (test_especiales.py) =====
+test_1_los_16_especiales_j1 (test_especiales.PruebaEspeciales.test_1_los_16_especiales_j1) ... ok
+test_2_especiales_j2 (test_especiales.PruebaEspeciales.test_2_especiales_j2) ... ok
+test_3_energia_ganada_peleando (test_especiales.PruebaEspeciales.test_3_energia_ganada_peleando) ... ok
+test_4_combo_de_3 (test_especiales.PruebaEspeciales.test_4_combo_de_3) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 33.592s
+
+OK
+
+===== Navegador (test_fps.py) =====
+test_60_fps_en_la_pelea (test_fps.PruebaFps.test_60_fps_en_la_pelea) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 16.202s
+
+OK
+
+===== Navegador (test_humo.py) =====
+test_bug_006_espera_los_cuadros_aunque_tarden_en_llegar (test_humo.PruebaHumo.test_bug_006_espera_los_cuadros_aunque_tarden_en_llegar) ... ok
+test_detecta_canvas_sin_dibujo (test_humo.PruebaHumo.test_detecta_canvas_sin_dibujo) ... ok
+test_detecta_console_error (test_humo.PruebaHumo.test_detecta_console_error) ... ok
+test_detecta_excepcion_no_capturada (test_humo.PruebaHumo.test_detecta_excepcion_no_capturada) ... ok
+test_detecta_peticion_fallida (test_humo.PruebaHumo.test_detecta_peticion_fallida) ... ok
+test_detecta_recurso_404 (test_humo.PruebaHumo.test_detecta_recurso_404) ... ok
+test_inicio_dibuja_sin_errores (test_humo.PruebaHumo.test_inicio_dibuja_sin_errores) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 21.310s
+
+OK
+
+===== Navegador (test_ia.py) =====
+test_1_parametro (test_ia.PruebaIA.test_1_parametro) ... ok
+test_2_reproducible_al_reiniciar (test_ia.PruebaIA.test_2_reproducible_al_reiniciar) ... ok
+test_3_conductas_en_los_3_niveles (test_ia.PruebaIA.test_3_conductas_en_los_3_niveles) ... ok
+test_4_dificil_bloquea_un_ataque_del_teclado (test_ia.PruebaIA.test_4_dificil_bloquea_un_ataque_del_teclado) ... ok
+test_5_pelea_completa (test_ia.PruebaIA.test_5_pelea_completa) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 48.146s
+
+OK
+
+===== Navegador (test_menus.py) =====
+test_1_versus_y_volver (test_menus.PruebaMenus.test_1_versus_y_volver) ... ok
+test_2_los_cuatro_escenarios (test_menus.PruebaMenus.test_2_los_cuatro_escenarios) ... ok
+test_3_contra_cpu_y_tecla_mantenida (test_menus.PruebaMenus.test_3_contra_cpu_y_tecla_mantenida) ... ok
+test_4_fin_revancha_y_menu (test_menus.PruebaMenus.test_4_fin_revancha_y_menu) ... ok
+test_5_sin_parametros (test_menus.PruebaMenus.test_5_sin_parametros) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 51.172s
+
+OK
+
+===== Navegador (test_movimiento.py) =====
+test_1_caminar_saltar_agacharse (test_movimiento.PruebaMovimiento.test_1_caminar_saltar_agacharse) ... ok
+test_2_voltear_saltando_por_encima (test_movimiento.PruebaMovimiento.test_2_voltear_saltando_por_encima) ... ok
+test_3_bordes_camara_y_separacion (test_movimiento.PruebaMovimiento.test_3_bordes_camara_y_separacion) ... ok
+test_4_reasignar_tecla_y_recargar (test_movimiento.PruebaMovimiento.test_4_reasignar_tecla_y_recargar) ... ok
+test_5_identificadores_invalidos (test_movimiento.PruebaMovimiento.test_5_identificadores_invalidos) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 59.067s
+
+OK
+
+===== Navegador (test_opciones.py) =====
+test_1_pausa (test_opciones.PruebaOpciones.test_1_pausa) ... ok
+test_2_reasignar_y_jugar (test_opciones.PruebaOpciones.test_2_reasignar_y_jugar) ... ok
+test_3_persistencia_y_datos_invalidos (test_opciones.PruebaOpciones.test_3_persistencia_y_datos_invalidos) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 20.893s
+
+OK
+
+===== Navegador (test_rounds.py) =====
+test_pelea_completa (test_rounds.PruebaRounds.test_pelea_completa) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 34.152s
+
+OK
+
+===== RESUMEN =====
+Node (tests/*.test.js): total 219, aprobadas 219, fallidas 0, omitidas 0 -> PASA
+Navegador (test_audio.py): total 3, aprobadas 3, fallidas 0, omitidas 0 -> PASA
+Navegador (test_combate.py): total 2, aprobadas 2, fallidas 0, omitidas 0 -> PASA
+Navegador (test_especiales.py): total 4, aprobadas 4, fallidas 0, omitidas 0 -> PASA
+Navegador (test_fps.py): total 1, aprobadas 1, fallidas 0, omitidas 0 -> PASA
+Navegador (test_humo.py): total 7, aprobadas 7, fallidas 0, omitidas 0 -> PASA
+Navegador (test_ia.py): total 5, aprobadas 5, fallidas 0, omitidas 0 -> PASA
+Navegador (test_menus.py): total 5, aprobadas 5, fallidas 0, omitidas 0 -> PASA
+Navegador (test_movimiento.py): total 5, aprobadas 5, fallidas 0, omitidas 0 -> PASA
+Navegador (test_opciones.py): total 3, aprobadas 3, fallidas 0, omitidas 0 -> PASA
+Navegador (test_rounds.py): total 1, aprobadas 1, fallidas 0, omitidas 0 -> PASA
+Total: 255
+Aprobadas: 255
+Fallidas: 0
+Omitidas: 0
+RESULTADO: PASA
