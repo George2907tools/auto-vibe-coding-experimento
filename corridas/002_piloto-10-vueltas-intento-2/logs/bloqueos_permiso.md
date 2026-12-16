@@ -1,0 +1,1 @@
+- 2026-12-16 04:32:13 · vuelta 8 · TRABAJADOR · [Bash] {"command": "cd \"<CARPETA_EXPERIMENTO>/trabajador\"; python - <<'EOF'\nimport re\ndef sub(f,a,b,c=1):\n    s=open(f,encoding='utf-8',newline='').read()\n    nl='\\r\\n' if '\\r\\n' in s else '\\n'\n    a=a.replace('\\n',nl); b=b.replace('\\n',

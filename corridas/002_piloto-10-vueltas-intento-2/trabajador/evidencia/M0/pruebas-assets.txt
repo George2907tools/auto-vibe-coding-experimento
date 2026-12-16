@@ -1,0 +1,38 @@
+✔ los 4 fondos miden 1024x360, no son uniformes y son distintos entre sí (385.7055ms)
+✔ los 5 efectos de sonido son WAV PCM válidos, audibles y sin saturación (13.2812ms)
+✔ las 2 pistas tienen duración razonable, pesan poco y no saltan al repetir el bucle (126.9345ms)
+✔ los efectos y las pistas son distintos entre sí (11.149ms)
+✔ cobalto: animaciones completas y coordenadas dentro de la imagen (307.3621ms)
+✔ cobalto: cuadros no vacíos, pies en el ancla y bbox del JSON correcto (0.9167ms)
+✔ ventisca: animaciones completas y coordenadas dentro de la imagen (304.6183ms)
+✔ ventisca: cuadros no vacíos, pies en el ancla y bbox del JSON correcto (0.5981ms)
+✔ tonelada: animaciones completas y coordenadas dentro de la imagen (293.7203ms)
+✔ tonelada: cuadros no vacíos, pies en el ancla y bbox del JSON correcto (1.2029ms)
+✔ chispa: animaciones completas y coordenadas dentro de la imagen (289.1282ms)
+✔ chispa: cuadros no vacíos, pies en el ancla y bbox del JSON correcto (0.417ms)
+✔ ocote: animaciones completas y coordenadas dentro de la imagen (298.1426ms)
+✔ ocote: cuadros no vacíos, pies en el ancla y bbox del JSON correcto (0.4548ms)
+✔ jaguara: animaciones completas y coordenadas dentro de la imagen (286.0882ms)
+✔ jaguara: cuadros no vacíos, pies en el ancla y bbox del JSON correcto (0.323ms)
+✔ ferro: animaciones completas y coordenadas dentro de la imagen (300.7678ms)
+✔ ferro: cuadros no vacíos, pies en el ancla y bbox del JSON correcto (0.3896ms)
+✔ obsidiano: animaciones completas y coordenadas dentro de la imagen (289.1496ms)
+✔ obsidiano: cuadros no vacíos, pies en el ancla y bbox del JSON correcto (0.252ms)
+✔ BUG-001: ningún cuadro toca el borde (sin recortes) (3.7534ms)
+✔ BUG-002: el golpe activo sobresale claramente del reposo (0.6192ms)
+✔ BUG-003: agachado mide como mucho 0,72 de la altura de reposo (0.5454ms)
+✔ BUG-004: cada personaje mide en reposo lo previsto (±3 px) (0.7591ms)
+✔ BUG-005: agachado hay apoyo en el suelo delante y detrás del ancla (2.3708ms)
+✔ BUG-005: agachado los dos pies están en la línea del suelo, uno a cada lado (0.7056ms)
+✔ las siluetas de los 8 personajes se distinguen (IoU < 0,80 en los 28 pares) (29.2545ms)
+✔ el manifiesto apunta a archivos que existen y no omite ningún asset (4.7796ms)
+✔ el atlas de efectos es coherente con su JSON y no tiene cuadros vacíos (15.8576ms)
+✔ CREDITS.md tiene exactamente una fila completa por cada archivo de assets/ (9.1928ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3208.9687

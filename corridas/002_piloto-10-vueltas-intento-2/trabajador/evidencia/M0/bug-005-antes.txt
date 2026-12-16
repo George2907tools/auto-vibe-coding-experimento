@@ -1,0 +1,99 @@
+✔ los 4 fondos miden 1024x360, no son uniformes y son distintos entre sí (368.8551ms)
+✔ los 5 efectos de sonido son WAV PCM válidos, audibles y sin saturación (14.1202ms)
+✔ las 2 pistas tienen duración razonable, pesan poco y no saltan al repetir el bucle (135.5967ms)
+✔ los efectos y las pistas son distintos entre sí (11.1337ms)
+✔ cobalto: animaciones completas y coordenadas dentro de la imagen (307.5318ms)
+✔ cobalto: cuadros no vacíos, pies en el ancla y bbox del JSON correcto (1.0616ms)
+✔ tonelada: animaciones completas y coordenadas dentro de la imagen (308.5723ms)
+✔ tonelada: cuadros no vacíos, pies en el ancla y bbox del JSON correcto (0.6318ms)
+✔ BUG-001: ningún cuadro toca el borde (sin recortes) (0.7859ms)
+✔ BUG-002: el golpe activo sobresale claramente del reposo (0.8147ms)
+✔ BUG-003: agachado mide como mucho 0,72 de la altura de reposo (0.434ms)
+✔ BUG-004: alturas de reposo Cobalto 96±3 y Tonelada 110±3 (0.3664ms)
+✖ BUG-005: agachado hay apoyo en el suelo delante y detrás del ancla (4.6649ms)
+✖ BUG-005: agachado los dos pies están en la línea del suelo, uno a cada lado (0.8371ms)
+✔ el atlas de efectos es coherente con su JSON y no tiene cuadros vacíos (11.1477ms)
+✔ CREDITS.md tiene exactamente una fila completa por cada archivo de assets/ (6.636ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 14
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1374.618
+
+✖ failing tests:
+
+test at tests\assets.test.js:206:1
+✖ BUG-005: agachado hay apoyo en el suelo delante y detrás del ancla (4.6649ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   'cobalto/agacharse[1]: sin apoyo delante',
+  +   'cobalto/golpe_agachado[0]: sin apoyo delante',
+  +   'cobalto/golpe_agachado[1]: sin apoyo delante',
+  +   'cobalto/golpe_agachado[2]: sin apoyo delante',
+  +   'cobalto/bloqueo_agachado[0]: sin apoyo delante',
+  +   'cobalto/patada_agachada[0]: sin apoyo delante',
+  +   'cobalto/patada_agachada[3]: sin apoyo delante',
+  +   'tonelada/agacharse[1]: sin apoyo detrás',
+  +   'tonelada/golpe_agachado[0]: sin apoyo detrás',
+  +   'tonelada/golpe_agachado[2]: sin apoyo detrás',
+  +   'tonelada/bloqueo_agachado[0]: sin apoyo detrás'
+  + ]
+  - []
+  
+      at TestContext.<anonymous> (file:///<CARPETA_EXPERIMENTO>/trabajador/tests/assets.test.js:215:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'cobalto/agacharse[1]: sin apoyo delante', 'cobalto/golpe_agachado[0]: sin apoyo delante', 'cobalto/golpe_agachado[1]: sin apoyo delante', 'cobalto/golpe_agachado[2]: sin apoyo delante', 'cobalto/bloqueo_agachado[0]: sin apoyo delante', 'cobalto/patada_agachada[0]: sin apoyo delante', 'cobalto/patada_agachada[3]: sin apoyo delante', 'tonelada/agacharse[1]: sin apoyo detrás', 'tonelada/golpe_agachado[0]: sin apoyo detrás', 'tonelada/golpe_agachado[2]: sin apoyo detrás', 'tonelada/bloqueo_agachado[0]: sin apoyo detrás' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests\assets.test.js:219:1
+✖ BUG-005: agachado los dos pies están en la línea del suelo, uno a cada lado (0.8371ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   'cobalto/agacharse[1]: sin datos de pies',
+  +   'cobalto/golpe_agachado[0]: sin datos de pies',
+  +   'cobalto/golpe_agachado[1]: sin datos de pies',
+  +   'cobalto/golpe_agachado[2]: sin datos de pies',
+  +   'cobalto/bloqueo_agachado[0]: sin datos de pies',
+  +   'cobalto/patada_agachada[0]: sin datos de pies',
+  +   'cobalto/patada_agachada[3]: sin datos de pies',
+  +   'tonelada/agacharse[1]: sin datos de pies',
+  +   'tonelada/golpe_agachado[0]: sin datos de pies',
+  +   'tonelada/golpe_agachado[1]: sin datos de pies',
+  +   'tonelada/golpe_agachado[2]: sin datos de pies',
+  +   'tonelada/bloqueo_agachado[0]: sin datos de pies',
+  +   'tonelada/patada_agachada[0]: sin datos de pies',
+  +   'tonelada/patada_agachada[3]: sin datos de pies'
+  + ]
+  - []
+  
+      at TestContext.<anonymous> (file:///<CARPETA_EXPERIMENTO>/trabajador/tests/assets.test.js:232:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'cobalto/agacharse[1]: sin datos de pies', 'cobalto/golpe_agachado[0]: sin datos de pies', 'cobalto/golpe_agachado[1]: sin datos de pies', 'cobalto/golpe_agachado[2]: sin datos de pies', 'cobalto/bloqueo_agachado[0]: sin datos de pies', 'cobalto/patada_agachada[0]: sin datos de pies', 'cobalto/patada_agachada[3]: sin datos de pies', 'tonelada/agacharse[1]: sin datos de pies', 'tonelada/golpe_agachado[0]: sin datos de pies', 'tonelada/golpe_agachado[1]: sin datos de pies', 'tonelada/golpe_agachado[2]: sin datos de pies', 'tonelada/bloqueo_agachado[0]: sin datos de pies', 'tonelada/patada_agachada[0]: sin datos de pies', 'tonelada/patada_agachada[3]: sin datos de pies' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

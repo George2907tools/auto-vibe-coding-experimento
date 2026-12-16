@@ -1,0 +1,44 @@
+AUDIO M0.3 / M0.4 - generado por tools/assets/generar_audio.py
+
+== EFECTOS (M0.3) ==
+assets/sfx/golpe.wav
+  duracion=0.180 s  formato=PCM 1 canal 16 bits 22050 Hz
+  pico=0.900  rms=0.348  saturadas=0  tamano=7982 bytes
+  cruces_por_cero=289 /s  t_al_50%_pico=0.001 s
+
+assets/sfx/bloqueo.wav
+  duracion=0.260 s  formato=PCM 1 canal 16 bits 22050 Hz
+  pico=0.800  rms=0.109  saturadas=0  tamano=11510 bytes
+  cruces_por_cero=2585 /s  t_al_50%_pico=0.001 s
+
+assets/sfx/especial.wav
+  duracion=0.750 s  formato=PCM 1 canal 16 bits 22050 Hz
+  pico=0.850  rms=0.322  saturadas=0  tamano=33118 bytes
+  cruces_por_cero=2192 /s  t_al_50%_pico=0.033 s
+
+assets/sfx/ko.wav
+  duracion=1.400 s  formato=PCM 1 canal 16 bits 22050 Hz
+  pico=0.920  rms=0.157  saturadas=0  tamano=61784 bytes
+  cruces_por_cero=443 /s  t_al_50%_pico=0.001 s
+
+assets/sfx/menu.wav
+  duracion=0.110 s  formato=PCM 1 canal 16 bits 22050 Hz
+  pico=0.450  rms=0.331  saturadas=0  tamano=4896 bytes
+  cruces_por_cero=2018 /s  t_al_50%_pico=0.001 s
+
+== MUSICA (M0.4) ==
+assets/musica/menu.wav
+  duracion=26.182 s  formato=PCM 1 canal 16 bits 22050 Hz
+  pico=0.850  rms=0.166  saturadas=0  tamano=1154662 bytes
+  BPM=110  tonalidad=Re mayor  compases=12 (4/4)  duracion_teorica=26.1818 s
+  dif_ultima_primera=0.00000  dif_consecutiva_media=0.02424  dif_consecutiva_p99=0.23643
+  cruces_por_cero=1301 /s
+
+assets/musica/pelea.wav
+  duracion=25.600 s  formato=PCM 1 canal 16 bits 22050 Hz
+  pico=0.850  rms=0.171  saturadas=0  tamano=1129004 bytes
+  BPM=150  tonalidad=Mi frigio  compases=16 (4/4)  duracion_teorica=25.6000 s
+  dif_ultima_primera=0.00000  dif_consecutiva_media=0.02087  dif_consecutiva_p99=0.21635
+  cruces_por_cero=941 /s
+
+RESULTADO: TODO OK

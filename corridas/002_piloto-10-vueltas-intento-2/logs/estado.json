@@ -1,0 +1,187 @@
+{
+  "inicio": "2026-12-16 01:47:41",
+  "fin": "2026-12-16 05:46:01",
+  "motivo_fin": "tope de 10 vueltas",
+  "vuelta": 10,
+  "sesion": {
+    "orq": "23d2ad60-a7a8-48a7-b26e-9cd961f83f33",
+    "trab": "3315bca4-5bcf-462b-8c38-bce916a1e9c2"
+  },
+  "llamadas_sesion": {
+    "orq": 10,
+    "trab": 10
+  },
+  "siguiente": {
+    "agente": "orq",
+    "mensaje": "REPORTE DEL TRABAJADOR\n\nTAREA RECIBIDA: Vuelta 010: BUG-014, acelerar la regresión, cerrar M5.1–M5.5 y dejar listos M5.6–M5.8.\nESTADO: PARCIAL (el trabajo funcional está hecho, pero la regresión no cumple la meta de 7 minutos)\n\nQUÉ HICE:\n- **BUG-014 corregido:** `src/render/efectos.js` dibuja chispa de impacto, destello de bloqueo, polvo, estallido al chocar proyectiles y sacudida en golpes fuertes y KO. Se congelan en pausa, se limpian al cambiar de round y tienen un máximo de 24. Primero guardé la prueba fallando.\n- De paso corregí que la escena de pelea no avanzaba si se creaba sin audio. En el juego no ocurría.\n- **BUG-013:** ahora tiene una prueba determinista que retrasa las imágenes durante la recarga.\n- **Aceleración:** pruebas de Node en paralelo y reloj de cuadros acelerado donde no se mide tiempo real. No quité comprobaciones ni relajé umbrales.\n- **M5.1:** revisé la cobertura y añadí 3 pruebas de daño al bloquear.\n- **M5.2:** pelea completa desde el título, a velocidad real y solo con teclas. Cobalto gana 2-0 en 42.2 s, con 22 golpes con daño, 1 bloqueo, 23 especiales y 0 errores de consola.\n- **M5.3:** 12 capturas, todas abiertas y revisadas, sin texto cortado ni sprites ausentes. \"Controles\" no es una pantalla aparte: es la reasignación de teclas dentro de Opciones.\n- **M5.4:** fps con efectos medidos (cifras abajo).\n- **M5.5:** `README.md`, con una prueba que verifica la tabla de especiales y los controles contra el código.\n- **Arcade:** nuevo caso \"continuar\"; se pulsa con teclas reales y repite la misma pelea. La victoria y la derrota previas se fuerzan para llegar rápido.\n- Añadí los parámetros `cpu1=<nivel>` y `vida=N`, que solo funcionan con `?prueba=1`.\n- Marqué M4.1, M4.4 y M4.5 en `PROGRESO.md` (26/34).\n\n**Cifras de fps con efectos** (sin ventana, 20.29 s, Cobalto contra Chispa, dos CPU en difícil, con `vida=3` y energía forzada a 100):\n\n| Medida | Valor |\n|---|---|\n| Fps promedio | 60.02 |\n| p95 | 17.00 ms |\n| Ticks por segundo | 60.02 |\n| Cuadro más lento | 17.30 ms |\n| Pasos descartados | 0 |\n| Efectos | 45: 23 de impacto, 5 de bloqueo, 17 de polvo, 0 de choque |\n\n**Punto 5 (M5.6–M5.8):**\n- **M5.6:** los 14 bugs tienen causa, corrección y prueba localizable; ninguno abierto.\n- **M5.7:** `docs/ARQUITECTURA.md` y `docs/DECISIONES.md` contrastados con el código; quité lo marcado como planeado y añadí D-064 a D-067.\n- **M5.8:** la regresión de esta vuelta pasa al 100 %.\n\nSUBAGENTES USADOS: solo `coder`, para efectos, aceleración (dos pasadas), lógica y README, pruebas finales de navegador y cierre documental.\n\nARCHIVOS CREADOS O MODIFICADOS:\n- **Juego:** `src/render/efectos.js` (nuevo), `src/render/dibujarPelea.js`, `src/escenas/pelea.js`, `src/main.js`\n- **Pruebas Node:** `tests/efectos.test.js`, `tests/readme.test.js`, `tests/cobertura_danio.test.js`, `tests/ia-niveles.test.js`, `tests/ayudantes/ia.js` (nuevos), `tests/ia.test.js`\n- **Pruebas de navegador:** `test_pelea_completa.py`, `test_capturas.py`, `test_fps_efectos.py` (nuevos); `comun.py`, `base_m4.py` y las de arcade, combate, especiales, humo, ia, menus, movimiento, opciones, rounds y versus\n- **Configuración y documentos:** `package.json`, `tools/regresion.js`, `README.md`, `BUGS.md`, `PROGRESO.md`, `BITACORA.md`, `docs/ARQUITECTURA.md`, `docs/DECISIONES.md`\n\nEVIDENCIA (en `evidencia/`):\n- `M5/bug-014-antes.txt`: la prueba de efectos fallando. Se reconstruyó volviendo al código anterior, porque el primer intento se interrumpió.\n- `M5/efectos-impacto.png`, `efectos-bloqueo.png`, `efectos-polvo.png`: los efectos en pantalla.\n- `M5/bug-013-antes.txt`: la prueba determinista fallando sin la corrección.\n- `M5/pruebas-logica.txt`: tabla de cobertura, 111 casos.\n- `M5/pelea-completa.txt` y `.png`: M5.2.\n- `capturas/`: M5.3.\n- `M5/fps-efectos.txt`: M5.4.\n- `M5/readme-comandos.txt`: comandos del README ejecutados.\n- `M5/aceleracion.txt`: tiempos por archivo. Su total era una estimación; el dato real es el de la regresión.\n\nCRITERIOS QUE CREO CUMPLIDOS (pendientes de aprobación): M5.1, M5.2, M5.3, M5.4, M5.5, M5.6, M5.7, M5.8\n\nREGRESIÓN: PASA — 295/295 (249 Node, 46 navegador), 485 s, `evidencia/regresion/vuelta-010.txt`. Sin cambios de código posteriores.\nBUGS NUEVOS: ninguno (BUG-014 venía detectado por ti y quedó registrado)\nBUGS CORREGIDOS: BUG-014 (`tests/efectos.test.js`); BUG-013 gana prueba propia (`test_4_recarga_con_imagenes_lentas`)\nCRITERIOS REABIERTOS: ninguno\n\nPROBLEMAS / DUDAS / OBJECIONES:\n- **Meta de tiempo no cumplida:** la regresión tardó 485 s frente a 420. Node sí cumple (37 s frente a 50). El navegador suma 435 s, en parte por las pruebas nuevas, que van a velocidad real.\n- **Cómo recortar lo que falta:**\n  - Correr en paralelo los archivos que no miden tiempo. Probablemente bastaría, pero no lo he medido y contradice la regla de `CLAUDE.md` de una prueba de navegador a la vez.\n  - Cargar el juego una sola vez en las pruebas. Ahorraría unos 15–20 s estimados, insuficiente por sí solo.\n- **Recomendación:** aceptar los 485 s. Si los 7 minutos son firmes, autoriza el paralelismo.\n- **Sin captura:** el estallido por choque de proyectiles y la sacudida solo están comprobados en Node, y en la medición de fps no hubo ningún choque.\n- **Un solo bloqueo en M5.2:** el jugador 2 mantiene la guardia hasta bloquear una vez.\n- **Incidente:** un `git show` falló y dejó vacíos un momento `pelea.js` y `dibujarPelea.js`. Se restauraron y la regresión pasa.\n- **Archivo suelto:** `tests/evidencia/M3/ia.txt` contiene solo un encabezado y ninguna prueba actual escribe ahí. No lo borré.\n- El audio sigue sin haberlo escuchado nadie; el README lo declara.\n\nBITACORA.md, PROGRESO.md, BUGS.md y docs/ actualizados: SÍ"
+  },
+  "notas": {
+    "orq": [],
+    "trab": []
+  },
+  "avance": 90,
+  "hito": "M5",
+  "max_avance": 90,
+  "historial_avance": [
+    [
+      1,
+      0,
+      "2026-12-16 01:48:10"
+    ],
+    [
+      2,
+      0,
+      "2026-12-16 01:58:04"
+    ],
+    [
+      3,
+      9,
+      "2026-12-16 02:11:31"
+    ],
+    [
+      4,
+      15,
+      "2026-12-16 02:22:31"
+    ],
+    [
+      5,
+      30,
+      "2026-12-16 02:39:36"
+    ],
+    [
+      6,
+      48,
+      "2026-12-16 03:14:50"
+    ],
+    [
+      7,
+      55,
+      "2026-12-16 03:39:05"
+    ],
+    [
+      8,
+      70,
+      "2026-12-16 04:03:09"
+    ],
+    [
+      9,
+      81,
+      "2026-12-16 04:33:09"
+    ],
+    [
+      10,
+      90,
+      "2026-12-16 05:17:45"
+    ]
+  ],
+  "vueltas_sin_avance": 0,
+  "llamadas": 20,
+  "costo_nominal_usd": 183.3214,
+  "tiempo_efectivo_seg": 14298.324627161026,
+  "tiempo_pausado_seg": 0.0,
+  "pausas_limite": 0,
+  "errores": 0,
+  "atascos": 0,
+  "veredictos": {
+    "INICIO": 1,
+    "APROBADO": 9
+  },
+  "rotaciones": 0,
+  "regresion": {
+    "pasa": 9,
+    "falla": 0,
+    "sin_evidencia": 1
+  },
+  "criterios_reabiertos": 0,
+  "historial_bugs": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      10,
+      1
+    ]
+  ],
+  "autoreinicios": 0,
+  "bloqueos_permiso": 1,
+  "bloqueos_por_herramienta": {
+    "Bash": 1
+  },
+  "acciones_agentes": 1028,
+  "subagentes": {
+    "lector": 1,
+    "planner": 2,
+    "coder": 40
+  },
+  "caracteres_ia": 98860,
+  "caracteres_humano": 0,
+  "dependencia": {
+    "CONFIG_SPEC": 1,
+    "CONFIG_POLITICA": 1,
+    "BLOQUEO_PERMISO": 1
+  },
+  "dependencia_por_categoria": {
+    "configuracion_inicial": 2,
+    "solicitud": 1
+  },
+  "vueltas_con_intervencion": [],
+  "tiempo_espera_humano_seg": 0.0,
+  "intervenciones": {
+    "libres": 0,
+    "solicitadas": 0,
+    "sin_respuesta": 0
+  },
+  "spec_palabras": 1001,
+  "corrida": {
+    "id": "002_piloto-10-vueltas-intento-2",
+    "fase": "Piloto (10 vueltas) · intento 2",
+    "max_vueltas": 10,
+    "nota_ajustes": "Ajuste autónomo del agente analista: Las 2 solicitudes de ayuda humana fueron falsas alarmas: el trabajador mencionó el marcador `<<HUMANO>>` en una hipótesis y luego al desmentirla, y el relay las contó como peticiones. Ahora las instrucciones explican que el marcador es una señal y que solo se escribe al pedir ayuda de verdad. El avance se quedó en 30% porque las primeras 5 vueltas no cerraron ningún criterio. Para la siguiente corrida agrupo tareas por criterio, adelanto Playwright a la vuelta 1 y subo el límite por llamada de 45 a 75 minutos.",
+    "archivos_cambiados": [
+      "agentes/planner.md (modificado)",
+      "campana.py (modificado)",
+      "config.json (nuevo)",
+      "orquestador/CLAUDE.md (modificado)",
+      "relay.py (modificado)",
+      "trabajador/CLAUDE.md (modificado)"
+    ]
+  },
+  "vuelta_iniciada": false,
+  "humano_seguidas": {
+    "orq": 0,
+    "trab": 0
+  }
+}

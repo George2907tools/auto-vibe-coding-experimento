@@ -1,0 +1,15 @@
+  captura ../capturas/titulo.png
+  captura ../capturas/menu.png
+  captura ../capturas/opciones.png
+  captura ../capturas/controles.png
+  captura ../capturas/seleccion-personaje.png
+  captura ../capturas/seleccion-escenario.png
+  captura ../capturas/pelea.png
+  captura ../capturas/pausa.png
+  captura ../capturas/fin-pelea.png
+  captura ../capturas/arcade-progreso.png
+  captura ../capturas/continuar.png
+  captura ../capturas/final.png
+[OK] 12 capturas generadas; faltan: []
+errores de consola/red: 0
+duración: 24.3 s

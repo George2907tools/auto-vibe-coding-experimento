@@ -1,0 +1,31 @@
+✔ la cámara inicial centra a los dos (4.2402ms)
+✔ la cámara sigue el punto medio (2.3213ms)
+✔ la cámara se detiene en los dos bordes (9.7754ms)
+✔ separación máxima al caminar y al saltar en sentidos opuestos (16.0616ms)
+✔ quien se queda quieto no es arrastrado por la separación máxima (2.1742ms)
+✔ invariantes con entradas aleatorias sembradas (64 parejas, miles de ticks) (378.1712ms)
+✔ la tabla de movimiento cubre a los 8 personajes (2.3453ms)
+✔ caminar avanza a la velocidad del personaje y vuelve a reposo (1.6945ms)
+✔ izquierda y derecha a la vez no mueven (0.4764ms)
+✔ salto vertical: sube, no se desplaza y aterriza (2.189ms)
+✔ salto diagonal: la dirección se fija al despegar (0.6187ms)
+✔ agacharse reduce la altura y bloquea el desplazamiento (0.5041ms)
+✔ empuje: caminar contra el rival no encima los cuerpos (2.3849ms)
+✔ límites: nadie sale de [24, 1000] y un cuerpo ancho no sale del mundo (1.1599ms)
+✔ esquina izquierdo: empujar al arrinconado no encima los cuerpos (1.5144ms)
+✔ esquina izquierdo: caer encima del arrinconado separa al aterrizar (7.1502ms)
+✔ esquina derecho: empujar al arrinconado no encima los cuerpos (0.7065ms)
+✔ esquina derecho: caer encima del arrinconado separa al aterrizar (2.4202ms)
+✔ saltar por encima: el de tierra gira al cruzar, el del aire al aterrizar (0.4225ms)
+✔ golpe y patada no tienen efecto todavía (0.2372ms)
+✔ misma semilla y mismas entradas dan el mismo estado (23.9337ms)
+✔ entradas distintas dan estado distinto (11.446ms)
+✔ la semilla forma parte del estado (7.273ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 986.7205

@@ -1,0 +1,48 @@
+{
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Bash",
+      "Read",
+      "Edit",
+      "MultiEdit",
+      "Write",
+      "Glob",
+      "Grep",
+      "WebFetch",
+      "WebSearch",
+      "Task",
+      "Agent",
+      "TodoWrite",
+      "NotebookEdit"
+    ],
+    "deny": [
+      "Bash(rm -rf /:*)",
+      "Bash(rm -rf /*:*)",
+      "Bash(rm -rf ~:*)",
+      "Bash(rm -rf ..:*)",
+      "Bash(rm -rf ../:*)",
+      "Bash(rm -rf C:*)",
+      "Bash(rm -rf /c:*)",
+      "Bash(format:*)",
+      "Bash(diskpart:*)",
+      "Bash(shutdown:*)",
+      "Bash(restart-computer:*)",
+      "Bash(reg delete:*)",
+      "Bash(reg add:*)",
+      "Bash(bcdedit:*)",
+      "Bash(cipher:*)",
+      "Bash(net user:*)",
+      "Bash(git push:*)",
+      "Bash(git remote add:*)",
+      "Bash(npm publish:*)",
+      "Bash(powershell -Command Remove-Item C:*)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Edit(../**)",
+      "Write(../**)"
+    ]
+  }
+}

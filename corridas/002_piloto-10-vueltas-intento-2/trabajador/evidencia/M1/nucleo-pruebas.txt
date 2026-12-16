@@ -1,0 +1,61 @@
+== node --test (nucleo)
+✔ 10 s a 30 Hz producen 600 pasos sin descartes (2.2859ms)
+✔ 10 s a 60 Hz producen 600 pasos sin descartes (0.6114ms)
+✔ 10 s a 75 Hz producen 600 pasos sin descartes (0.6693ms)
+✔ 10 s a 144 Hz producen 600 pasos sin descartes (0.7449ms)
+✔ rAF a 60 Hz con fluctuación da un paso por cuadro (1.6432ms)
+✔ tope de 5 pasos y cuenta de descartados (1.5048ms)
+✔ percentil por rango más cercano (0.4368ms)
+✔ el bucle mide la ventana completa de 10 s y se puede reiniciar (2.6593ms)
+✔ escala entera cuando cabe y fraccionaria si no (0.7454ms)
+✔ gestor de escenas: solo avanza la superior y dibuja todas (1.3147ms)
+✔ valores por defecto válidos (4.4519ms)
+✔ reasignar persiste y se recupera al recargar (0.7215ms)
+✔ rechaza conflictos, teclas de sistema y datos erróneos (0.604ms)
+✔ restaurar vuelve a los valores por defecto y persiste (0.4459ms)
+✔ datos guardados inválidos dan los valores por defecto (0.8875ms)
+✔ un almacén que falla no rompe el juego (0.3618ms)
+✔ el gancho de pruebas solo existe con ?prueba=1 y reasigna de verdad (0.7264ms)
+✔ forma exacta del estado por jugador (4.0648ms)
+✔ mantenido y flanco, independientes por jugador (1.4019ms)
+✔ pulsación más corta que un tick no se pierde (0.6855ms)
+✔ soltar y volver a pulsar entre dos ticks cuenta como nueva pulsación (0.5931ms)
+✔ event.repeat no genera flancos ni revive teclas soltadas (0.8123ms)
+✔ direcciones opuestas dan neutro y al soltar una vuelve la otra (0.6972ms)
+✔ blur y pestaña oculta sueltan todo (0.687ms)
+✔ preventDefault solo en teclas asignadas (0.4561ms)
+✔ reasignar cambia la tecla que responde (0.8199ms)
+✔ destruir deja de escuchar (1.9018ms)
+✔ el detector ignora comentarios y encuentra usos reales (2.1004ms)
+✔ src/logica, src/ia y src/datos son puros (6.6903ms)
+✔ misma semilla, misma secuencia en [0,1) (5.8739ms)
+✔ estado() permite reanudar la secuencia (0.3971ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 776.399
+== humo
+test_detecta_canvas_sin_dibujo (test_humo.PruebaHumo.test_detecta_canvas_sin_dibujo) ... ok
+test_detecta_console_error (test_humo.PruebaHumo.test_detecta_console_error) ... ok
+test_detecta_excepcion_no_capturada (test_humo.PruebaHumo.test_detecta_excepcion_no_capturada) ... ok
+test_detecta_peticion_fallida (test_humo.PruebaHumo.test_detecta_peticion_fallida) ... ok
+test_detecta_recurso_404 (test_humo.PruebaHumo.test_detecta_recurso_404) ... ok
+test_inicio_dibuja_sin_errores (test_humo.PruebaHumo.test_inicio_dibuja_sin_errores) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 15.435s
+
+OK
+== sondeo en Chrome
+escena provisional semilla 42
+canvas [640, 360, '640px', '360px']
+d True
+reasignar {'ok': True}
+persistido KeyE True
+metricas {'duracionMs': 9946.9, 'cuadros': 597, 'fps': 60.018699293247145, 'intervaloP95': 17, 'ticks': 596, 'ticksPorSegundo': 59.91816545858509, 'paso': {'promedio': 0.03227953404535271, 'p95': 0.10000000894069672}, 'render': {'promedio': 0.05735785952678891, 'p95': 0.10000000894069672}, 'descartados': 0, 'descartadosTotal': 2}
+errores []
+sin ?prueba=1 -> undefined

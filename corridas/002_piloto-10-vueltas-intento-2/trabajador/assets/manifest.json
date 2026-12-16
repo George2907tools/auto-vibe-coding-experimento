@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "personajes": {
+    "chispa": {
+      "atlas": "sprites/chispa.png",
+      "datos": "sprites/chispa.json"
+    },
+    "cobalto": {
+      "atlas": "sprites/cobalto.png",
+      "datos": "sprites/cobalto.json"
+    },
+    "ferro": {
+      "atlas": "sprites/ferro.png",
+      "datos": "sprites/ferro.json"
+    },
+    "jaguara": {
+      "atlas": "sprites/jaguara.png",
+      "datos": "sprites/jaguara.json"
+    },
+    "obsidiano": {
+      "atlas": "sprites/obsidiano.png",
+      "datos": "sprites/obsidiano.json"
+    },
+    "ocote": {
+      "atlas": "sprites/ocote.png",
+      "datos": "sprites/ocote.json"
+    },
+    "tonelada": {
+      "atlas": "sprites/tonelada.png",
+      "datos": "sprites/tonelada.json"
+    },
+    "ventisca": {
+      "atlas": "sprites/ventisca.png",
+      "datos": "sprites/ventisca.json"
+    }
+  },
+  "fondos": {
+    "azotea": "fondos/azotea.png",
+    "eclipse": "fondos/eclipse.png",
+    "mercado": "fondos/mercado.png",
+    "volcan": "fondos/volcan.png"
+  },
+  "efectos": {
+    "atlas": "efectos/efectos.png",
+    "datos": "efectos/efectos.json"
+  },
+  "sfx": {
+    "bloqueo": "sfx/bloqueo.wav",
+    "especial": "sfx/especial.wav",
+    "golpe": "sfx/golpe.wav",
+    "ko": "sfx/ko.wav",
+    "menu": "sfx/menu.wav"
+  },
+  "musica": {
+    "menu": "musica/menu.wav",
+    "pelea": "musica/pelea.wav"
+  }
+}

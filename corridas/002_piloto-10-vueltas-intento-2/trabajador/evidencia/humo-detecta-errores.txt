@@ -1,0 +1,81 @@
+Demostración: el humo DEBE FALLAR sobre cada página con error (fixtures).
+Comando: .venv/Scripts/python.exe tests/navegador/demo_detecta_errores.py -v
+
+test_canvas_vacio (__main__.DemoHumoSobrePaginasRotas.test_canvas_vacio) ... FAIL
+test_console_error (__main__.DemoHumoSobrePaginasRotas.test_console_error) ... FAIL
+test_excepcion (__main__.DemoHumoSobrePaginasRotas.test_excepcion) ... FAIL
+test_peticion_fallida (__main__.DemoHumoSobrePaginasRotas.test_peticion_fallida) ... FAIL
+test_recurso_404 (__main__.DemoHumoSobrePaginasRotas.test_recurso_404) ... FAIL
+
+======================================================================
+FAIL: test_canvas_vacio (__main__.DemoHumoSobrePaginasRotas.test_canvas_vacio)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\demo_detecta_errores.py", line 30, in test_canvas_vacio
+    self.humo("canvas_vacio.html")
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\demo_detecta_errores.py", line 15, in humo
+    comprobar_humo(base + "tests/navegador/fixtures/" + fixture)
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\comun.py", line 112, in comprobar_humo
+    raise AssertionError(f"Humo fallido en {url}:\n  " + "\n  ".join(problemas))
+AssertionError: Humo fallido en http://127.0.0.1:61126/tests/navegador/fixtures/canvas_vacio.html:
+  canvas: sin dibujo ({'colores': 0, 'opacos': 0})
+
+======================================================================
+FAIL: test_console_error (__main__.DemoHumoSobrePaginasRotas.test_console_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\demo_detecta_errores.py", line 18, in test_console_error
+    self.humo("console_error.html")
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\demo_detecta_errores.py", line 15, in humo
+    comprobar_humo(base + "tests/navegador/fixtures/" + fixture)
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\comun.py", line 112, in comprobar_humo
+    raise AssertionError(f"Humo fallido en {url}:\n  " + "\n  ".join(problemas))
+AssertionError: Humo fallido en http://127.0.0.1:61131/tests/navegador/fixtures/console_error.html:
+  console.error: error de prueba
+
+======================================================================
+FAIL: test_excepcion (__main__.DemoHumoSobrePaginasRotas.test_excepcion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\demo_detecta_errores.py", line 21, in test_excepcion
+    self.humo("excepcion.html")
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\demo_detecta_errores.py", line 15, in humo
+    comprobar_humo(base + "tests/navegador/fixtures/" + fixture)
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\comun.py", line 112, in comprobar_humo
+    raise AssertionError(f"Humo fallido en {url}:\n  " + "\n  ".join(problemas))
+AssertionError: Humo fallido en http://127.0.0.1:61136/tests/navegador/fixtures/excepcion.html:
+  pageerror: excepción de prueba
+
+======================================================================
+FAIL: test_peticion_fallida (__main__.DemoHumoSobrePaginasRotas.test_peticion_fallida)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\demo_detecta_errores.py", line 27, in test_peticion_fallida
+    self.humo("peticion_fallida.html")
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\demo_detecta_errores.py", line 15, in humo
+    comprobar_humo(base + "tests/navegador/fixtures/" + fixture)
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\comun.py", line 112, in comprobar_humo
+    raise AssertionError(f"Humo fallido en {url}:\n  " + "\n  ".join(problemas))
+AssertionError: Humo fallido en http://127.0.0.1:61142/tests/navegador/fixtures/peticion_fallida.html:
+  requestfailed: http://127.0.0.1:9/nada.png (net::ERR_UNSAFE_PORT)
+  console.error: Failed to load resource: net::ERR_UNSAFE_PORT
+
+======================================================================
+FAIL: test_recurso_404 (__main__.DemoHumoSobrePaginasRotas.test_recurso_404)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\demo_detecta_errores.py", line 24, in test_recurso_404
+    self.humo("recurso_404.html")
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\demo_detecta_errores.py", line 15, in humo
+    comprobar_humo(base + "tests/navegador/fixtures/" + fixture)
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\comun.py", line 112, in comprobar_humo
+    raise AssertionError(f"Humo fallido en {url}:\n  " + "\n  ".join(problemas))
+AssertionError: Humo fallido en http://127.0.0.1:61148/tests/navegador/fixtures/recurso_404.html:
+  HTTP 404: http://127.0.0.1:61148/tests/navegador/fixtures/no-existe.png
+  console.error: Failed to load resource: the server responded with a status of 404 (Not Found)
+
+----------------------------------------------------------------------
+Ran 5 tests in 13.837s
+
+FAILED (failures=5)
+Código de salida: 1

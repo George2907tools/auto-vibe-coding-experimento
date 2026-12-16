@@ -1,0 +1,13 @@
+Escena: cobalto vs tonelada en mercado, 1280x720, Chrome del sistema
+
+== headless (sin ventana) ==
+duración: 10.45 s, cuadros: 624
+fps promedio: 59.73 (mínimo 58)
+intervalo p95: 17.00 ms (máximo 20)
+ticks/s: 59.92 (60±1)
+paso: promedio 0.120 ms, p95 0.200 ms
+render: promedio 0.373 ms, p95 0.500 ms
+pasos descartados: 0 (total desde el arranque: 0)
+cámara durante la medición: 106.8 a 384.0
+errores de consola: 0
+resultado: CUMPLE

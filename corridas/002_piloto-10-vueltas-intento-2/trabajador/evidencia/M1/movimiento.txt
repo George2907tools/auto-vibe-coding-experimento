@@ -1,0 +1,51 @@
+== Caminar, saltar y agacharse (ventisca vs jaguara, mercado) ==
+[OK] al empezar se miran de frente | tick=137 camara=192.0 ventisca(x=412.0 y=0.0 reposo mira=+1 alto=85) jaguara(x=612.0 y=0.0 reposo mira=-1 alto=92)
+  captura caminar.png: tick=162 camara=176.9 ventisca(x=338.4 y=0.0 caminar mira=+1 alto=85) jaguara(x=655.5 y=0.0 caminar mira=-1 alto=92)
+[OK] ambos caminan a la vez hacia atrás (desde (412, 612)) | tick=162 camara=176.9 ventisca(x=338.4 y=0.0 caminar mira=+1 alto=85) jaguara(x=655.5 y=0.0 caminar mira=-1 alto=92)
+[OK] ambos caminan a la vez hacia delante | tick=183 camara=177.9 ventisca(x=357.6 y=0.0 caminar mira=+1 alto=85) jaguara(x=638.1 y=0.0 caminar mira=-1 alto=92)
+[OK] ambos saltan a la vez | tick=189 camara=177.9 ventisca(x=357.6 y=-29.8 saltar mira=+1 alto=85) jaguara(x=638.1 y=-28.3 saltar mira=-1 alto=92)
+  captura salto.png: tick=195 camara=177.9 ventisca(x=357.6 y=-74.7 saltar mira=+1 alto=85) jaguara(x=638.1 y=-70.2 saltar mira=-1 alto=92)
+[OK] el salto vertical no desplaza en x | tick=195 camara=177.9 ventisca(x=357.6 y=-74.7 saltar mira=+1 alto=85) jaguara(x=638.1 y=-70.2 saltar mira=-1 alto=92)
+[OK] ambos aterrizan en y=0 | tick=228 camara=177.9 ventisca(x=357.6 y=0.0 reposo mira=+1 alto=85) jaguara(x=638.1 y=0.0 reposo mira=-1 alto=92)
+[OK] salto diagonal: avanzan en x en el aire | tick=234 camara=176.9 ventisca(x=338.4 y=-54.7 saltar mira=+1 alto=85) jaguara(x=655.5 y=-51.7 saltar mira=-1 alto=92)
+  captura agachado.png: tick=279 camara=172.2 ventisca(x=236.2 y=0.0 agacharse mira=+1 alto=51) jaguara(x=748.2 y=0.0 agacharse mira=-1 alto=63)
+[OK] ambos agachados con altura reducida | tick=279 camara=172.2 ventisca(x=236.2 y=0.0 agacharse mira=+1 alto=51) jaguara(x=748.2 y=0.0 agacharse mira=-1 alto=63)
+[OK] al soltar recuperan la altura | tick=282 camara=172.2 ventisca(x=236.2 y=0.0 reposo mira=+1 alto=85) jaguara(x=748.2 y=0.0 reposo mira=-1 alto=92)
+[OK] a la vez: a salta y b se agacha | tick=285 camara=172.2 ventisca(x=236.2 y=-29.8 saltar mira=+1 alto=85) jaguara(x=748.2 y=0.0 agacharse mira=-1 alto=63)
+[OK] a la vez: b salta y a se agacha | tick=327 camara=172.2 ventisca(x=236.2 y=0.0 agacharse mira=+1 alto=51) jaguara(x=748.2 y=-28.3 saltar mira=-1 alto=92)
+== Volteo al saltar por encima ==
+  captura volteo-aire.png: tick=190 camara=238.7 ventisca(x=561.6 y=-102.3 saltar mira=+1 alto=85) jaguara(x=555.8 y=0.0 reposo mira=+1 alto=92)
+[OK] en el aire el saltador aún no gira | tick=190 camara=238.7 ventisca(x=561.6 y=-102.3 saltar mira=+1 alto=85) jaguara(x=555.8 y=0.0 reposo mira=+1 alto=92)
+[OK] ventisca cruza por encima de jaguara | tick=209 camara=265.9 ventisca(x=621.4 y=0.0 reposo mira=-1 alto=85) jaguara(x=550.4 y=0.0 reposo mira=+1 alto=92)
+[OK] los dos voltean y vuelven a mirarse | tick=209 camara=265.9 ventisca(x=621.4 y=0.0 reposo mira=-1 alto=85) jaguara(x=550.4 y=0.0 reposo mira=+1 alto=92)
+  captura volteo.png: tick=209 camara=265.9 ventisca(x=621.4 y=0.0 reposo mira=-1 alto=85) jaguara(x=550.4 y=0.0 reposo mira=+1 alto=92)
+[OK] jaguara cruza por encima de ventisca | tick=257 camara=320.5 ventisca(x=605.8 y=0.0 reposo mira=+1 alto=85) jaguara(x=675.3 y=0.0 reposo mira=-1 alto=92)
+[OK] los dos voltean y vuelven a mirarse | tick=257 camara=320.5 ventisca(x=605.8 y=0.0 reposo mira=+1 alto=85) jaguara(x=675.3 y=0.0 reposo mira=-1 alto=92)
+[OK] ventisca cruza por encima de jaguara | tick=304 camara=384.0 ventisca(x=740.3 y=0.0 reposo mira=-1 alto=85) jaguara(x=669.3 y=0.0 reposo mira=+1 alto=92)
+[OK] los dos voltean y vuelven a mirarse | tick=304 camara=384.0 ventisca(x=740.3 y=0.0 reposo mira=-1 alto=85) jaguara(x=669.3 y=0.0 reposo mira=+1 alto=92)
+[OK] jaguara cruza por encima de ventisca | tick=349 camara=384.0 ventisca(x=724.7 y=0.0 reposo mira=+1 alto=85) jaguara(x=794.2 y=0.0 reposo mira=-1 alto=92)
+[OK] los dos voltean y vuelven a mirarse | tick=349 camara=384.0 ventisca(x=724.7 y=0.0 reposo mira=+1 alto=85) jaguara(x=794.2 y=0.0 reposo mira=-1 alto=92)
+== Límites de escenario, cámara y separación ==
+[OK] separación máxima 512.00 = 512 | tick=221 camara=179.8 ventisca(x=243.8 y=0.0 caminar mira=+1 alto=85) jaguara(x=755.8 y=0.0 caminar mira=-1 alto=92)
+  captura borde-izquierdo.png: tick=472 camara=0.0 ventisca(x=64.0 y=0.0 caminar mira=+1 alto=85) jaguara(x=119.0 y=0.0 caminar mira=-1 alto=92)
+[OK] borde izquierdo: x=64, camara=0 | tick=472 camara=0.0 ventisca(x=64.0 y=0.0 caminar mira=+1 alto=85) jaguara(x=119.0 y=0.0 caminar mira=-1 alto=92)
+[OK] con P1 en el borde, P2 se frena en 64+512=576 | tick=655 camara=0.0 ventisca(x=64.0 y=0.0 reposo mira=+1 alto=85) jaguara(x=576.0 y=0.0 caminar mira=-1 alto=92)
+  captura borde-derecho.png: tick=949 camara=384.0 ventisca(x=905.0 y=0.0 caminar mira=+1 alto=85) jaguara(x=960.0 y=0.0 caminar mira=-1 alto=92)
+[OK] borde derecho: x=960, camara=384 | tick=949 camara=384.0 ventisca(x=905.0 y=0.0 caminar mira=+1 alto=85) jaguara(x=960.0 y=0.0 caminar mira=-1 alto=92)
+[OK] con P2 en el borde, P1 se frena en 960-512=448 | tick=1117 camara=384.0 ventisca(x=448.0 y=0.0 caminar mira=+1 alto=85) jaguara(x=960.0 y=0.0 reposo mira=-1 alto=92)
+  extremos en 328 cuadros: {"xMin": 64, "xMax": 960, "camMin": 0, "camMax": 384, "sepMax": 512, "cuadros": 328}
+[OK] x siempre en [64, 960]
+[OK] cámara siempre en [0, 384]
+[OK] separación siempre <= 512
+== Reasignación de teclas con persistencia ==
+[OK] reasignar j1.der -> KeyH: {'ok': True}
+[OK] reasignar j2.arriba -> KeyI: {'ok': True}
+[OK] una tecla en uso se rechaza: conflicto
+[OK] tras recargar persiste el mapa nuevo
+[OK] la tecla anterior KeyD ya no mueve a P1 | tick=172 camara=192.0 ventisca(x=412.0 y=0.0 reposo mira=+1 alto=85) jaguara(x=612.0 y=0.0 reposo mira=-1 alto=92)
+[OK] la tecla anterior ArrowUp ya no hace saltar a P2 | tick=172 camara=192.0 ventisca(x=412.0 y=0.0 reposo mira=+1 alto=85) jaguara(x=612.0 y=0.0 reposo mira=-1 alto=92)
+[OK] las teclas nuevas KeyH y KeyI mueven (x de P1 desde 412.0) | tick=180 camara=204.8 ventisca(x=437.6 y=0.0 caminar mira=+1 alto=85) jaguara(x=612.0 y=-64.6 saltar mira=-1 alto=92)
+== Parámetros de URL inválidos ==
+[OK] '' -> ['cobalto', 'tonelada', 'mercado'], errores de consola: 0 | tick=156 camara=192.0 cobalto(x=412.0 y=0.0 reposo mira=+1 alto=97) tonelada(x=612.0 y=0.0 reposo mira=-1 alto=110)
+[OK] '&p1=__proto__&p2=&escenario=constructor' -> ['cobalto', 'tonelada', 'mercado'], errores de consola: 0 | tick=158 camara=192.0 cobalto(x=412.0 y=0.0 reposo mira=+1 alto=97) tonelada(x=612.0 y=0.0 reposo mira=-1 alto=110)
+[OK] '&p1=nadie&p2=toString&escenario=__proto__' -> ['cobalto', 'tonelada', 'mercado'], errores de consola: 0 | tick=158 camara=192.0 cobalto(x=412.0 y=0.0 reposo mira=+1 alto=97) tonelada(x=612.0 y=0.0 reposo mira=-1 alto=110)

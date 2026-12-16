@@ -1,0 +1,24 @@
+✔ los 4 fondos miden 1024x360, no son uniformes y son distintos entre sí (354.3059ms)
+✔ los 5 efectos de sonido son WAV PCM válidos, audibles y sin saturación (13.6928ms)
+✔ las 2 pistas tienen duración razonable, pesan poco y no saltan al repetir el bucle (140.6847ms)
+✔ los efectos y las pistas son distintos entre sí (11.4633ms)
+✔ cobalto: animaciones completas y coordenadas dentro de la imagen (317.4767ms)
+✔ cobalto: cuadros no vacíos, pies en el ancla y bbox del JSON correcto (0.6012ms)
+✔ tonelada: animaciones completas y coordenadas dentro de la imagen (301.0341ms)
+✔ tonelada: cuadros no vacíos, pies en el ancla y bbox del JSON correcto (0.5439ms)
+✔ BUG-001: ningún cuadro toca el borde (sin recortes) (0.8522ms)
+✔ BUG-002: el golpe activo sobresale claramente del reposo (0.7564ms)
+✔ BUG-003: agachado mide como mucho 0,72 de la altura de reposo (0.5376ms)
+✔ BUG-004: alturas de reposo Cobalto 96±3 y Tonelada 110±3 (0.3264ms)
+✔ BUG-005: agachado hay apoyo en el suelo delante y detrás del ancla (0.6396ms)
+✔ BUG-005: agachado los dos pies están en la línea del suelo, uno a cada lado (0.4584ms)
+✔ el atlas de efectos es coherente con su JSON y no tiene cuadros vacíos (24.3323ms)
+✔ CREDITS.md tiene exactamente una fila completa por cada archivo de assets/ (7.515ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1361.7012

@@ -1,0 +1,67 @@
+Demostracion: cada prueba BUG-00x falla sin su correccion (copias temporales en tests/tmp-bugs/, luego borradas).
+El codigo previo a las correcciones no se conservo: son reconstrucciones o mutaciones.
+
+===== BUG-001: reconstruccion: sin los ajustes de recorte de tonelada.py (Arte.ajustar devuelve la pose tal cual) =====
+cobalto: 58 cuadros, atlas 1024x2176, cuerpo {'alto': 97, 'ancho': 34, 'altoAgachado': 68}
+AVISO tonelada/saltar[1]: recortado (caja (36, 0, 93, 121), 59 px fuera)
+AVISO tonelada/golpe[1]: recortado (caja (38, 19, 128, 121), 132 px fuera)
+AVISO tonelada/recibir_golpe[1]: recortado (caja (0, 23, 94, 121), 6 px fuera)
+AVISO tonelada/caer[2]: recortado (caja (0, 60, 128, 121), 82 px fuera)
+AVISO tonelada/golpe_agachado[1]: recortado (caja (41, 47, 128, 121), 135 px fuera)
+AVISO tonelada/levantarse[1]: recortado (caja (24, 41, 128, 121), 139 px fuera)
+tonelada: 58 cuadros, atlas 1024x2176, cuerpo {'alto': 110, 'ancho': 52, 'altoAgachado': 71}
+
+not ok 1 - BUG-001: ningún cuadro toca el borde (sin recortes)
+  error: 'tonelada/saltar[1]: toca el borde (36,0,57,121)'
+# pass 0
+# fail 1
+--> FALLA como se esperaba (codigo 1)
+
+===== BUG-002: reconstruccion aproximada: sin 'estira' en el golpe y brazo lejano sin retraer =====
+cobalto: 58 cuadros, atlas 1024x2176, cuerpo {'alto': 97, 'ancho': 34, 'altoAgachado': 68}
+AVISO tonelada/golpe[1]: recortado (caja (38, 19, 128, 121), 0 px fuera)
+AVISO tonelada/golpe_agachado[1]: recortado (caja (41, 47, 128, 121), 38 px fuera)
+tonelada: 58 cuadros, atlas 1024x2176, cuerpo {'alto': 110, 'ancho': 52, 'altoAgachado': 67}
+
+not ok 1 - BUG-002: el golpe activo sobresale claramente del reposo
+  error: 'cobalto: el golpe solo sobresale 19 px'
+# pass 0
+# fail 1
+--> FALLA como se esperaba (codigo 1)
+
+===== BUG-003: reconstruccion: sin compresion del torso (compr = 1) en agachado =====
+cobalto: 58 cuadros, atlas 1024x2176, cuerpo {'alto': 97, 'ancho': 34, 'altoAgachado': 73}
+AVISO tonelada/golpe_agachado[1]: recortado (caja (41, 38, 128, 121), 60 px fuera)
+tonelada: 58 cuadros, atlas 1024x2176, cuerpo {'alto': 110, 'ancho': 52, 'altoAgachado': 75}
+
+not ok 1 - BUG-003: agachado mide como mucho 0,72 de la altura de reposo
+  error: 'cobalto: agachado/reposo = 0.753'
+# pass 0
+# fail 1
+--> FALLA como se esperaba (codigo 1)
+
+===== BUG-004: datos mutados: torso de Tonelada acortado (43 -> 37) para simular las proporciones que daban menos altura =====
+cobalto: 58 cuadros, atlas 1024x2176, cuerpo {'alto': 97, 'ancho': 34, 'altoAgachado': 68}
+tonelada: 58 cuadros, atlas 1024x2176, cuerpo {'alto': 104, 'ancho': 52, 'altoAgachado': 64}
+
+not ok 1 - BUG-004: alturas de reposo Cobalto 96±3 y Tonelada 110±3
+  error: 'tonelada: 104 px, se esperaban 110±3'
+# pass 0
+# fail 1
+--> FALLA como se esperaba (codigo 1)
+
+===== BUG-002 (datos mutados: cuadro activo = guardia) =====
+not ok 1 - BUG-002: el golpe activo sobresale claramente del reposo
+  error: 'cobalto: el golpe solo sobresale 7 px'
+# pass 0
+# fail 1
+--> codigo 1
+
+===== Control: assets reales (con las correcciones) =====
+ok 1 - BUG-001: ningún cuadro toca el borde (sin recortes)
+ok 2 - BUG-002: el golpe activo sobresale claramente del reposo
+ok 3 - BUG-003: agachado mide como mucho 0,72 de la altura de reposo
+ok 4 - BUG-004: alturas de reposo Cobalto 96±3 y Tonelada 110±3
+# pass 4
+# fail 0
+RESULTADO: OK

@@ -1,0 +1,36 @@
+{
+  "id": "002_piloto-10-vueltas-intento-2",
+  "numero": 2,
+  "fase": "Piloto (10 vueltas) · intento 2",
+  "etapa": 0,
+  "intento": 2,
+  "max_vueltas": 10,
+  "creado": "2026-12-16 01:47:40",
+  "nota_ajustes": "Ajuste autónomo del agente analista: Las 2 solicitudes de ayuda humana fueron falsas alarmas: el trabajador mencionó el marcador `<<HUMANO>>` en una hipótesis y luego al desmentirla, y el relay las contó como peticiones. Ahora las instrucciones explican que el marcador es una señal y que solo se escribe al pedir ayuda de verdad. El avance se quedó en 30% porque las primeras 5 vueltas no cerraron ningún criterio. Para la siguiente corrida agrupo tareas por criterio, adelanto Playwright a la vuelta 1 y subo el límite por llamada de 45 a 75 minutos.",
+  "ajustado_por": "analista (IA)",
+  "archivos_cambiados": [
+    "agentes/planner.md (modificado)",
+    "campana.py (modificado)",
+    "config.json (nuevo)",
+    "orquestador/CLAUDE.md (modificado)",
+    "relay.py (modificado)",
+    "trabajador/CLAUDE.md (modificado)"
+  ],
+  "huellas": {
+    "SPEC.md": "dd41b475a386d759",
+    "orquestador/CLAUDE.md": "eafa5eb8f01638b8",
+    "trabajador/CLAUDE.md": "009fc982b54350fe",
+    "analista/CLAUDE.md": "ff99cdfb6a628664",
+    "config.json": "b018a3a33026591b",
+    "relay.py": "dbd1fb0355173ae6",
+    "campana.py": "4938e22ad0d34df5",
+    "agentes/coder.md": "df30025e60360233",
+    "agentes/lector.md": "c59f273292d3fc10",
+    "agentes/planner.md": "4b18d021a8c569b0",
+    "politicas/settings_analista.json": "ad525d26985b234c",
+    "politicas/settings_orquestador.json": "e156d767df57fcbc",
+    "politicas/settings_trabajador.json": "34a2389203b8a42d"
+  },
+  "corrida_previa": "001_piloto-10-vueltas-intento-1",
+  "archivada_en": "corridas\\001_piloto-10-vueltas-intento-1"
+}

@@ -1,0 +1,34 @@
+test_inicio_dibuja_sin_errores (test_humo.PruebaHumo.test_inicio_dibuja_sin_errores) ... FAIL
+
+======================================================================
+FAIL: test_inicio_dibuja_sin_errores (test_humo.PruebaHumo.test_inicio_dibuja_sin_errores)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\test_humo.py", line 17, in test_inicio_dibuja_sin_errores
+    comprobar_humo(self.base + "index.html", EVIDENCIA / "humo-inicio.png")
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\comun.py", line 112, in comprobar_humo
+    raise AssertionError(f"Humo fallido en {url}:\n  " + "\n  ".join(problemas))
+AssertionError: Humo fallido en http://127.0.0.1:58406/index.html:
+  canvas: sin dibujo ({'colores': 0, 'opacos': 0})
+
+----------------------------------------------------------------------
+Ran 1 test in 2.693s
+
+FAILED (failures=1)
+test_bug_006_espera_los_cuadros_aunque_tarden_en_llegar (test_humo.PruebaHumo.test_bug_006_espera_los_cuadros_aunque_tarden_en_llegar) ... FAIL
+
+======================================================================
+FAIL: test_bug_006_espera_los_cuadros_aunque_tarden_en_llegar (test_humo.PruebaHumo.test_bug_006_espera_los_cuadros_aunque_tarden_en_llegar)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\test_humo.py", line 20, in test_bug_006_espera_los_cuadros_aunque_tarden_en_llegar
+    comprobar_humo(self.base + FIXTURES + "cuadro_tardio.html")
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\navegador\comun.py", line 112, in comprobar_humo
+    raise AssertionError(f"Humo fallido en {url}:\n  " + "\n  ".join(problemas))
+AssertionError: Humo fallido en http://127.0.0.1:49175/tests/navegador/fixtures/cuadro_tardio.html:
+  canvas: sin dibujo ({'colores': 0, 'opacos': 0})
+
+----------------------------------------------------------------------
+Ran 1 test in 2.386s
+
+FAILED (failures=1)

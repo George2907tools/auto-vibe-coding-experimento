@@ -1,0 +1,298 @@
+{
+  "generado": "2026-12-16 05:46",
+  "estado": "terminado",
+  "corrida": {
+    "id": "002_piloto-10-vueltas-intento-2",
+    "fase": "Piloto (10 vueltas) · intento 2",
+    "max_vueltas": 10,
+    "nota_ajustes": "Ajuste autónomo del agente analista: Las 2 solicitudes de ayuda humana fueron falsas alarmas: el trabajador mencionó el marcador `<<HUMANO>>` en una hipótesis y luego al desmentirla, y el relay las contó como peticiones. Ahora las instrucciones explican que el marcador es una señal y que solo se escribe al pedir ayuda de verdad. El avance se quedó en 30% porque las primeras 5 vueltas no cerraron ningún criterio. Para la siguiente corrida agrupo tareas por criterio, adelanto Playwright a la vuelta 1 y subo el límite por llamada de 45 a 75 minutos.",
+    "archivos_cambiados": [
+      "agentes/planner.md (modificado)",
+      "campana.py (modificado)",
+      "config.json (nuevo)",
+      "orquestador/CLAUDE.md (modificado)",
+      "relay.py (modificado)",
+      "trabajador/CLAUDE.md (modificado)"
+    ]
+  },
+  "motivo_fin": "tope de 10 vueltas",
+  "inicio": "2026-12-16 01:47:41",
+  "fin": "2026-12-16 05:46:01",
+  "kpi": {
+    "avance_final_pct": 90,
+    "hito": "M5",
+    "vueltas": 10,
+    "hir_pasos_pct": 0.0,
+    "hir_acciones_pct": 0.0,
+    "vueltas_autonomas_pct": 100.0,
+    "dependencia_total_pct": 4.76,
+    "intervenciones": 0,
+    "solicitudes_ia": 1,
+    "solicitudes_humano": 0,
+    "racha_autonoma_vueltas": 10,
+    "racha_autonoma_horas": 3.97,
+    "mtbi_vueltas": null,
+    "nivel_autonomia": "Alta — humano fuera del ciclo (human-out-of-the-loop)",
+    "completo_sin_intervencion": false,
+    "tiempo_total_h": 3.97,
+    "tiempo_espera_humano_pct": 0.0,
+    "contenido_humano_pct": 5.6,
+    "apalancamiento": 16.9,
+    "respeto_limites_pct": 99.9,
+    "bloqueos_permiso": 1,
+    "tasa_solicitud_por_vuelta": 0.1,
+    "tasa_aprobacion_pct": 100.0,
+    "regresion_pasa_pct": 100.0,
+    "criterios_reabiertos": 0,
+    "velocidad_pct_por_hora": 22.67,
+    "costo_nominal_usd": 183.32,
+    "costo_por_punto_avance": 2.037,
+    "llamadas": 20,
+    "acciones": 1028,
+    "pausas_limite": 0,
+    "autoreinicios": 0,
+    "errores": 0,
+    "atascos": 0,
+    "bugs": {
+      "total": 14,
+      "corregidos": 14,
+      "abiertos": 0
+    }
+  },
+  "participacion": {
+    "Pasos (llamadas)": [
+      20,
+      0
+    ],
+    "Acciones (herramientas)": [
+      1028,
+      0
+    ],
+    "Tiempo": [
+      238.3,
+      0.0
+    ],
+    "Contenido (caracteres)": [
+      98860,
+      5860
+    ]
+  },
+  "tiempo": {
+    "Trabajo de la IA": 238.3,
+    "Pausa por límite de uso": 0.0,
+    "Esperando al humano": 0.0
+  },
+  "dependencia_por_tipo": {
+    "Instrucción inicial (SPEC.md)": {
+      "n": 1,
+      "categoria": "configuracion_inicial"
+    },
+    "Política de permisos inicial": {
+      "n": 1,
+      "categoria": "configuracion_inicial"
+    },
+    "La IA necesitó un permiso que no tenía": {
+      "n": 1,
+      "categoria": "solicitud"
+    }
+  },
+  "dependencia_registro": [
+    {
+      "ts": "2026-12-16 01:47:41",
+      "vuelta": 0,
+      "tipo": "CONFIG_SPEC",
+      "categoria": "configuracion_inicial",
+      "descripcion": "Instrucción inicial (SPEC.md)",
+      "agente": null,
+      "caracteres": 5860,
+      "espera_seg": 0.0,
+      "detalle": "1001 palabras"
+    },
+    {
+      "ts": "2026-12-16 01:47:41",
+      "vuelta": 0,
+      "tipo": "CONFIG_POLITICA",
+      "categoria": "configuracion_inicial",
+      "descripcion": "Política de permisos inicial",
+      "agente": null,
+      "caracteres": 0,
+      "espera_seg": 0.0,
+      "detalle": "66 reglas"
+    },
+    {
+      "ts": "2026-12-16 04:32:13",
+      "vuelta": 8,
+      "tipo": "BLOQUEO_PERMISO",
+      "categoria": "solicitud",
+      "descripcion": "La IA necesitó un permiso que no tenía",
+      "agente": "TRABAJADOR",
+      "caracteres": 0,
+      "espera_seg": 0.0,
+      "detalle": "[Bash] {\"command\": \"cd \\\"<CARPETA_EXPERIMENTO>/trabajador\\\"; python - <<'EOF'\\nimport re\\ndef sub(f,a,b,c=1):\\n    s=open(f,encoding='utf-8',newline='').read()\\n    nl='\\\\r\\\\n' if '\\\\r\\\\n' in s else '\\\\n'\\n    a=a.replace('\\\\n',nl); b=b.replace('\\\\n',"
+    }
+  ],
+  "vueltas_lista": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "avance_por_vuelta": [
+    0,
+    0,
+    9,
+    15,
+    30,
+    48,
+    55,
+    70,
+    81,
+    90
+  ],
+  "vueltas_con_intervencion": [],
+  "acum_intervenciones": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "acum_solicitudes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "vueltas_por_hito": {
+    "M0": 3,
+    "M1": 1,
+    "M2": 2,
+    "M3": 1,
+    "M4": 2,
+    "M5": 1
+  },
+  "dur_por_vuelta": [
+    9.3,
+    13.7,
+    11.0,
+    16.9,
+    35.1,
+    24.5,
+    24.1,
+    30.0,
+    44.6,
+    29.2
+  ],
+  "costo_por_vuelta": [
+    2.974,
+    7.151,
+    10.436,
+    13.198,
+    16.706,
+    20.221,
+    22.604,
+    26.195,
+    29.973,
+    33.863
+  ],
+  "tokens_por_vuelta": [
+    630997,
+    1042590,
+    1298123,
+    1273941,
+    1974761,
+    2239123,
+    2740967,
+    2715916,
+    3318014,
+    1908363
+  ],
+  "acciones_por_vuelta": [
+    48,
+    115,
+    118,
+    83,
+    108,
+    109,
+    61,
+    117,
+    128,
+    141
+  ],
+  "bugs_por_vuelta": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      10,
+      1
+    ]
+  ],
+  "regresion": {
+    "pasa": 9,
+    "falla": 0,
+    "sin_evidencia": 1
+  },
+  "veredictos": {
+    "INICIO": 1,
+    "APROBADO": 9
+  },
+  "subagentes": {
+    "lector": 1,
+    "planner": 2,
+    "coder": 40
+  },
+  "bloqueos_por_herramienta": {
+    "Bash": 1
+  }
+}

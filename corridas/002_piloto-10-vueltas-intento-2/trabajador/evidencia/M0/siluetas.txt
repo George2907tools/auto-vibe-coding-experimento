@@ -1,0 +1,46 @@
+Siluetas: IoU del cuadro 0 de reposo, alineado por el ancla (limite: < 0,80)
+
+cobalto    ventisca   0.616
+cobalto    tonelada   0.606
+cobalto    chispa     0.670
+cobalto    ocote      0.466
+cobalto    jaguara    0.581
+cobalto    ferro      0.609
+cobalto    obsidiano  0.579
+ventisca   tonelada   0.471
+ventisca   chispa     0.605
+ventisca   ocote      0.419
+ventisca   jaguara    0.496
+ventisca   ferro      0.549
+ventisca   obsidiano  0.471
+tonelada   chispa     0.578
+tonelada   ocote      0.408
+tonelada   jaguara    0.442
+tonelada   ferro      0.608
+tonelada   obsidiano  0.585
+chispa     ocote      0.570
+chispa     jaguara    0.541
+chispa     ferro      0.478
+chispa     obsidiano  0.521
+ocote      jaguara    0.408
+ocote      ferro      0.341
+ocote      obsidiano  0.382
+jaguara    ferro      0.465
+jaguara    obsidiano  0.462
+ferro      obsidiano  0.488
+
+Pares: 28
+Maximo: 0.670 (cobalto / chispa)
+
+Alturas en reposo (px):
+  cobalto    97
+  ventisca   85
+  tonelada   110
+  chispa     88
+  ocote      75
+  jaguara    92
+  ferro      102
+  obsidiano  107
+Rangos de altura distintos (> 3 px): 6
+
+RESULTADO: PASA

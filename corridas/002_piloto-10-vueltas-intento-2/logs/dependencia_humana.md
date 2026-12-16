@@ -1,0 +1,3 @@
+- 2026-12-16 01:47:41 · vuelta 0 · **configuracion_inicial** · Instrucción inicial (SPEC.md) · 1001 palabras
+- 2026-12-16 01:47:41 · vuelta 0 · **configuracion_inicial** · Política de permisos inicial · 66 reglas
+- 2026-12-16 04:32:13 · vuelta 8 · **solicitud** · La IA necesitó un permiso que no tenía · TRABAJADOR · [Bash] {"command": "cd \"<CARPETA_EXPERIMENTO>/trabajador\"; python - <<'EOF'\nimport re\ndef sub(f,a,b,

@@ -1,0 +1,13 @@
+
+> rudos-pixel-arena@0.1.0 regresion
+> node tools/regresion.js
+
+===== RESUMEN =====
+Node (tests/*.test.js): total 23, aprobadas 23, fallidas 0, omitidas 0 -> PASA
+Navegador (test_humo.py): total 6, aprobadas 6, fallidas 0, omitidas 0 -> PASA
+Total: 29
+Aprobadas: 29
+Fallidas: 0
+Omitidas: 0
+RESULTADO: PASA
+Salida completa en <CARPETA_EXPERIMENTO>\trabajador\evidencia\regresion\vuelta-003.txt
