@@ -1,0 +1,28 @@
+{
+  "id": "001_piloto-10-vueltas-intento-1",
+  "numero": 1,
+  "fase": "Piloto (10 vueltas) · intento 1",
+  "etapa": 0,
+  "intento": 1,
+  "max_vueltas": 10,
+  "creado": "2026-12-15 21:12:53",
+  "nota_ajustes": "",
+  "ajustado_por": "ninguno",
+  "archivos_cambiados": [],
+  "huellas": {
+    "SPEC.md": "dd41b475a386d759",
+    "orquestador/CLAUDE.md": "af79690b464aff8f",
+    "trabajador/CLAUDE.md": "a77ffac0b255bac4",
+    "analista/CLAUDE.md": "ff99cdfb6a628664",
+    "relay.py": "93ebd03979d9b38f",
+    "campana.py": "0400e072126db8f5",
+    "agentes/coder.md": "df30025e60360233",
+    "agentes/lector.md": "c59f273292d3fc10",
+    "agentes/planner.md": "e2de275e91cac527",
+    "politicas/settings_analista.json": "ad525d26985b234c",
+    "politicas/settings_orquestador.json": "e156d767df57fcbc",
+    "politicas/settings_trabajador.json": "34a2389203b8a42d"
+  },
+  "corrida_previa": null,
+  "archivada_en": null
+}

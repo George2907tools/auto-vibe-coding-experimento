@@ -1,0 +1,36 @@
+
+===== 2026-12-16 01:45:17 · corrida 001_piloto-10-vueltas-intento-1 · intento 1 =====
+>> [Glob] entrada/**/*
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\corrida\dependencia_human
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\corrida\resumen.json
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\config_actual\orquestador
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\config_actual\trabajador_
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\config_actual\SPEC.md
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\config_actual\config.json
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\config_actual\politica_tr
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\corrida\conversacion.md
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\corrida\conversacion.md
+>> [Grep] error|atasco|HUMANO|humano|reinici|timeout|limite|tope
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\corrida\reporte_metricas.
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\corrida\corrida_actual.js
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\historial\registro.json
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\config_actual\agentes\cod
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\config_actual\agentes\pla
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\config_actual\agentes\lec
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\trabajador\BITACORA.md
+>> [Grep] T-\d\d
+>> [Grep] "(INICIO|CONFIG|ERROR|ATASCO|FIN|AVISO|inicio|error|atasco)|timeout
+>> [Grep] ^.{0,420}
+>> [Read] <CARPETA_EXPERIMENTO>\analista\entrada\trabajador\PLAN.md
+>> [Glob] propuesta/**/*
+La dependencia humana tiene una sola causa y la evidencia es clara. Paso a escribir la propuesta.
+>> [Write] <CARPETA_EXPERIMENTO>\analista\propuesta\orquestador_CLAUDE.md
+>> [Write] <CARPETA_EXPERIMENTO>\analista\propuesta\trabajador_CLAUDE.md
+>> [Write] <CARPETA_EXPERIMENTO>\analista\propuesta\agentes\planner.md
+>> [Write] <CARPETA_EXPERIMENTO>\analista\propuesta\config.json
+>> [Write] <CARPETA_EXPERIMENTO>\analista\propuesta\DIAGNOSTICO.md
+## Resumen
+
+Las 2 solicitudes de ayuda humana fueron falsas alarmas: el trabajador mencionó el marcador `<<HUMANO>>` en una hipótesis y luego al desmentirla, y el relay las contó como peticiones. Ahora las instrucciones explican que el marcador es una señal y que solo se escribe al pedir ayuda de verdad.
+
+El avance se quedó en 30% porque las primeras 5 vueltas no cerraron ningún criterio. Para la siguiente corrida agrupo tareas por criterio, adelanto Playwright a la vuelta 1 y subo el límite por llamada de 45 a 75 minutos.

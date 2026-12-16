@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RUDOS: Pixel Arena · Experimento Auto Vibe Coding</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b1020; color: #e8ecf5; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 32px 20px; box-sizing: border-box; }
+  h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: .02em; }
+  p { max-width: 560px; line-height: 1.5; color: #b9c2d6; margin: 8px 0; }
+  .btn { display: inline-block; margin-top: 20px; padding: 14px 28px; border-radius: 8px; background: #2f7be5; color: #fff; text-decoration: none; font-weight: 600; font-size: 1.1rem; }
+  .btn:hover { background: #2569c7; }
+  .aviso { display: none; margin-top: 20px; padding: 16px 20px; border: 1px solid #3a4560; border-radius: 8px; background: #141b30; }
+  .pie { margin-top: 32px; font-size: .9rem; }
+  .pie a { color: #8fb4f0; }
+  kbd { background: #1d2640; border: 1px solid #3a4560; border-radius: 4px; padding: 1px 6px; font-size: .9em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>RUDOS: Pixel Arena</h1>
+  <p>Juego de peleas 2D construido de principio a fin por agentes de IA, sin intervención humana durante la ejecución, en el experimento <strong>Auto Vibe Coding</strong>.</p>
+  <p>Se juega con teclado. Las teclas se pueden reasignar en <kbd>Opciones</kbd>.</p>
+  <a id="jugar" class="btn" href="trabajador/index.html">Jugar</a>
+  <div id="aviso" class="aviso">
+    <strong>Disponible solo en computadora.</strong>
+    <p>RUDOS necesita teclado. Ábrelo desde una PC o laptop para jugar.</p>
+  </div>
+  <p class="pie">
+    <a href="https://www.solucionescore.com/un-videojuego-sin-manos-humanas-el-experimento-auto-vibe-coding">Leer el artículo</a> ·
+    <a href="https://github.com/George2907tools/auto-vibe-coding-experimento">Ver el experimento en GitHub</a><br>
+    Jorge Mendoza · CORE Consultoría de Sistemas · Conectamos tecnología, impulsamos soluciones.
+  </p>
+</main>
+<script>
+  // Solo PC: sin teclado físico (pantalla táctil sin puntero fino) o pantalla angosta → aviso en lugar del botón.
+  var tactil = window.matchMedia('(pointer: coarse)').matches && !window.matchMedia('(any-pointer: fine)').matches;
+  var movil = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+  var angosta = Math.min(screen.width, screen.height) < 600;
+  if (tactil || movil || angosta) {
+    document.getElementById('jugar').style.display = 'none';
+    document.getElementById('aviso').style.display = 'block';
+  }
+</script>
+</body>
+</html>

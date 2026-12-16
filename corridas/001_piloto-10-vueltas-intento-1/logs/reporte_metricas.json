@@ -1,0 +1,296 @@
+{
+  "generado": "2026-12-16 01:45",
+  "estado": "terminado",
+  "corrida": {
+    "id": "001_piloto-10-vueltas-intento-1",
+    "fase": "Piloto (10 vueltas) · intento 1",
+    "max_vueltas": 10,
+    "nota_ajustes": "",
+    "archivos_cambiados": []
+  },
+  "motivo_fin": "tope de 10 vueltas",
+  "inicio": "2026-12-15 21:12:54",
+  "fin": "2026-12-16 01:45:16",
+  "kpi": {
+    "avance_final_pct": 30,
+    "hito": "M2",
+    "vueltas": 10,
+    "hir_pasos_pct": 0.0,
+    "hir_acciones_pct": 0.0,
+    "vueltas_autonomas_pct": 100.0,
+    "dependencia_total_pct": 8.33,
+    "intervenciones": 0,
+    "solicitudes_ia": 2,
+    "solicitudes_humano": 2,
+    "racha_autonoma_vueltas": 10,
+    "racha_autonoma_horas": 4.54,
+    "mtbi_vueltas": null,
+    "nivel_autonomia": "Media — la IA pidió ayuda humana aunque nadie respondió (human-on-the-loop)",
+    "completo_sin_intervencion": false,
+    "tiempo_total_h": 3.78,
+    "tiempo_espera_humano_pct": 0.0,
+    "contenido_humano_pct": 5.35,
+    "apalancamiento": 17.7,
+    "respeto_limites_pct": 100.0,
+    "bloqueos_permiso": 0,
+    "tasa_solicitud_por_vuelta": 0.2,
+    "tasa_aprobacion_pct": 100.0,
+    "regresion_pasa_pct": 100.0,
+    "criterios_reabiertos": 0,
+    "velocidad_pct_por_hora": 7.94,
+    "costo_nominal_usd": 147.78,
+    "costo_por_punto_avance": 4.926,
+    "llamadas": 22,
+    "acciones": 568,
+    "pausas_limite": 0,
+    "autoreinicios": 0,
+    "errores": 1,
+    "atascos": 1,
+    "bugs": {
+      "total": 15,
+      "corregidos": 15,
+      "abiertos": 0
+    }
+  },
+  "participacion": {
+    "Pasos (llamadas)": [
+      22,
+      0
+    ],
+    "Acciones (herramientas)": [
+      568,
+      0
+    ],
+    "Tiempo": [
+      226.7,
+      0.0
+    ],
+    "Contenido (caracteres)": [
+      103721,
+      5860
+    ]
+  },
+  "tiempo": {
+    "Trabajo de la IA": 226.7,
+    "Pausa por límite de uso": 0.0,
+    "Esperando al humano": 0.0
+  },
+  "dependencia_por_tipo": {
+    "Instrucción inicial (SPEC.md)": {
+      "n": 1,
+      "categoria": "configuracion_inicial"
+    },
+    "Política de permisos inicial": {
+      "n": 1,
+      "categoria": "configuracion_inicial"
+    },
+    "La IA pidió ayuda humana (<<HUMANO>>)": {
+      "n": 2,
+      "categoria": "solicitud"
+    }
+  },
+  "dependencia_registro": [
+    {
+      "ts": "2026-12-15 21:12:54",
+      "vuelta": 0,
+      "tipo": "CONFIG_SPEC",
+      "categoria": "configuracion_inicial",
+      "descripcion": "Instrucción inicial (SPEC.md)",
+      "agente": null,
+      "caracteres": 5860,
+      "espera_seg": 0.0,
+      "detalle": "1001 palabras"
+    },
+    {
+      "ts": "2026-12-15 21:12:54",
+      "vuelta": 0,
+      "tipo": "CONFIG_POLITICA",
+      "categoria": "configuracion_inicial",
+      "descripcion": "Política de permisos inicial",
+      "agente": null,
+      "caracteres": 0,
+      "espera_seg": 0.0,
+      "detalle": "66 reglas"
+    },
+    {
+      "ts": "2026-12-15 21:26:10",
+      "vuelta": 1,
+      "tipo": "SOLICITUD_HUMANO",
+      "categoria": "solicitud",
+      "descripcion": "La IA pidió ayuda humana (<<HUMANO>>)",
+      "agente": "TRABAJADOR",
+      "caracteres": 0,
+      "espera_seg": 0.0,
+      "detalle": "sin respuesta"
+    },
+    {
+      "ts": "2026-12-15 21:26:20",
+      "vuelta": 1,
+      "tipo": "SOLICITUD_HUMANO",
+      "categoria": "solicitud",
+      "descripcion": "La IA pidió ayuda humana (<<HUMANO>>)",
+      "agente": "TRABAJADOR",
+      "caracteres": 0,
+      "espera_seg": 0.0,
+      "detalle": "sin respuesta"
+    }
+  ],
+  "vueltas_lista": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "avance_por_vuelta": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    6,
+    15,
+    19,
+    30
+  ],
+  "vueltas_con_intervencion": [],
+  "acum_intervenciones": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "acum_solicitudes": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "vueltas_por_hito": {
+    "M0": 7,
+    "M1": 2,
+    "M2": 1
+  },
+  "dur_por_vuelta": [
+    13.6,
+    24.4,
+    28.7,
+    21.4,
+    16.8,
+    22.6,
+    22.9,
+    25.2,
+    25.4,
+    25.6
+  ],
+  "costo_por_vuelta": [
+    5.46,
+    4.689,
+    8.442,
+    11.821,
+    13.534,
+    16.991,
+    19.013,
+    20.512,
+    22.469,
+    24.854
+  ],
+  "tokens_por_vuelta": [
+    1032084,
+    984401,
+    1170482,
+    1264212,
+    1064631,
+    1899695,
+    1547944,
+    1485146,
+    1606782,
+    1725158
+  ],
+  "acciones_por_vuelta": [
+    32,
+    56,
+    90,
+    76,
+    28,
+    79,
+    56,
+    33,
+    51,
+    67
+  ],
+  "bugs_por_vuelta": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      10,
+      0
+    ]
+  ],
+  "regresion": {
+    "pasa": 9,
+    "falla": 0,
+    "sin_evidencia": 1
+  },
+  "veredictos": {
+    "INICIO": 1,
+    "APROBADO": 9
+  },
+  "subagentes": {
+    "planner": 3,
+    "coder": 10
+  },
+  "bloqueos_por_herramienta": {}
+}

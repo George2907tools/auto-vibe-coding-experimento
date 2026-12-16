@@ -1,0 +1,67 @@
+{
+  "corridas": [
+    {
+      "id": "001_piloto-10-vueltas-intento-1",
+      "numero": 1,
+      "fase": "Piloto (10 vueltas) · intento 1",
+      "etapa": 0,
+      "intento": 1,
+      "max_vueltas": 10,
+      "inicio": "2026-12-15 21:12:54",
+      "fin": "2026-12-16 01:45:16",
+      "motivo_fin": "tope de 10 vueltas",
+      "vueltas": 10,
+      "avance": 30,
+      "hito": "M2",
+      "hir_pasos_pct": 0.0,
+      "hir_acciones_pct": 0.0,
+      "intervenciones": 0,
+      "solicitudes_ia": 2,
+      "solicitudes_humano": 2,
+      "bloqueos_permiso": 0,
+      "vueltas_autonomas_pct": 100.0,
+      "racha_autonoma_vueltas": 10,
+      "nivel_autonomia": "Media — la IA pidió ayuda humana aunque nadie respondió (human-on-the-loop)",
+      "tiempo_total_h": 3.78,
+      "tasa_aprobacion_pct": 100.0,
+      "regresion_pasa_pct": 100.0,
+      "bugs": {
+        "total": 15,
+        "corregidos": 15,
+        "abiertos": 0
+      },
+      "costo_nominal_usd": 147.78,
+      "dependencia_por_tipo": {
+        "CONFIG_SPEC": 1,
+        "CONFIG_POLITICA": 1,
+        "SOLICITUD_HUMANO": 2
+      },
+      "veredicto": "REPETIR",
+      "nota_ajustes": "",
+      "archivos_cambiados": [],
+      "ampliaciones": [],
+      "huellas": {
+        "SPEC.md": "dd41b475a386d759",
+        "orquestador/CLAUDE.md": "af79690b464aff8f",
+        "trabajador/CLAUDE.md": "a77ffac0b255bac4",
+        "analista/CLAUDE.md": "ff99cdfb6a628664",
+        "relay.py": "93ebd03979d9b38f",
+        "campana.py": "0400e072126db8f5",
+        "agentes/coder.md": "df30025e60360233",
+        "agentes/lector.md": "c59f273292d3fc10",
+        "agentes/planner.md": "e2de275e91cac527",
+        "politicas/settings_analista.json": "ad525d26985b234c",
+        "politicas/settings_orquestador.json": "e156d767df57fcbc",
+        "politicas/settings_trabajador.json": "34a2389203b8a42d"
+      },
+      "ajustado_por": "ninguno"
+    }
+  ],
+  "siguiente_sugerida": {
+    "etapa": 0,
+    "intento": 2,
+    "max_vueltas": 10,
+    "fase": "Piloto (10 vueltas) · intento 2",
+    "motivo": "La corrida 001_piloto-10-vueltas-intento-1 tuvo dependencia humana: se repite la misma fase después de ajustar."
+  }
+}

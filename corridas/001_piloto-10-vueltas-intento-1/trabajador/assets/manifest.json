@@ -1,0 +1,1407 @@
+{
+  "version": 1,
+  "frame": {
+    "w": 160,
+    "h": 128,
+    "anchor": [
+      80,
+      120
+    ]
+  },
+  "requiredAnimations": [
+    "idle",
+    "walk",
+    "jump",
+    "crouch",
+    "punch",
+    "kick",
+    "special",
+    "hit",
+    "fall",
+    "win"
+  ],
+  "minFrames": {
+    "idle": 4,
+    "walk": 6,
+    "jump": 4,
+    "crouch": 2,
+    "punch": 3,
+    "kick": 4,
+    "special": 5,
+    "hit": 2,
+    "fall": 5,
+    "win": 4
+  },
+  "extraAnimations": [
+    "highPunch",
+    "block",
+    "crouchBlock",
+    "crouchPunch",
+    "crouchKick",
+    "jumpKick",
+    "special2",
+    "getup"
+  ],
+  "characters": {
+    "kaira": {
+      "sheet": "sprites/kaira.png",
+      "data": "sprites/kaira.json",
+      "size": [
+        1280,
+        2304
+      ],
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 8,
+          "loop": true
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6,
+          "fps": 12,
+          "loop": true
+        },
+        "jump": {
+          "row": 2,
+          "frames": 4,
+          "fps": 10,
+          "loop": false
+        },
+        "crouch": {
+          "row": 3,
+          "frames": 2,
+          "fps": 12,
+          "loop": false
+        },
+        "punch": {
+          "row": 4,
+          "frames": 4,
+          "fps": 14,
+          "loop": false
+        },
+        "kick": {
+          "row": 5,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "special": {
+          "row": 6,
+          "frames": 5,
+          "fps": 12,
+          "loop": false
+        },
+        "hit": {
+          "row": 7,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "fall": {
+          "row": 8,
+          "frames": 5,
+          "fps": 8,
+          "loop": false
+        },
+        "win": {
+          "row": 9,
+          "frames": 4,
+          "fps": 6,
+          "loop": false
+        },
+        "highPunch": {
+          "row": 10,
+          "frames": 5,
+          "fps": 10,
+          "loop": false
+        },
+        "block": {
+          "row": 11,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchBlock": {
+          "row": 12,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchPunch": {
+          "row": 13,
+          "frames": 3,
+          "fps": 14,
+          "loop": false
+        },
+        "crouchKick": {
+          "row": 14,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "jumpKick": {
+          "row": 15,
+          "frames": 3,
+          "fps": 12,
+          "loop": false
+        },
+        "special2": {
+          "row": 16,
+          "frames": 6,
+          "fps": 12,
+          "loop": false
+        },
+        "getup": {
+          "row": 17,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    "tolo": {
+      "sheet": "sprites/tolo.png",
+      "data": "sprites/tolo.json",
+      "size": [
+        1280,
+        2304
+      ],
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 6,
+          "loop": true
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6,
+          "fps": 9,
+          "loop": true
+        },
+        "jump": {
+          "row": 2,
+          "frames": 4,
+          "fps": 10,
+          "loop": false
+        },
+        "crouch": {
+          "row": 3,
+          "frames": 2,
+          "fps": 12,
+          "loop": false
+        },
+        "punch": {
+          "row": 4,
+          "frames": 4,
+          "fps": 14,
+          "loop": false
+        },
+        "kick": {
+          "row": 5,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "special": {
+          "row": 6,
+          "frames": 6,
+          "fps": 10,
+          "loop": false
+        },
+        "hit": {
+          "row": 7,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "fall": {
+          "row": 8,
+          "frames": 5,
+          "fps": 8,
+          "loop": false
+        },
+        "win": {
+          "row": 9,
+          "frames": 4,
+          "fps": 5,
+          "loop": false
+        },
+        "highPunch": {
+          "row": 10,
+          "frames": 5,
+          "fps": 10,
+          "loop": false
+        },
+        "block": {
+          "row": 11,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchBlock": {
+          "row": 12,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchPunch": {
+          "row": 13,
+          "frames": 3,
+          "fps": 14,
+          "loop": false
+        },
+        "crouchKick": {
+          "row": 14,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "jumpKick": {
+          "row": 15,
+          "frames": 3,
+          "fps": 12,
+          "loop": false
+        },
+        "special2": {
+          "row": 16,
+          "frames": 6,
+          "fps": 11,
+          "loop": false
+        },
+        "getup": {
+          "row": 17,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    "teo": {
+      "sheet": "sprites/teo.png",
+      "data": "sprites/teo.json",
+      "size": [
+        1280,
+        2304
+      ],
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 6,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6,
+          "fps": 14,
+          "loop": true
+        },
+        "jump": {
+          "row": 2,
+          "frames": 4,
+          "fps": 10,
+          "loop": false
+        },
+        "crouch": {
+          "row": 3,
+          "frames": 2,
+          "fps": 12,
+          "loop": false
+        },
+        "punch": {
+          "row": 4,
+          "frames": 4,
+          "fps": 14,
+          "loop": false
+        },
+        "kick": {
+          "row": 5,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "special": {
+          "row": 6,
+          "frames": 6,
+          "fps": 13,
+          "loop": false
+        },
+        "hit": {
+          "row": 7,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "fall": {
+          "row": 8,
+          "frames": 5,
+          "fps": 8,
+          "loop": false
+        },
+        "win": {
+          "row": 9,
+          "frames": 5,
+          "fps": 7,
+          "loop": false
+        },
+        "highPunch": {
+          "row": 10,
+          "frames": 5,
+          "fps": 10,
+          "loop": false
+        },
+        "block": {
+          "row": 11,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchBlock": {
+          "row": 12,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchPunch": {
+          "row": 13,
+          "frames": 3,
+          "fps": 14,
+          "loop": false
+        },
+        "crouchKick": {
+          "row": 14,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "jumpKick": {
+          "row": 15,
+          "frames": 3,
+          "fps": 12,
+          "loop": false
+        },
+        "special2": {
+          "row": 16,
+          "frames": 8,
+          "fps": 16,
+          "loop": false
+        },
+        "getup": {
+          "row": 17,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    "ofira": {
+      "sheet": "sprites/ofira.png",
+      "data": "sprites/ofira.json",
+      "size": [
+        1280,
+        2304
+      ],
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 6,
+          "fps": 7,
+          "loop": true
+        },
+        "walk": {
+          "row": 1,
+          "frames": 8,
+          "fps": 12,
+          "loop": true
+        },
+        "jump": {
+          "row": 2,
+          "frames": 4,
+          "fps": 10,
+          "loop": false
+        },
+        "crouch": {
+          "row": 3,
+          "frames": 2,
+          "fps": 12,
+          "loop": false
+        },
+        "punch": {
+          "row": 4,
+          "frames": 4,
+          "fps": 14,
+          "loop": false
+        },
+        "kick": {
+          "row": 5,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "special": {
+          "row": 6,
+          "frames": 6,
+          "fps": 12,
+          "loop": false
+        },
+        "hit": {
+          "row": 7,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "fall": {
+          "row": 8,
+          "frames": 5,
+          "fps": 8,
+          "loop": false
+        },
+        "win": {
+          "row": 9,
+          "frames": 5,
+          "fps": 6,
+          "loop": false
+        },
+        "highPunch": {
+          "row": 10,
+          "frames": 5,
+          "fps": 10,
+          "loop": false
+        },
+        "block": {
+          "row": 11,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchBlock": {
+          "row": 12,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchPunch": {
+          "row": 13,
+          "frames": 3,
+          "fps": 14,
+          "loop": false
+        },
+        "crouchKick": {
+          "row": 14,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "jumpKick": {
+          "row": 15,
+          "frames": 3,
+          "fps": 12,
+          "loop": false
+        },
+        "special2": {
+          "row": 16,
+          "frames": 8,
+          "fps": 12,
+          "loop": false
+        },
+        "getup": {
+          "row": 17,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    "ceiba": {
+      "sheet": "sprites/ceiba.png",
+      "data": "sprites/ceiba.json",
+      "size": [
+        1280,
+        2304
+      ],
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 5,
+          "loop": true
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6,
+          "fps": 8,
+          "loop": true
+        },
+        "jump": {
+          "row": 2,
+          "frames": 4,
+          "fps": 10,
+          "loop": false
+        },
+        "crouch": {
+          "row": 3,
+          "frames": 2,
+          "fps": 12,
+          "loop": false
+        },
+        "punch": {
+          "row": 4,
+          "frames": 4,
+          "fps": 14,
+          "loop": false
+        },
+        "kick": {
+          "row": 5,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "special": {
+          "row": 6,
+          "frames": 7,
+          "fps": 10,
+          "loop": false
+        },
+        "hit": {
+          "row": 7,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "fall": {
+          "row": 8,
+          "frames": 5,
+          "fps": 8,
+          "loop": false
+        },
+        "win": {
+          "row": 9,
+          "frames": 4,
+          "fps": 5,
+          "loop": false
+        },
+        "highPunch": {
+          "row": 10,
+          "frames": 5,
+          "fps": 10,
+          "loop": false
+        },
+        "block": {
+          "row": 11,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchBlock": {
+          "row": 12,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchPunch": {
+          "row": 13,
+          "frames": 3,
+          "fps": 14,
+          "loop": false
+        },
+        "crouchKick": {
+          "row": 14,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "jumpKick": {
+          "row": 15,
+          "frames": 3,
+          "fps": 12,
+          "loop": false
+        },
+        "special2": {
+          "row": 16,
+          "frames": 6,
+          "fps": 8,
+          "loop": false
+        },
+        "getup": {
+          "row": 17,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    "ascua": {
+      "sheet": "sprites/ascua.png",
+      "data": "sprites/ascua.json",
+      "size": [
+        1280,
+        2304
+      ],
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 6,
+          "fps": 8,
+          "loop": true
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6,
+          "fps": 10,
+          "loop": true
+        },
+        "jump": {
+          "row": 2,
+          "frames": 4,
+          "fps": 10,
+          "loop": false
+        },
+        "crouch": {
+          "row": 3,
+          "frames": 2,
+          "fps": 12,
+          "loop": false
+        },
+        "punch": {
+          "row": 4,
+          "frames": 4,
+          "fps": 14,
+          "loop": false
+        },
+        "kick": {
+          "row": 5,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "special": {
+          "row": 6,
+          "frames": 6,
+          "fps": 12,
+          "loop": false
+        },
+        "hit": {
+          "row": 7,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "fall": {
+          "row": 8,
+          "frames": 5,
+          "fps": 8,
+          "loop": false
+        },
+        "win": {
+          "row": 9,
+          "frames": 4,
+          "fps": 6,
+          "loop": false
+        },
+        "highPunch": {
+          "row": 10,
+          "frames": 5,
+          "fps": 10,
+          "loop": false
+        },
+        "block": {
+          "row": 11,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchBlock": {
+          "row": 12,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchPunch": {
+          "row": 13,
+          "frames": 3,
+          "fps": 14,
+          "loop": false
+        },
+        "crouchKick": {
+          "row": 14,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "jumpKick": {
+          "row": 15,
+          "frames": 3,
+          "fps": 12,
+          "loop": false
+        },
+        "special2": {
+          "row": 16,
+          "frames": 7,
+          "fps": 11,
+          "loop": false
+        },
+        "getup": {
+          "row": 17,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    "tuerca": {
+      "sheet": "sprites/tuerca.png",
+      "data": "sprites/tuerca.json",
+      "size": [
+        1280,
+        2304
+      ],
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6,
+          "fps": 8,
+          "loop": true
+        },
+        "jump": {
+          "row": 2,
+          "frames": 4,
+          "fps": 10,
+          "loop": false
+        },
+        "crouch": {
+          "row": 3,
+          "frames": 2,
+          "fps": 12,
+          "loop": false
+        },
+        "punch": {
+          "row": 4,
+          "frames": 4,
+          "fps": 14,
+          "loop": false
+        },
+        "kick": {
+          "row": 5,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "special": {
+          "row": 6,
+          "frames": 7,
+          "fps": 12,
+          "loop": false
+        },
+        "hit": {
+          "row": 7,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "fall": {
+          "row": 8,
+          "frames": 5,
+          "fps": 8,
+          "loop": false
+        },
+        "win": {
+          "row": 9,
+          "frames": 4,
+          "fps": 4,
+          "loop": false
+        },
+        "highPunch": {
+          "row": 10,
+          "frames": 5,
+          "fps": 10,
+          "loop": false
+        },
+        "block": {
+          "row": 11,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchBlock": {
+          "row": 12,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchPunch": {
+          "row": 13,
+          "frames": 3,
+          "fps": 14,
+          "loop": false
+        },
+        "crouchKick": {
+          "row": 14,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "jumpKick": {
+          "row": 15,
+          "frames": 3,
+          "fps": 12,
+          "loop": false
+        },
+        "special2": {
+          "row": 16,
+          "frames": 6,
+          "fps": 10,
+          "loop": false
+        },
+        "getup": {
+          "row": 17,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    "obsidio": {
+      "sheet": "sprites/obsidio.png",
+      "data": "sprites/obsidio.json",
+      "size": [
+        1280,
+        2304
+      ],
+      "animations": {
+        "idle": {
+          "row": 0,
+          "frames": 6,
+          "fps": 5,
+          "loop": true
+        },
+        "walk": {
+          "row": 1,
+          "frames": 6,
+          "fps": 8,
+          "loop": true
+        },
+        "jump": {
+          "row": 2,
+          "frames": 4,
+          "fps": 10,
+          "loop": false
+        },
+        "crouch": {
+          "row": 3,
+          "frames": 2,
+          "fps": 12,
+          "loop": false
+        },
+        "punch": {
+          "row": 4,
+          "frames": 4,
+          "fps": 14,
+          "loop": false
+        },
+        "kick": {
+          "row": 5,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "special": {
+          "row": 6,
+          "frames": 6,
+          "fps": 11,
+          "loop": false
+        },
+        "hit": {
+          "row": 7,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "fall": {
+          "row": 8,
+          "frames": 5,
+          "fps": 8,
+          "loop": false
+        },
+        "win": {
+          "row": 9,
+          "frames": 5,
+          "fps": 5,
+          "loop": false
+        },
+        "highPunch": {
+          "row": 10,
+          "frames": 5,
+          "fps": 10,
+          "loop": false
+        },
+        "block": {
+          "row": 11,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchBlock": {
+          "row": 12,
+          "frames": 2,
+          "fps": 10,
+          "loop": false
+        },
+        "crouchPunch": {
+          "row": 13,
+          "frames": 3,
+          "fps": 14,
+          "loop": false
+        },
+        "crouchKick": {
+          "row": 14,
+          "frames": 5,
+          "fps": 14,
+          "loop": false
+        },
+        "jumpKick": {
+          "row": 15,
+          "frames": 3,
+          "fps": 12,
+          "loop": false
+        },
+        "special2": {
+          "row": 16,
+          "frames": 7,
+          "fps": 10,
+          "loop": false
+        },
+        "getup": {
+          "row": 17,
+          "frames": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    }
+  },
+  "fx": {
+    "tuerca-piston": {
+      "file": "sprites/fx-tuerca-piston.png",
+      "data": "sprites/fx-tuerca-piston.json",
+      "size": [
+        336,
+        32
+      ],
+      "frames": 3,
+      "owner": "tuerca"
+    },
+    "tuerca-iman": {
+      "file": "sprites/fx-tuerca-iman.png",
+      "data": "sprites/fx-tuerca-iman.json",
+      "size": [
+        288,
+        72
+      ],
+      "frames": 3,
+      "owner": "tuerca"
+    },
+    "tolo-onda": {
+      "file": "sprites/fx-tolo-onda.png",
+      "data": "sprites/fx-tolo-onda.json",
+      "size": [
+        528,
+        48
+      ],
+      "frames": 3,
+      "owner": "tolo"
+    },
+    "ofira-muda": {
+      "file": "sprites/fx-ofira-muda.png",
+      "data": "sprites/fx-ofira-muda.json",
+      "size": [
+        432,
+        112
+      ],
+      "frames": 3,
+      "owner": "ofira"
+    },
+    "hit-spark": {
+      "file": "sprites/fx-hit-spark.png",
+      "data": "sprites/fx-hit-spark.json",
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "owner": "comun"
+    },
+    "block-spark": {
+      "file": "sprites/fx-block-spark.png",
+      "data": "sprites/fx-block-spark.json",
+      "size": [
+        192,
+        48
+      ],
+      "frames": 4,
+      "owner": "comun"
+    },
+    "polvo": {
+      "file": "sprites/fx-polvo.png",
+      "data": "sprites/fx-polvo.json",
+      "size": [
+        320,
+        24
+      ],
+      "frames": 4,
+      "owner": "comun"
+    },
+    "kaira-rafaga": {
+      "file": "sprites/fx-kaira-rafaga.png",
+      "data": "sprites/fx-kaira-rafaga.json",
+      "size": [
+        288,
+        48
+      ],
+      "frames": 3,
+      "owner": "kaira"
+    },
+    "teo-voltio": {
+      "file": "sprites/fx-teo-voltio.png",
+      "data": "sprites/fx-teo-voltio.json",
+      "size": [
+        168,
+        48
+      ],
+      "frames": 3,
+      "owner": "teo"
+    },
+    "ceiba-raiz": {
+      "file": "sprites/fx-ceiba-raiz.png",
+      "data": "sprites/fx-ceiba-raiz.json",
+      "size": [
+        468,
+        64
+      ],
+      "frames": 3,
+      "owner": "ceiba"
+    },
+    "ceiba-savia": {
+      "file": "sprites/fx-ceiba-savia.png",
+      "data": "sprites/fx-ceiba-savia.json",
+      "size": [
+        320,
+        104
+      ],
+      "frames": 4,
+      "owner": "ceiba"
+    },
+    "ascua-bola": {
+      "file": "sprites/fx-ascua-bola.png",
+      "data": "sprites/fx-ascua-bola.json",
+      "size": [
+        288,
+        48
+      ],
+      "frames": 3,
+      "owner": "ascua"
+    },
+    "ascua-estela": {
+      "file": "sprites/fx-ascua-estela.png",
+      "data": "sprites/fx-ascua-estela.json",
+      "size": [
+        168,
+        40
+      ],
+      "frames": 3,
+      "owner": "ascua"
+    },
+    "obsidio-lanza": {
+      "file": "sprites/fx-obsidio-lanza.png",
+      "data": "sprites/fx-obsidio-lanza.json",
+      "size": [
+        432,
+        32
+      ],
+      "frames": 3,
+      "owner": "obsidio"
+    },
+    "obsidio-cupula": {
+      "file": "sprites/fx-obsidio-cupula.png",
+      "data": "sprites/fx-obsidio-cupula.json",
+      "size": [
+        576,
+        112
+      ],
+      "frames": 3,
+      "owner": "obsidio"
+    }
+  },
+  "stages": {
+    "mercado": {
+      "layers": [
+        {
+          "id": "cielo",
+          "file": "backgrounds/mercado-cielo.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 0.1
+        },
+        {
+          "id": "lejos",
+          "file": "backgrounds/mercado-lejos.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 0.3
+        },
+        {
+          "id": "medio",
+          "file": "backgrounds/mercado-medio.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 0.6
+        },
+        {
+          "id": "suelo",
+          "file": "backgrounds/mercado-suelo.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 1
+        }
+      ]
+    },
+    "azotea": {
+      "layers": [
+        {
+          "id": "cielo",
+          "file": "backgrounds/azotea-cielo.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 0.1
+        },
+        {
+          "id": "lejos",
+          "file": "backgrounds/azotea-lejos.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 0.3
+        },
+        {
+          "id": "medio",
+          "file": "backgrounds/azotea-medio.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 0.6
+        },
+        {
+          "id": "suelo",
+          "file": "backgrounds/azotea-suelo.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 1
+        }
+      ]
+    },
+    "cantera": {
+      "layers": [
+        {
+          "id": "cielo",
+          "file": "backgrounds/cantera-cielo.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 0.1
+        },
+        {
+          "id": "lejos",
+          "file": "backgrounds/cantera-lejos.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 0.3
+        },
+        {
+          "id": "medio",
+          "file": "backgrounds/cantera-medio.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 0.6
+        },
+        {
+          "id": "suelo",
+          "file": "backgrounds/cantera-suelo.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 1
+        }
+      ]
+    },
+    "ciudadela": {
+      "layers": [
+        {
+          "id": "cielo",
+          "file": "backgrounds/ciudadela-cielo.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 0.1
+        },
+        {
+          "id": "lejos",
+          "file": "backgrounds/ciudadela-lejos.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 0.3
+        },
+        {
+          "id": "medio",
+          "file": "backgrounds/ciudadela-medio.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 0.6
+        },
+        {
+          "id": "suelo",
+          "file": "backgrounds/ciudadela-suelo.png",
+          "size": [
+            960,
+            270
+          ],
+          "parallax": 1
+        }
+      ]
+    }
+  },
+  "audio": {
+    "sfx": {
+      "golpe": {
+        "file": "sfx/golpe.wav",
+        "minDur": 0.08
+      },
+      "bloqueo": {
+        "file": "sfx/bloqueo.wav",
+        "minDur": 0.08
+      },
+      "especial": {
+        "file": "sfx/especial.wav",
+        "minDur": 0.4
+      },
+      "ko": {
+        "file": "sfx/ko.wav",
+        "minDur": 1
+      },
+      "menu": {
+        "file": "sfx/menu.wav",
+        "minDur": 0.04
+      },
+      "golpe-fuerte": {
+        "file": "sfx/golpe-fuerte.wav",
+        "minDur": 0.2
+      },
+      "salto": {
+        "file": "sfx/salto.wav",
+        "minDur": 0.1
+      },
+      "confirmar": {
+        "file": "sfx/confirmar.wav",
+        "minDur": 0.15
+      },
+      "campana": {
+        "file": "sfx/campana.wav",
+        "minDur": 0.7
+      }
+    },
+    "music": {
+      "menu": {
+        "file": "music/menu.wav",
+        "minDur": 30,
+        "loop": true,
+        "bpm": 84,
+        "tonalidad": "Re menor",
+        "estructura": "A-B-A'-C",
+        "secciones": [
+          {
+            "nombre": "A",
+            "inicio": 0,
+            "fin": 11.429
+          },
+          {
+            "nombre": "B",
+            "inicio": 11.429,
+            "fin": 22.857
+          },
+          {
+            "nombre": "A'",
+            "inicio": 22.857,
+            "fin": 34.286
+          },
+          {
+            "nombre": "C",
+            "inicio": 34.286,
+            "fin": 45.714
+          }
+        ]
+      },
+      "pelea": {
+        "file": "music/pelea.wav",
+        "minDur": 45,
+        "loop": true,
+        "bpm": 150,
+        "tonalidad": "Mi menor",
+        "estructura": "A-B-A'-C",
+        "secciones": [
+          {
+            "nombre": "A",
+            "inicio": 0,
+            "fin": 12.8
+          },
+          {
+            "nombre": "B",
+            "inicio": 12.8,
+            "fin": 25.6
+          },
+          {
+            "nombre": "A'",
+            "inicio": 25.6,
+            "fin": 38.4
+          },
+          {
+            "nombre": "C",
+            "inicio": 38.4,
+            "fin": 51.2
+          }
+        ]
+      }
+    }
+  }
+}

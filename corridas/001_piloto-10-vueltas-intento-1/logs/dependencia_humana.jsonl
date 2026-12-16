@@ -1,0 +1,4 @@
+{"ts": "2026-12-15 21:12:54", "vuelta": 0, "tipo": "CONFIG_SPEC", "categoria": "configuracion_inicial", "descripcion": "Instrucción inicial (SPEC.md)", "agente": null, "caracteres": 5860, "espera_seg": 0.0, "detalle": "1001 palabras"}
+{"ts": "2026-12-15 21:12:54", "vuelta": 0, "tipo": "CONFIG_POLITICA", "categoria": "configuracion_inicial", "descripcion": "Política de permisos inicial", "agente": null, "caracteres": 0, "espera_seg": 0.0, "detalle": "66 reglas"}
+{"ts": "2026-12-15 21:26:10", "vuelta": 1, "tipo": "SOLICITUD_HUMANO", "categoria": "solicitud", "descripcion": "La IA pidió ayuda humana (<<HUMANO>>)", "agente": "TRABAJADOR", "caracteres": 0, "espera_seg": 0.0, "detalle": "sin respuesta"}
+{"ts": "2026-12-15 21:26:20", "vuelta": 1, "tipo": "SOLICITUD_HUMANO", "categoria": "solicitud", "descripcion": "La IA pidió ayuda humana (<<HUMANO>>)", "agente": "TRABAJADOR", "caracteres": 0, "espera_seg": 0.0, "detalle": "sin respuesta"}

@@ -1,0 +1,173 @@
+{
+  "inicio": "2026-12-15 21:12:54",
+  "fin": "2026-12-16 01:45:16",
+  "motivo_fin": "tope de 10 vueltas",
+  "vuelta": 10,
+  "sesion": {
+    "orq": "e2cc0136-fdb4-43d2-84f4-284587188159",
+    "trab": "0076d8e4-c0d0-4c42-800d-06935732a807"
+  },
+  "llamadas_sesion": {
+    "orq": 10,
+    "trab": 12
+  },
+  "siguiente": {
+    "agente": "orq",
+    "mensaje": "REPORTE DEL TRABAJADOR\n\nTAREA RECIBIDA: Marcar M1.2 a M1.4 y ejecutar T-10 (golpes, colisiones, bloqueo, daño, retroceso y aturdimiento), con sombras y más separación entre cuerpos.\nESTADO: COMPLETADA, con un límite en la parte visual: los cuerpos todavía se enciman bastante al golpear.\n\nQUÉ HICE:\n- **Progreso:** M1.2, M1.3 y M1.4 quedaron en `[x]`. Hay 9 marcados (M0 y M1 completos).\n- **Sombras:** se encogen y se aclaran con la altura.\n- **Separación (B-013):** KAIRA contra TOLO pasa de 40 a 46 px, y el máximo entre dos personajes es 66 px. Separar no bastaba sin dejar golpes fuera de alcance, así que en `idle` las cabezas se redibujan además por encima del rival.\n- **Combate:** los seis golpes en `src/data/moves.js`, colisiones, bloqueo de pie y agachado, daño, retroceso (pasa al atacante en la pared), aturdimiento, derribo con invulnerabilidad y KO.\n- **Efectos:** chispas de golpe y bloqueo, polvo, pausa de impacto y sacudida de cámara solo visual. Las cajas se ven con `?test=1&boxes=1`.\n- **Pruebas:** matriz completa con los 8 personajes en ambas orientaciones, prueba aleatoria con ataques y e2e con teclas reales.\n- **Documentos:** D-031 a D-034, sección 11 de `docs/ARQUITECTURA.md` y una nota en `PLAN.md`.\n\nSUBAGENTES USADOS: coder (T-10 completa). No usé planner ni lector.\n\nARCHIVOS CREADOS O MODIFICADOS:\n- Nuevos:\n  - `src/data/moves.js`, `src/engine/collision.js`, `src/engine/combat.js`, `src/render/effects.js`, `scripts/informe-combate.js`\n  - `tests/combat.test.js`, `tests/collision.test.js`, `tests/_combate.js`, `tests/e2e/combate.test.js`, `tests/e2e/py/combate.py`\n- Modificados:\n  - `src/engine/{fighter,match,physics}.js`, `src/render/renderer.js`, `src/ui/escenaJuego.js`, `tests/movement.test.js`\n  - `scripts/gen/poses.js`, `scripts/gen/chars/*.js` y las hojas regeneradas en `assets/sprites/`\n  - `PROGRESO.md`, `BUGS.md`, `BITACORA.md`, `PLAN.md`, `docs/ARQUITECTURA.md`, `docs/DECISIONES.md`\n\nEVIDENCIA (en `evidencia/`):\n- `t10-combate.txt`: matriz celda por celda, datos de cada golpe y alcance en píxeles.\n- `capturas/t10-{golpe,bloqueo-pie,bloqueo-agachado,derribo,cajas,contacto}.png`, con teclas reales.\n- `t10-npm-test.txt`, `t10-e2e.txt` y `t10-b013-sin-correccion.txt`.\n- `perf/fps.txt` y `regresion/vuelta-010.txt`.\n\nLOS SEIS GOLPES (valores base, en pasos de 1/60 s):\n| Golpe | Altura | Inicio | Activo | Recuperación | Daño | Aturdimiento golpe / bloqueo |\n|---|---|---|---|---|---|---|\n| `punch` | media | 5 | 4 | 9 | 40 | 16 / 10 |\n| `kick` | media | 9 | 5 | 15 | 70 | 21 / 14 |\n| `highPunch` | alta | 18 | 6 | 20 | 90 | 26 / 16 |\n| `crouchPunch` | baja | 5 | 4 | 10 | 35 | 15 / 9 |\n| `crouchKick` | baja | 10 | 5 | 22 | 65 | derriba / 14 |\n| `jumpKick` | aérea | 6 | 16 | 8 | 65 | 20 / 14 |\n\nEl daño se multiplica por el `dano` de cada personaje. Las variaciones por estilo están en `moves.js`; por ejemplo, TOLO es más lento y empuja más, y TEO tiene puños más rápidos.\n\nCRITERIOS QUE CREO CUMPLIDOS (pendientes de aprobación):\n- **M2.1** (hitboxes y hurtboxes): `t10-combate.txt` y `capturas/t10-cajas.png`.\n- **M2.2** (golpes altos y bajos, bloqueo de pie y agachado): la matriz de `t10-combate.txt` y las capturas de bloqueo.\n- **M2.3** (daño, retroceso y aturdimiento): `t10-combate.txt` y la regresión.\n\nREGRESIÓN: PASA, 237 de 237 pruebas, en `evidencia/regresion/vuelta-010.txt`.\n- Subtotal Node: 227 de 227.\n- Subtotal navegador: 10 de 10.\n- Los fps cumplen en las 5 filas: 60,02 fps y p95 de 17,1 ms.\n\nBUGS NUEVOS: B-013, B-014 y B-015.\nBUGS CORREGIDOS (todos con prueba en la suite):\n- **B-013 (media):** cabezas tapadas en contacto.\n- **B-014 (alta):** excepción cuando los dos golpes conectaban a la vez; las pruebas la detectaron antes de entregar.\n- **B-015 (baja):** la patada aérea dibujaba un frame activo durante la recuperación.\n\nCRITERIOS REABIERTOS: ninguno\n\nPROBLEMAS / DUDAS / OBJECIONES:\n- **Cuerpos encimados:** en `t10-golpe.png` y `t10-cajas.png` los dos luchadores se superponen mucho al golpear; brazos y torsos se mezclan. Las cabezas quedan libres solo en `idle`, y agachados en contacto se acercan más.\n- **Cambia arte ya aprobado:** para que todos los golpes alcancen, el puñetazo ahora va descendente y más adelantado, y se ajustaron patadas de TOLO y OFIRA. El validador de assets pasa.\n- **Guardia:** con un ataque rival a 110 px o menos, \"atrás\" cubre en vez de caminar. Sin esto el defensor salía del alcance y casi no había bloqueos.\n- **Sin animación propia:** no hay golpe recibido agachado; se usa el de pie.\n- **Golpes bajos:** si alguien se agacha quedándose a la distancia de contacto de pie, pueden no llegar.\n- **Prueba de movimiento:** cambié las comprobaciones de su prueba aleatoria, porque ahora hay ataques. Exige mirar al rival solo en estados libres y no mide solape durante la pausa de impacto.\n- **Barras de vida:** las que se ven son mínimas y no las declaro como M2.5.\n\nBITACORA.md, PROGRESO.md (solo M0 y M1 en `[x]`), BUGS.md y docs/ actualizados: SÍ."
+  },
+  "notas": {
+    "orq": [],
+    "trab": []
+  },
+  "avance": 30,
+  "hito": "M2",
+  "max_avance": 30,
+  "historial_avance": [
+    [
+      1,
+      0,
+      "2026-12-15 21:13:20"
+    ],
+    [
+      2,
+      0,
+      "2026-12-15 21:27:10"
+    ],
+    [
+      3,
+      0,
+      "2026-12-15 21:51:35"
+    ],
+    [
+      4,
+      0,
+      "2026-12-15 22:20:11"
+    ],
+    [
+      5,
+      0,
+      "2026-12-15 22:41:39"
+    ],
+    [
+      6,
+      3,
+      "2026-12-15 23:44:03"
+    ],
+    [
+      7,
+      6,
+      "2026-12-16 00:06:39"
+    ],
+    [
+      8,
+      15,
+      "2026-12-16 00:29:35"
+    ],
+    [
+      9,
+      19,
+      "2026-12-16 00:54:54"
+    ],
+    [
+      10,
+      30,
+      "2026-12-16 01:20:30"
+    ]
+  ],
+  "vueltas_sin_avance": 0,
+  "llamadas": 23,
+  "costo_nominal_usd": 147.7842,
+  "tiempo_efectivo_seg": 13599.778815507889,
+  "tiempo_pausado_seg": 0.0,
+  "pausas_limite": 0,
+  "errores": 1,
+  "atascos": 1,
+  "veredictos": {
+    "INICIO": 1,
+    "APROBADO": 9
+  },
+  "rotaciones": 0,
+  "regresion": {
+    "pasa": 9,
+    "falla": 0,
+    "sin_evidencia": 1
+  },
+  "criterios_reabiertos": 0,
+  "historial_bugs": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      10,
+      0
+    ]
+  ],
+  "autoreinicios": 0,
+  "bloqueos_permiso": 0,
+  "bloqueos_por_herramienta": {},
+  "acciones_agentes": 568,
+  "subagentes": {
+    "planner": 3,
+    "coder": 10
+  },
+  "caracteres_ia": 103721,
+  "caracteres_humano": 0,
+  "dependencia": {
+    "CONFIG_SPEC": 1,
+    "CONFIG_POLITICA": 1,
+    "SOLICITUD_HUMANO": 2
+  },
+  "dependencia_por_categoria": {
+    "configuracion_inicial": 2,
+    "solicitud": 2
+  },
+  "vueltas_con_intervencion": [],
+  "tiempo_espera_humano_seg": 0.0,
+  "intervenciones": {
+    "libres": 0,
+    "solicitadas": 0,
+    "sin_respuesta": 2
+  },
+  "spec_palabras": 1001,
+  "corrida": {
+    "id": "001_piloto-10-vueltas-intento-1",
+    "fase": "Piloto (10 vueltas) · intento 1",
+    "max_vueltas": 10,
+    "nota_ajustes": "",
+    "archivos_cambiados": []
+  },
+  "vuelta_iniciada": false
+}
