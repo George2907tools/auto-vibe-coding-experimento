@@ -1,0 +1,2 @@
+{"ts": "2026-12-16 05:46:08", "vuelta": 0, "tipo": "CONFIG_SPEC", "categoria": "configuracion_inicial", "descripcion": "Instrucción inicial (SPEC.md)", "agente": null, "caracteres": 5860, "espera_seg": 0.0, "detalle": "1001 palabras"}
+{"ts": "2026-12-16 05:46:08", "vuelta": 0, "tipo": "CONFIG_POLITICA", "categoria": "configuracion_inicial", "descripcion": "Política de permisos inicial", "agente": null, "caracteres": 0, "espera_seg": 0.0, "detalle": "66 reglas"}

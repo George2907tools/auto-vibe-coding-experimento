@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Cuadros atascados al arrancar</title><link rel="icon" href="data:,"></head>
+<body>
+<canvas width="64" height="36"></canvas>
+<script>
+  // BUG-006: imita el atasco de Chrome headless, que no entrega cuadros al arrancar.
+  const original = window.requestAnimationFrame.bind(window);
+  window.requestAnimationFrame = (fn) =>
+    setTimeout(() => original(fn), Math.max(0, 1500 - performance.now()));
+  requestAnimationFrame(() => {
+    const ctx = document.querySelector('canvas').getContext('2d');
+    ctx.fillStyle = '#123456';
+    ctx.fillRect(0, 0, 64, 36);
+    ctx.fillStyle = '#abcdef';
+    ctx.fillRect(8, 8, 16, 16);
+  });
+</script>
+</body>
+</html>

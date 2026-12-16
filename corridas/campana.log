@@ -1,0 +1,9 @@
+2026-12-15 21:12:53 · Campaña iniciada/reanudada.
+2026-12-15 21:12:53 · Nueva corrida: 001_piloto-10-vueltas-intento-1 · Piloto (10 vueltas) · intento 1 · tope 10 vueltas. Primera corrida del experimento.
+2026-12-16 01:45:17 · ANALISTA (opus) analizando la corrida 001_piloto-10-vueltas-intento-1 (intento 1)...
+2026-12-16 01:47:35 · ANALISTA: Las 2 solicitudes de ayuda humana fueron falsas alarmas: el trabajador mencionó el marcador `<<HUMANO>>` en una hipótesis y luego al desmentirla, y el relay las contó como peticiones. Ahora las instrucciones explican que el marcador es una señal y que solo se escribe al pedir ayuda de verdad. El avance se quedó en 30% porque las primeras 5 vueltas no cerraron ningún criterio. Para la siguiente corrida agrupo tareas por criterio, adelanto Playwright a la vuelta 1 y subo el límite por llamada de 45 a 75 minutos.
+2026-12-16 01:47:35 · Cambios aplicados por el analista: orquestador/CLAUDE.md, trabajador/CLAUDE.md, agentes/planner.md, config.json (timeout_llamada_min=75)
+2026-12-16 01:47:40 · Nueva corrida: 002_piloto-10-vueltas-intento-2 · Piloto (10 vueltas) · intento 2 · tope 10 vueltas. La corrida 001_piloto-10-vueltas-intento-1 tuvo dependencia humana: se repite la misma fase después de ajustar.
+2026-12-16 05:46:07 · Nueva corrida: 003_fase-2-100-vueltas-intento-1 · Fase 2 (100 vueltas) · intento 1 · tope 100 vueltas. La corrida 002_piloto-10-vueltas-intento-2 no necesitó intervención humana: se escala a la siguiente fase.
+2026-12-16 08:20:45 · ★ OBJETIVO LOGRADO: la corrida 003_fase-2-100-vueltas-intento-1 llegó al 100% sin intervención humana.
+2026-12-16 08:20:45 · Campaña terminada. Ver corridas/BITACORA_EXPERIMENTO.md y corridas/reporte_comparativo.html

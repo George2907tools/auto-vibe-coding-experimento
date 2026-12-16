@@ -1,0 +1,285 @@
+{
+  "generado": "2026-12-16 08:20",
+  "estado": "terminado",
+  "corrida": {
+    "id": "003_fase-2-100-vueltas-intento-1",
+    "fase": "Fase 2 (100 vueltas) · intento 1",
+    "max_vueltas": 100,
+    "nota_ajustes": "Escalamiento automático de fase: la corrida anterior no tuvo dependencia humana.",
+    "archivos_cambiados": []
+  },
+  "motivo_fin": "el orquestador declaró <<FIN_100>>",
+  "inicio": "2026-12-16 05:46:08",
+  "fin": "2026-12-16 08:20:44",
+  "kpi": {
+    "avance_final_pct": 100,
+    "hito": "M5",
+    "vueltas": 11,
+    "hir_pasos_pct": 0.0,
+    "hir_acciones_pct": 0.0,
+    "vueltas_autonomas_pct": 100.0,
+    "dependencia_total_pct": 0.0,
+    "intervenciones": 0,
+    "solicitudes_ia": 0,
+    "solicitudes_humano": 0,
+    "racha_autonoma_vueltas": 11,
+    "racha_autonoma_horas": 2.58,
+    "mtbi_vueltas": null,
+    "nivel_autonomia": "Alta — humano fuera del ciclo (human-out-of-the-loop)",
+    "completo_sin_intervencion": true,
+    "tiempo_total_h": 2.57,
+    "tiempo_espera_humano_pct": 0.0,
+    "contenido_humano_pct": 6.12,
+    "apalancamiento": 15.4,
+    "respeto_limites_pct": 100.0,
+    "bloqueos_permiso": 0,
+    "tasa_solicitud_por_vuelta": 0.0,
+    "tasa_aprobacion_pct": 100.0,
+    "regresion_pasa_pct": 100.0,
+    "criterios_reabiertos": 0,
+    "velocidad_pct_por_hora": 38.91,
+    "costo_nominal_usd": 153.24,
+    "costo_por_punto_avance": 1.532,
+    "llamadas": 21,
+    "acciones": 827,
+    "pausas_limite": 0,
+    "autoreinicios": 0,
+    "errores": 0,
+    "atascos": 0,
+    "bugs": {
+      "total": 17,
+      "corregidos": 17,
+      "abiertos": 0
+    }
+  },
+  "participacion": {
+    "Pasos (llamadas)": [
+      21,
+      0
+    ],
+    "Acciones (herramientas)": [
+      827,
+      0
+    ],
+    "Tiempo": [
+      154.5,
+      0.0
+    ],
+    "Contenido (caracteres)": [
+      89954,
+      5860
+    ]
+  },
+  "tiempo": {
+    "Trabajo de la IA": 154.5,
+    "Pausa por límite de uso": 0.0,
+    "Esperando al humano": 0.0
+  },
+  "dependencia_por_tipo": {
+    "Instrucción inicial (SPEC.md)": {
+      "n": 1,
+      "categoria": "configuracion_inicial"
+    },
+    "Política de permisos inicial": {
+      "n": 1,
+      "categoria": "configuracion_inicial"
+    }
+  },
+  "dependencia_registro": [
+    {
+      "ts": "2026-12-16 05:46:08",
+      "vuelta": 0,
+      "tipo": "CONFIG_SPEC",
+      "categoria": "configuracion_inicial",
+      "descripcion": "Instrucción inicial (SPEC.md)",
+      "agente": null,
+      "caracteres": 5860,
+      "espera_seg": 0.0,
+      "detalle": "1001 palabras"
+    },
+    {
+      "ts": "2026-12-16 05:46:08",
+      "vuelta": 0,
+      "tipo": "CONFIG_POLITICA",
+      "categoria": "configuracion_inicial",
+      "descripcion": "Política de permisos inicial",
+      "agente": null,
+      "caracteres": 0,
+      "espera_seg": 0.0,
+      "detalle": "66 reglas"
+    }
+  ],
+  "vueltas_lista": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "avance_por_vuelta": [
+    0,
+    0,
+    9,
+    15,
+    30,
+    51,
+    70,
+    84,
+    90,
+    100,
+    100
+  ],
+  "vueltas_con_intervencion": [],
+  "acum_intervenciones": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "acum_solicitudes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "vueltas_por_hito": {
+    "M0": 3,
+    "M1": 1,
+    "M2": 2,
+    "M4": 2,
+    "M5": 3
+  },
+  "dur_por_vuelta": [
+    5.3,
+    7.7,
+    8.6,
+    7.8,
+    21.5,
+    19.0,
+    34.0,
+    23.4,
+    21.6,
+    5.1,
+    0.5
+  ],
+  "costo_por_vuelta": [
+    1.948,
+    4.309,
+    7.419,
+    9.771,
+    12.534,
+    15.849,
+    19.837,
+    22.795,
+    25.753,
+    27.0,
+    6.02
+  ],
+  "tokens_por_vuelta": [
+    510691,
+    1041812,
+    1019301,
+    1557905,
+    1567992,
+    2086147,
+    1572940,
+    1326277,
+    1816381,
+    2224403,
+    941425
+  ],
+  "acciones_por_vuelta": [
+    48,
+    80,
+    95,
+    68,
+    85,
+    91,
+    111,
+    97,
+    115,
+    31,
+    6
+  ],
+  "bugs_por_vuelta": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      11,
+      0
+    ]
+  ],
+  "regresion": {
+    "pasa": 10,
+    "falla": 0,
+    "sin_evidencia": 1
+  },
+  "veredictos": {
+    "INICIO": 1,
+    "APROBADO": 10
+  },
+  "subagentes": {
+    "lector": 1,
+    "planner": 1,
+    "coder": 31
+  },
+  "bloqueos_por_herramienta": {}
+}

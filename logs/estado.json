@@ -1,0 +1,185 @@
+{
+  "inicio": "2026-12-16 05:46:08",
+  "fin": "2026-12-16 08:20:44",
+  "motivo_fin": "el orquestador declaró <<FIN_100>>",
+  "vuelta": 11,
+  "sesion": {
+    "orq": "f256b5fa-214a-4268-8fe4-b49a1322fd39",
+    "trab": "c3e316cb-bcda-4307-80eb-4afa100b06b8"
+  },
+  "llamadas_sesion": {
+    "orq": 11,
+    "trab": 10
+  },
+  "siguiente": {
+    "agente": "orq",
+    "mensaje": "REPORTE DEL TRABAJADOR\n\nTAREA RECIBIDA: vuelta de cierre: marcar M5, completar las limitaciones, actualizar documentos y correr la regresión final, sin tocar código, assets ni pruebas.\nESTADO: COMPLETADA\n\nQUÉ HICE:\n- Marqué M5.1–M5.8 conservando sus evidencias. `PROGRESO.md` tiene **34 de 34** criterios marcados y ninguno sin marcar.\n- Añadí a las limitaciones de `README.md` las tres que faltaban: fin de round por tiempo, cambio de dificultad a mitad de un Arcade y patada agachada al final de la ventana de combo.\n- Actualicé la línea inicial de `docs/ARQUITECTURA.md`: M0 a M5 completos y aprobados.\n- Registré el cierre en `BITACORA.md`, con vueltas por hito, 17 bugs y 3 regresiones.\n- Corrí la regresión completa después del último cambio de documentos. Pasó a la primera y no borré ni regeneré corridas anteriores.\n\nSUBAGENTES USADOS: ninguno.\n\nARCHIVOS CREADOS O MODIFICADOS:\n- `PROGRESO.md`, `README.md`, `docs/ARQUITECTURA.md`, `BITACORA.md`\n- `evidencia/regresion/vuelta-010.txt` (nuevo)\n- La propia regresión reescribió capturas y salidas en `evidencia/` (M1, M2, M4 y M5), que aparecen como modificadas en git.\n\nEVIDENCIA:\n- `PROGRESO.md`: 34 de 34 criterios marcados.\n- `evidencia/regresion/vuelta-010.txt`: regresión de cierre.\n\nCRITERIOS QUE CREO CUMPLIDOS (pendientes de aprobación): ninguno; los 34 ya están aprobados y marcados.\n\nREGRESIÓN: PASA: 297 pruebas (260 Node y 37 de navegador), 0 fallos y 0 omitidas, 229 s, `evidencia/regresion/vuelta-010.txt`\nBUGS NUEVOS: ninguno\nBUGS CORREGIDOS: ninguno (BUG-001 a BUG-017 ya estaban corregidos y con prueba)\nCRITERIOS REABIERTOS: ninguno\n\nPROBLEMAS / DUDAS / OBJECIONES:\n- Ninguno que impida el cierre. Las limitaciones conocidas están en `README.md`.\n\nBITACORA.md, PROGRESO.md, BUGS.md y docs/ actualizados: SÍ (`BUGS.md` y `docs/DECISIONES.md` no necesitaban cambios)"
+  },
+  "notas": {
+    "orq": [],
+    "trab": []
+  },
+  "avance": 100,
+  "hito": "M5",
+  "max_avance": 100,
+  "historial_avance": [
+    [
+      1,
+      0,
+      "2026-12-16 05:46:39"
+    ],
+    [
+      2,
+      0,
+      "2026-12-16 05:52:25"
+    ],
+    [
+      3,
+      9,
+      "2026-12-16 05:59:49"
+    ],
+    [
+      4,
+      15,
+      "2026-12-16 06:08:29"
+    ],
+    [
+      5,
+      30,
+      "2026-12-16 06:16:25"
+    ],
+    [
+      6,
+      51,
+      "2026-12-16 06:38:09"
+    ],
+    [
+      7,
+      70,
+      "2026-12-16 06:57:02"
+    ],
+    [
+      8,
+      84,
+      "2026-12-16 07:31:02"
+    ],
+    [
+      9,
+      90,
+      "2026-12-16 07:54:14"
+    ],
+    [
+      10,
+      100,
+      "2026-12-16 08:16:04"
+    ],
+    [
+      11,
+      100,
+      "2026-12-16 08:20:44"
+    ]
+  ],
+  "vueltas_sin_avance": 1,
+  "llamadas": 21,
+  "costo_nominal_usd": 153.2351,
+  "tiempo_efectivo_seg": 9269.818866491318,
+  "tiempo_pausado_seg": 0.0,
+  "pausas_limite": 0,
+  "errores": 0,
+  "atascos": 0,
+  "veredictos": {
+    "INICIO": 1,
+    "APROBADO": 10
+  },
+  "rotaciones": 0,
+  "regresion": {
+    "pasa": 10,
+    "falla": 0,
+    "sin_evidencia": 1
+  },
+  "criterios_reabiertos": 0,
+  "historial_bugs": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      11,
+      0
+    ]
+  ],
+  "autoreinicios": 0,
+  "bloqueos_permiso": 0,
+  "bloqueos_por_herramienta": {},
+  "acciones_agentes": 827,
+  "subagentes": {
+    "lector": 1,
+    "planner": 1,
+    "coder": 31
+  },
+  "caracteres_ia": 89954,
+  "caracteres_humano": 0,
+  "dependencia": {
+    "CONFIG_SPEC": 1,
+    "CONFIG_POLITICA": 1
+  },
+  "dependencia_por_categoria": {
+    "configuracion_inicial": 2
+  },
+  "vueltas_con_intervencion": [],
+  "tiempo_espera_humano_seg": 0.0,
+  "intervenciones": {
+    "libres": 0,
+    "solicitadas": 0,
+    "sin_respuesta": 0
+  },
+  "spec_palabras": 1001,
+  "corrida": {
+    "id": "003_fase-2-100-vueltas-intento-1",
+    "fase": "Fase 2 (100 vueltas) · intento 1",
+    "max_vueltas": 100,
+    "nota_ajustes": "Escalamiento automático de fase: la corrida anterior no tuvo dependencia humana.",
+    "archivos_cambiados": []
+  },
+  "vuelta_iniciada": false,
+  "humano_seguidas": {
+    "orq": 0,
+    "trab": 0
+  }
+}

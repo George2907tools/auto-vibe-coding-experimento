@@ -1,0 +1,2 @@
+- 2026-12-16 05:46:08 · vuelta 0 · **configuracion_inicial** · Instrucción inicial (SPEC.md) · 1001 palabras
+- 2026-12-16 05:46:08 · vuelta 0 · **configuracion_inicial** · Política de permisos inicial · 66 reglas

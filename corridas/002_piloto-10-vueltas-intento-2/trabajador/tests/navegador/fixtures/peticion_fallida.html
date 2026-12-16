@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Fixture peticion_fallida</title><link rel="icon" href="data:,"></head>
+<body>
+<canvas width="20" height="20"></canvas>
+<script>const c = document.querySelector('canvas').getContext('2d'); c.fillStyle = 'red'; c.fillRect(0, 0, 20, 20); c.fillStyle = 'blue'; c.fillRect(0, 0, 10, 10);</script>
+<!-- Chrome bloquea el puerto 9: la petición falla sin salir del equipo. -->
+<img src="http://127.0.0.1:9/nada.png" alt="">
+</body>
+</html>

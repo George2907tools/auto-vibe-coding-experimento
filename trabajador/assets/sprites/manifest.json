@@ -1,0 +1,1277 @@
+{
+ "version": 1,
+ "cuadro": {
+  "ancho": 128,
+  "alto": 112
+ },
+ "ancla": {
+  "x": 64,
+  "y": 104
+ },
+ "personajes": {
+  "brasa": {
+   "hoja": "brasa.png",
+   "animaciones": {
+    "reposo": {
+     "fila": 0,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      8
+     ],
+     "bucle": true
+    },
+    "caminar": {
+     "fila": 1,
+     "cuadros": 6,
+     "duracion": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "bucle": true
+    },
+    "saltar": {
+     "fila": 2,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      24,
+      8
+     ],
+     "bucle": false
+    },
+    "agacharse": {
+     "fila": 3,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      3
+     ],
+     "bucle": false
+    },
+    "golpe": {
+     "fila": 4,
+     "cuadros": 3,
+     "duracion": [
+      3,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada": {
+     "fila": 5,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      4,
+      11
+     ],
+     "bucle": false
+    },
+    "especial": {
+     "fila": 6,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      6,
+      6,
+      10
+     ],
+     "bucle": false
+    },
+    "recibir_golpe": {
+     "fila": 7,
+     "cuadros": 2,
+     "duracion": [
+      6,
+      8
+     ],
+     "bucle": false
+    },
+    "caer": {
+     "fila": 8,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "victoria": {
+     "fila": 9,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "bloqueo_pie": {
+     "fila": 10,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "bloqueo_agachado": {
+     "fila": 11,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "golpe_agachado": {
+     "fila": 12,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada_agachada": {
+     "fila": 13,
+     "cuadros": 3,
+     "duracion": [
+      6,
+      4,
+      12
+     ],
+     "bucle": false
+    },
+    "ataque_aereo": {
+     "fila": 14,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      8,
+      5
+     ],
+     "bucle": false
+    }
+   }
+  },
+  "tundra": {
+   "hoja": "tundra.png",
+   "animaciones": {
+    "reposo": {
+     "fila": 0,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      8
+     ],
+     "bucle": true
+    },
+    "caminar": {
+     "fila": 1,
+     "cuadros": 6,
+     "duracion": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "bucle": true
+    },
+    "saltar": {
+     "fila": 2,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      24,
+      8
+     ],
+     "bucle": false
+    },
+    "agacharse": {
+     "fila": 3,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      3
+     ],
+     "bucle": false
+    },
+    "golpe": {
+     "fila": 4,
+     "cuadros": 3,
+     "duracion": [
+      3,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada": {
+     "fila": 5,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      4,
+      11
+     ],
+     "bucle": false
+    },
+    "especial": {
+     "fila": 6,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      6,
+      6,
+      10
+     ],
+     "bucle": false
+    },
+    "recibir_golpe": {
+     "fila": 7,
+     "cuadros": 2,
+     "duracion": [
+      6,
+      8
+     ],
+     "bucle": false
+    },
+    "caer": {
+     "fila": 8,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "victoria": {
+     "fila": 9,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "bloqueo_pie": {
+     "fila": 10,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "bloqueo_agachado": {
+     "fila": 11,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "golpe_agachado": {
+     "fila": 12,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada_agachada": {
+     "fila": 13,
+     "cuadros": 3,
+     "duracion": [
+      6,
+      4,
+      12
+     ],
+     "bucle": false
+    },
+    "ataque_aereo": {
+     "fila": 14,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      8,
+      5
+     ],
+     "bucle": false
+    }
+   }
+  },
+  "voltio": {
+   "hoja": "voltio.png",
+   "animaciones": {
+    "reposo": {
+     "fila": 0,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      8
+     ],
+     "bucle": true
+    },
+    "caminar": {
+     "fila": 1,
+     "cuadros": 6,
+     "duracion": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "bucle": true
+    },
+    "saltar": {
+     "fila": 2,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      24,
+      8
+     ],
+     "bucle": false
+    },
+    "agacharse": {
+     "fila": 3,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      3
+     ],
+     "bucle": false
+    },
+    "golpe": {
+     "fila": 4,
+     "cuadros": 3,
+     "duracion": [
+      3,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada": {
+     "fila": 5,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      4,
+      11
+     ],
+     "bucle": false
+    },
+    "especial": {
+     "fila": 6,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      6,
+      6,
+      10
+     ],
+     "bucle": false
+    },
+    "recibir_golpe": {
+     "fila": 7,
+     "cuadros": 2,
+     "duracion": [
+      6,
+      8
+     ],
+     "bucle": false
+    },
+    "caer": {
+     "fila": 8,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "victoria": {
+     "fila": 9,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "bloqueo_pie": {
+     "fila": 10,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "bloqueo_agachado": {
+     "fila": 11,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "golpe_agachado": {
+     "fila": 12,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada_agachada": {
+     "fila": 13,
+     "cuadros": 3,
+     "duracion": [
+      6,
+      4,
+      12
+     ],
+     "bucle": false
+    },
+    "ataque_aereo": {
+     "fila": 14,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      8,
+      5
+     ],
+     "bucle": false
+    }
+   }
+  },
+  "marea": {
+   "hoja": "marea.png",
+   "animaciones": {
+    "reposo": {
+     "fila": 0,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      8
+     ],
+     "bucle": true
+    },
+    "caminar": {
+     "fila": 1,
+     "cuadros": 6,
+     "duracion": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "bucle": true
+    },
+    "saltar": {
+     "fila": 2,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      24,
+      8
+     ],
+     "bucle": false
+    },
+    "agacharse": {
+     "fila": 3,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      3
+     ],
+     "bucle": false
+    },
+    "golpe": {
+     "fila": 4,
+     "cuadros": 3,
+     "duracion": [
+      3,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada": {
+     "fila": 5,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      4,
+      11
+     ],
+     "bucle": false
+    },
+    "especial": {
+     "fila": 6,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      6,
+      6,
+      10
+     ],
+     "bucle": false
+    },
+    "recibir_golpe": {
+     "fila": 7,
+     "cuadros": 2,
+     "duracion": [
+      6,
+      8
+     ],
+     "bucle": false
+    },
+    "caer": {
+     "fila": 8,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "victoria": {
+     "fila": 9,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "bloqueo_pie": {
+     "fila": 10,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "bloqueo_agachado": {
+     "fila": 11,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "golpe_agachado": {
+     "fila": 12,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada_agachada": {
+     "fila": 13,
+     "cuadros": 3,
+     "duracion": [
+      6,
+      4,
+      12
+     ],
+     "bucle": false
+    },
+    "ataque_aereo": {
+     "fila": 14,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      8,
+      5
+     ],
+     "bucle": false
+    }
+   }
+  },
+  "granito": {
+   "hoja": "granito.png",
+   "animaciones": {
+    "reposo": {
+     "fila": 0,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      8
+     ],
+     "bucle": true
+    },
+    "caminar": {
+     "fila": 1,
+     "cuadros": 6,
+     "duracion": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "bucle": true
+    },
+    "saltar": {
+     "fila": 2,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      24,
+      8
+     ],
+     "bucle": false
+    },
+    "agacharse": {
+     "fila": 3,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      3
+     ],
+     "bucle": false
+    },
+    "golpe": {
+     "fila": 4,
+     "cuadros": 3,
+     "duracion": [
+      3,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada": {
+     "fila": 5,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      4,
+      11
+     ],
+     "bucle": false
+    },
+    "especial": {
+     "fila": 6,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      6,
+      6,
+      10
+     ],
+     "bucle": false
+    },
+    "recibir_golpe": {
+     "fila": 7,
+     "cuadros": 2,
+     "duracion": [
+      6,
+      8
+     ],
+     "bucle": false
+    },
+    "caer": {
+     "fila": 8,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "victoria": {
+     "fila": 9,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "bloqueo_pie": {
+     "fila": 10,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "bloqueo_agachado": {
+     "fila": 11,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "golpe_agachado": {
+     "fila": 12,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada_agachada": {
+     "fila": 13,
+     "cuadros": 3,
+     "duracion": [
+      6,
+      4,
+      12
+     ],
+     "bucle": false
+    },
+    "ataque_aereo": {
+     "fila": 14,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      8,
+      5
+     ],
+     "bucle": false
+    }
+   }
+  },
+  "lince": {
+   "hoja": "lince.png",
+   "animaciones": {
+    "reposo": {
+     "fila": 0,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      8
+     ],
+     "bucle": true
+    },
+    "caminar": {
+     "fila": 1,
+     "cuadros": 6,
+     "duracion": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "bucle": true
+    },
+    "saltar": {
+     "fila": 2,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      24,
+      8
+     ],
+     "bucle": false
+    },
+    "agacharse": {
+     "fila": 3,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      3
+     ],
+     "bucle": false
+    },
+    "golpe": {
+     "fila": 4,
+     "cuadros": 3,
+     "duracion": [
+      3,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada": {
+     "fila": 5,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      4,
+      11
+     ],
+     "bucle": false
+    },
+    "especial": {
+     "fila": 6,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      6,
+      6,
+      10
+     ],
+     "bucle": false
+    },
+    "recibir_golpe": {
+     "fila": 7,
+     "cuadros": 2,
+     "duracion": [
+      6,
+      8
+     ],
+     "bucle": false
+    },
+    "caer": {
+     "fila": 8,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "victoria": {
+     "fila": 9,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "bloqueo_pie": {
+     "fila": 10,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "bloqueo_agachado": {
+     "fila": 11,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "golpe_agachado": {
+     "fila": 12,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada_agachada": {
+     "fila": 13,
+     "cuadros": 3,
+     "duracion": [
+      6,
+      4,
+      12
+     ],
+     "bucle": false
+    },
+    "ataque_aereo": {
+     "fila": 14,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      8,
+      5
+     ],
+     "bucle": false
+    }
+   }
+  },
+  "ceiba": {
+   "hoja": "ceiba.png",
+   "animaciones": {
+    "reposo": {
+     "fila": 0,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      8
+     ],
+     "bucle": true
+    },
+    "caminar": {
+     "fila": 1,
+     "cuadros": 6,
+     "duracion": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "bucle": true
+    },
+    "saltar": {
+     "fila": 2,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      24,
+      8
+     ],
+     "bucle": false
+    },
+    "agacharse": {
+     "fila": 3,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      3
+     ],
+     "bucle": false
+    },
+    "golpe": {
+     "fila": 4,
+     "cuadros": 3,
+     "duracion": [
+      3,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada": {
+     "fila": 5,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      4,
+      11
+     ],
+     "bucle": false
+    },
+    "especial": {
+     "fila": 6,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      6,
+      6,
+      10
+     ],
+     "bucle": false
+    },
+    "recibir_golpe": {
+     "fila": 7,
+     "cuadros": 2,
+     "duracion": [
+      6,
+      8
+     ],
+     "bucle": false
+    },
+    "caer": {
+     "fila": 8,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "victoria": {
+     "fila": 9,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "bloqueo_pie": {
+     "fila": 10,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "bloqueo_agachado": {
+     "fila": 11,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "golpe_agachado": {
+     "fila": 12,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada_agachada": {
+     "fila": 13,
+     "cuadros": 3,
+     "duracion": [
+      6,
+      4,
+      12
+     ],
+     "bucle": false
+    },
+    "ataque_aereo": {
+     "fila": 14,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      8,
+      5
+     ],
+     "bucle": false
+    }
+   }
+  },
+  "obsidiana": {
+   "hoja": "obsidiana.png",
+   "animaciones": {
+    "reposo": {
+     "fila": 0,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      8
+     ],
+     "bucle": true
+    },
+    "caminar": {
+     "fila": 1,
+     "cuadros": 6,
+     "duracion": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "bucle": true
+    },
+    "saltar": {
+     "fila": 2,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      24,
+      8
+     ],
+     "bucle": false
+    },
+    "agacharse": {
+     "fila": 3,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      3
+     ],
+     "bucle": false
+    },
+    "golpe": {
+     "fila": 4,
+     "cuadros": 3,
+     "duracion": [
+      3,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada": {
+     "fila": 5,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      4,
+      11
+     ],
+     "bucle": false
+    },
+    "especial": {
+     "fila": 6,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      6,
+      6,
+      10
+     ],
+     "bucle": false
+    },
+    "recibir_golpe": {
+     "fila": 7,
+     "cuadros": 2,
+     "duracion": [
+      6,
+      8
+     ],
+     "bucle": false
+    },
+    "caer": {
+     "fila": 8,
+     "cuadros": 4,
+     "duracion": [
+      6,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "victoria": {
+     "fila": 9,
+     "cuadros": 4,
+     "duracion": [
+      8,
+      8,
+      8,
+      24
+     ],
+     "bucle": false
+    },
+    "bloqueo_pie": {
+     "fila": 10,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "bloqueo_agachado": {
+     "fila": 11,
+     "cuadros": 2,
+     "duracion": [
+      3,
+      6
+     ],
+     "bucle": false
+    },
+    "golpe_agachado": {
+     "fila": 12,
+     "cuadros": 3,
+     "duracion": [
+      4,
+      3,
+      8
+     ],
+     "bucle": false
+    },
+    "patada_agachada": {
+     "fila": 13,
+     "cuadros": 3,
+     "duracion": [
+      6,
+      4,
+      12
+     ],
+     "bucle": false
+    },
+    "ataque_aereo": {
+     "fila": 14,
+     "cuadros": 3,
+     "duracion": [
+      5,
+      8,
+      5
+     ],
+     "bucle": false
+    }
+   }
+  }
+ }
+}

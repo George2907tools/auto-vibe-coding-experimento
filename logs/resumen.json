@@ -1,0 +1,156 @@
+{
+  "inicio": "2026-12-16 05:46:08",
+  "fin": "2026-12-16 08:20:44",
+  "motivo_fin": "el orquestador declaró <<FIN_100>>",
+  "vuelta": 11,
+  "avance": 100,
+  "max_avance": 100,
+  "hito": "M5",
+  "llamadas": 21,
+  "costo_nominal_usd": 153.2351,
+  "tiempo_efectivo_seg": 9269.818866491318,
+  "tiempo_pausado_seg": 0.0,
+  "pausas_limite": 0,
+  "errores": 0,
+  "atascos": 0,
+  "veredictos": {
+    "INICIO": 1,
+    "APROBADO": 10
+  },
+  "rotaciones": 0,
+  "intervenciones": {
+    "libres": 0,
+    "solicitadas": 0,
+    "sin_respuesta": 0
+  },
+  "spec_palabras": 1001,
+  "regresion": {
+    "pasa": 10,
+    "falla": 0,
+    "sin_evidencia": 1
+  },
+  "criterios_reabiertos": 0,
+  "autoreinicios": 0,
+  "bloqueos_permiso": 0,
+  "bloqueos_por_herramienta": {},
+  "acciones_agentes": 827,
+  "subagentes": {
+    "lector": 1,
+    "planner": 1,
+    "coder": 31
+  },
+  "caracteres_ia": 89954,
+  "caracteres_humano": 0,
+  "dependencia": {
+    "CONFIG_SPEC": 1,
+    "CONFIG_POLITICA": 1
+  },
+  "dependencia_por_categoria": {
+    "configuracion_inicial": 2
+  },
+  "vueltas_con_intervencion": [],
+  "tiempo_espera_humano_seg": 0.0,
+  "historial_bugs": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      11,
+      0
+    ]
+  ],
+  "historial_avance": [
+    [
+      1,
+      0,
+      "2026-12-16 05:46:39"
+    ],
+    [
+      2,
+      0,
+      "2026-12-16 05:52:25"
+    ],
+    [
+      3,
+      9,
+      "2026-12-16 05:59:49"
+    ],
+    [
+      4,
+      15,
+      "2026-12-16 06:08:29"
+    ],
+    [
+      5,
+      30,
+      "2026-12-16 06:16:25"
+    ],
+    [
+      6,
+      51,
+      "2026-12-16 06:38:09"
+    ],
+    [
+      7,
+      70,
+      "2026-12-16 06:57:02"
+    ],
+    [
+      8,
+      84,
+      "2026-12-16 07:31:02"
+    ],
+    [
+      9,
+      90,
+      "2026-12-16 07:54:14"
+    ],
+    [
+      10,
+      100,
+      "2026-12-16 08:16:04"
+    ],
+    [
+      11,
+      100,
+      "2026-12-16 08:20:44"
+    ]
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "003_fase-2-100-vueltas-intento-1",
+  "numero": 3,
+  "fase": "Fase 2 (100 vueltas) · intento 1",
+  "etapa": 1,
+  "intento": 1,
+  "max_vueltas": 100,
+  "creado": "2026-12-16 05:46:07",
+  "nota_ajustes": "Escalamiento automático de fase: la corrida anterior no tuvo dependencia humana.",
+  "ajustado_por": "ninguno (escalamiento)",
+  "archivos_cambiados": [],
+  "huellas": {
+    "SPEC.md": "dd41b475a386d759",
+    "orquestador/CLAUDE.md": "eafa5eb8f01638b8",
+    "trabajador/CLAUDE.md": "009fc982b54350fe",
+    "analista/CLAUDE.md": "ff99cdfb6a628664",
+    "config.json": "b018a3a33026591b",
+    "relay.py": "dbd1fb0355173ae6",
+    "campana.py": "4938e22ad0d34df5",
+    "agentes/coder.md": "df30025e60360233",
+    "agentes/lector.md": "c59f273292d3fc10",
+    "agentes/planner.md": "4b18d021a8c569b0",
+    "politicas/settings_analista.json": "ad525d26985b234c",
+    "politicas/settings_orquestador.json": "e156d767df57fcbc",
+    "politicas/settings_trabajador.json": "34a2389203b8a42d"
+  },
+  "corrida_previa": "002_piloto-10-vueltas-intento-2",
+  "archivada_en": "corridas\\002_piloto-10-vueltas-intento-2"
+}
