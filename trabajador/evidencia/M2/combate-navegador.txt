@@ -1,0 +1,15 @@
+test_bloqueo_de_pie_y_agachado (test_combate.PruebaCombate.test_bloqueo_de_pie_y_agachado) ... ok
+test_cajas_de_depuracion (test_combate.PruebaCombate.test_cajas_de_depuracion) ... ok
+test_combate_completo_dos_a_cero_y_reinicio (test_combate.PruebaCombate.test_combate_completo_dos_a_cero_y_reinicio) ... ok
+test_combo_de_tres_golpes (test_combate.PruebaCombate.test_combo_de_tres_golpes) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 43.023s
+
+OK
+test_secuencia_de_inicio_y_hud (test_hud.PruebaHud.test_secuencia_de_inicio_y_hud) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 8.359s
+
+OK

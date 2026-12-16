@@ -1,0 +1,42 @@
+atacante\rival  brasa  tundra voltio marea  granit lince  ceiba  obsidi   (orden por celda: golpe, patada, golpe_agachado, patada_agachada; X = conecta)
+brasa           XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   
+tundra          XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   
+voltio          XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   
+marea           XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   
+granito         XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   
+lince           XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   
+ceiba           XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   
+obsidiana       XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   XXXX   
+estrés: {"golpe":1805,"bloqueo":101,"ko":31}
+✔ fases de cada ataque = duración de su animación (manifest y constantes) (5.5825ms)
+✔ cada hitbox solapa píxeles del cuadro de impacto y no se adelanta al dibujo (773.6328ms)
+✔ matriz 8x8: los ataques desde el suelo conectan a distancia de contacto, con ambos jugadores (101.9647ms)
+✔ la hitbox solo está activa en sus ticks y un ataque impacta una vez (1.566ms)
+✔ se ataca al pulsar, no al mantener; el búfer encadena un golpe tras otro (1.6346ms)
+✔ ataque aéreo: alto, uno por salto, se corta al aterrizar (16.2635ms)
+✔ bloqueo según la altura: pie detiene altos, agachado detiene bajos (3.7662ms)
+✔ caminar hacia atrás sigue funcionando sin amenaza; con ataque cerca se pone en guardia (0.8261ms)
+✔ no se bloquea atacando ni en el aire; el golpeado en el aire cae y se levanta (1.7277ms)
+✔ daño con fuerza, defensa y escalado; vida nunca negativa; energía con tope (1.1559ms)
+✔ aturdimiento distinto al recibir y al bloquear; el retroceso decae y se detiene (1.284ms)
+✔ contra la pared el retroceso pasa al atacante (1.091ms)
+✔ cadena golpe, golpe, patada verdadera para los 64 cruces y varios ritmos de pulsación (93.1999ms)
+✔ límite de cadena: golpe se repite una vez, máximo 4, patada no cancela (2.0444ms)
+✔ sin combos infinitos: machacando botones nunca pasa de 4 y el rival puede escapar (320.368ms)
+✔ el combo vuelve a 0 cuando el rival se recupera (0.6842ms)
+✔ simultaneidad: el intercambio de golpes es simétrico y ambos se aplican (0.7699ms)
+✔ intercambiar jugadores da el resultado espejado (ningún favor al p1) (215.5505ms)
+✔ determinismo y estado JSON puro con combate (28.0268ms)
+✔ estrés: invariantes con entradas aleatorias, con y sin rounds (1083.4768ms)
+✔ las hurtbox de ataques y guardia agachados usan la altura agachada (0.3487ms)
+✔ regresión: golpear a un agachado no deja las cajas de empuje solapadas (0.4104ms)
+✔ combate y rounds: dos ejecuciones idénticas, con golpes, bloqueos, KO y final (261.8314ms)
+✔ el estado sobrevive a JSON en plena pelea y continúa igual (254.2719ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2886.0166

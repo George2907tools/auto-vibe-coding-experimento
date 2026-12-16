@@ -1,0 +1,24 @@
+Demostración de fallo ESPERADO: SMOKE_INYECTAR_ERRORES=1 (console.error, excepción y recurso inexistente)
+Comando: .venv/Scripts/python.exe -m unittest discover -s tests/browser -k test_carga_sin_errores -v
+
+test_carga_sin_errores (test_smoke.PruebaHumo.test_carga_sin_errores) ... FAIL
+
+======================================================================
+FAIL: test_carga_sin_errores (test_smoke.PruebaHumo.test_carga_sin_errores)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\browser\test_smoke.py", line 40, in test_carga_sin_errores
+    vigilante.comprobar()
+  File "<CARPETA_EXPERIMENTO>\trabajador\tests\browser\helpers.py", line 33, in comprobar
+    raise AssertionError("Errores en el navegador:\n  " + "\n  ".join(self.errores))
+AssertionError: Errores en el navegador:
+  console.error: fallo inyectado: console.error
+  pageerror: fallo inyectado: excepción
+  HTTP 404: http://127.0.0.1:64967/no-existe-inyectado.png
+  console.error: Failed to load resource: the server responded with a status of 404 (Not Found)
+
+----------------------------------------------------------------------
+Ran 1 test in 5.426s
+
+FAILED (failures=1)
+Código de salida: 1

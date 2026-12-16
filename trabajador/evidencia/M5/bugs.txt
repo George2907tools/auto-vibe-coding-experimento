@@ -1,0 +1,51 @@
+BUGS: verificación de pruebas de regresión (M5.6), vuelta 9
+Comprobado contra BUGS.md, el código de tests/ y evidencia/regresion/vuelta-009.txt (caso en verde).
+
+ID | severidad | estado | archivo | caso | en el archivo | pasa en vuelta-009
+BUG-001 | media | Corregido | tests/git.test.js | BUG-001: trabajador/ es la raíz de un repositorio git válido | sí | sí
+BUG-002 | baja | Corregido | tests/fondos.test.js | ningún fondo tiene huecos sin pintar (blanco puro) | sí | sí
+BUG-003 | media | Corregido | tests/sprites.test.js | lince: agacharse baja, caer termina tendido, golpe y patada se extienden | sí | sí
+BUG-004 | baja | Corregido | tests/sprites.test.js | ceiba: reposo se mueve de forma visible con los pies fijos | sí | sí
+BUG-005 | media | Corregido | tests/cuerpos.test.js | cuerpo de brasa coincide con su sprite | sí | sí
+BUG-006 | baja | Corregido | tests/capa.test.js | BUG-006: tendido, la capa de Obsidiana queda en el suelo y no forma un arco sobre el cuerpo | sí | sí
+BUG-007 | baja | Corregido | tests/indicador.test.js | el indicador baja con el luchador agachado y queda sobre su cabeza | sí | sí
+BUG-008 | media | Corregido | tests/combate.test.js | regresión: golpear a un agachado no deja las cajas de empuje solapadas | sí | sí
+BUG-009 | baja | Corregido | tests/indicador.test.js | el indicador también baja al atacar o bloquear agachado | sí | sí
+BUG-010 | baja | Corregido | tests/indicador.test.js | no hay indicador flotando sobre un luchador derribado | sí | sí
+BUG-011 | baja | Corregido | tests/comandos.test.js | regresión: bordes que coinciden salvo redondeo no solapan, en ningún sentido | sí | sí
+BUG-012 | baja | Corregido | tests/comandos.test.js | regresión: enSuelo y la altura coinciden en el mismo tick del derribo | sí | sí
+BUG-013 | media | Corregido | tests/ia.test.js | difícil responde a los saltos mejor que fácil | sí | sí
+BUG-014 | media | Corregido | tests/ia.test.js | no repite el mismo especial más de 2 veces seguidas si tiene otra opción útil | sí | sí
+BUG-015 | media | Corregido | tests/opciones.test.js | BUG-015: las secuencias muestran la tecla real de cada jugador y siguen la reasignación | sí | sí
+BUG-016 | media | Corregido | tests/audio-motor.test.js | BUG-016: el limitador nunca pasa de 1.0 y no toca un efecto solo | sí | sí
+BUG-016 | media | Corregido | tests/browser/test_audio.py | test_efecto_ko | sí | sí
+BUG-017 | baja | Corregido | tests/ui.test.js | BUG-017: el pie del título nombra Enter una sola vez y sigue el mapa actual | sí | sí
+
+Bugs registrados: 17. Citas sin confirmar: ninguna.
+Abiertos por severidad: crítica=0, alta=0, media=0, baja=0
+
+Citas corregidas en BUGS.md (vuelta 9): BUG-001, 005, 006 y 007 (faltaba el nombre del caso); BUG-003, 008 y 016
+(nombre abreviado o incompleto). Se quitó una línea en blanco que partía la tabla. Ningún bug carecía de prueba.
+
+REGRESIONES DEL PROYECTO
+Criterio: un comportamiento que ya funcionaba (entregado o cubierto por una prueba en verde) y que un cambio
+posterior rompió, aunque se detectara antes de cerrar la vuelta. No cuentan los defectos que nacieron con
+la función nueva, los fallos provocados a propósito (demostraciones) ni los de causa no determinada.
+Fuentes: BUGS.md, BITACORA.md, evidencia/regresion/ y el historial de git.
+
+Total: 3
+1. BUG-008: el combate (vuelta 5) rompió que las cajas de empuje no se solapen; lo detectó la prueba de
+   estrés de movimiento, que ya existía.
+2. BUG-012: el derribo del combate rompió que enSuelo coincida con la altura, propiedad que la prueba de
+   estrés de movimiento comprobaba desde antes; se detectó en la vuelta 6. El origen en la vuelta 5 se
+   deduce del historial de git (el derribo ya estaba en ese commit), no está anotado en BUGS.md.
+3. BUG-017: el pie del título de la vuelta 7 era correcto; el cambio de la vuelta 8 (anteponer Enter) lo dejó
+   con Enter repetido. La regresión siguió en verde porque ninguna prueba miraba ese texto.
+
+Casos dudosos no contados: BUG-009 (el rótulo volvió a flotar al agacharse, pero en estados de ataque y
+bloqueo que no existían cuando se corrigió BUG-007); BUG-001 (no se sabe qué dañó .git/).
+
+Regresión oficial: las corridas vuelta-001.txt a vuelta-009.txt terminaron en PASA.
+La primera vuelta-009.txt (297/297, PASA, 216 s) se borró y se regeneró porque después se corrigió la cita de
+BUG-008 en BUGS.md. Ninguna corrida de la vuelta 9 falló.
+Después se regeneró una vez más (297/297, PASA, 223 s) tras el último cambio de PLAN.md, PROGRESO.md y BITACORA.md; la corrida anterior de esta vuelta, también en PASA, se borró.

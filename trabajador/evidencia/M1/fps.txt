@@ -1,0 +1,18 @@
+Medición de fps (M1.1), método de PLAN.md sección 6
+navegador: Chrome del sistema 159.0.8154.59
+modo: headless
+resolución de ventana: 1280x720
+personajes: voltio vs lince, escenario puerto
+flags: --disable-background-timer-throttling --disable-renderer-backgrounding
+calentamiento: 2 s
+duración medida: 10013.5 ms
+cuadros: 601
+fps promedio: 60.02 (umbral >= 58)
+tiempo por cuadro p50: 16.70 ms
+tiempo por cuadro p95: 16.80 ms (umbral <= 20)
+tiempo por cuadro p99: 16.80 ms
+tiempo por cuadro máximo: 17.30 ms
+cuadros > 25 ms: 0
+ticks simulados: 601 (600.2 por 10 s; umbral 600 ± 6)
+estados vistos P1: agacharse, caminar, saltar
+estados vistos P2: agacharse, caminar, saltar

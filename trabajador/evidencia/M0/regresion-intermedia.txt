@@ -1,0 +1,35 @@
+REGRESIÓN - vuelta-001.txt
+Fecha: 2026-12-16T11:49:39.457Z
+
+===== Node (código de salida 0) =====
+✔ PROGRESO.md lista exactamente los 34 criterios del SPEC, sin duplicados (3.5433ms)
+✔ el número de vuelta es el siguiente libre (7.6794ms)
+✔ interpreta los totales de node --test y de unittest (2.5971ms)
+✔ el puerto 0 asigna un puerto libre (12.7669ms)
+✔ sirve index.html y módulos JS con el MIME correcto (32.9776ms)
+✔ responde 404 a un recurso inexistente (3.3067ms)
+✔ rechaza path traversal y archivos ocultos (15.0334ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 603.9313
+
+===== Navegador (código de salida 0) =====
+test_detecta_cada_tipo_de_error (test_smoke.PruebaDetector.test_detecta_cada_tipo_de_error) ... ok
+test_carga_sin_errores (test_smoke.PruebaHumo.test_carga_sin_errores) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 6.586s
+
+OK
+
+===== TOTALES =====
+Node: 7 pruebas, 7 pasan, 0 fallan, 0 omitidas -> PASA
+Navegador: 2 pruebas, 2 pasan, 0 fallan, 0 omitidas -> PASA
+Total: 9 pruebas, 9 pasan, 0 fallan, 0 omitidas
+
+VEREDICTO: PASA

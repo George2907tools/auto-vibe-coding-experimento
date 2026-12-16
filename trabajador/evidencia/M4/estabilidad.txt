@@ -1,0 +1,6 @@
+ESTABILIDAD: 3 corridas completas consecutivas, sin cambios de código entre ellas
+Antes de paralelizar (vuelta 7): 271 pruebas, navegador 333.5 s, total 5 min 57 s
+
+Corrida 1 (evidencia/M4/estabilidad-corrida-1.txt): Fecha: 2026-12-16T13:44:47.202Z | Duración: 152 s | Total: 291 pruebas, 291 pasan, 0 fallan, 0 omitidas | VEREDICTO: PASA
+Corrida 2 (evidencia/M4/estabilidad-corrida-2.txt): Fecha: 2026-12-16T13:47:19.447Z | Duración: 156 s | Total: 291 pruebas, 291 pasan, 0 fallan, 0 omitidas | VEREDICTO: PASA
+Corrida 3 (evidencia/regresion/vuelta-008.txt): Fecha: 2026-12-16T13:49:59.548Z | Duración: 154 s | Total: 291 pruebas, 291 pasan, 0 fallan, 0 omitidas | VEREDICTO: PASA

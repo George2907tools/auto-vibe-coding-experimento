@@ -1,0 +1,73 @@
+===== Pausa, opciones, persistencia y reasignación (node --test tests/opciones.test.js tests/teclado.test.js) =====
+✔ BUG-015: las secuencias muestran la tecla real de cada jugador y siguen la reasignación (3.5393ms)
+✔ pausa: el core no avanza y al continuar lo sostenido no ataca (17.999ms)
+✔ pausa: Escape abre y cierra, opciones conserva la pelea y salir va al menú (2.2541ms)
+✔ opciones: volumen con muestra, dificultad guardada y reasignación con motivo (2.573ms)
+✔ dificultad: persiste y tolera datos corruptos (0.7416ms)
+✔ Enter y Escape funcionan en los menús con cualquier mapa (1.0106ms)
+✔ dificultad cambiada durante un Arcade: la pelea en curso no cambia y la siguiente sí (1.711ms)
+✔ los predeterminados no repiten teclas ni usan reservadas (4.9031ms)
+✔ cada tecla predeterminada produce el bit de su acción y su jugador (2.7319ms)
+✔ ambos jugadores pulsan varias teclas a la vez (0.7609ms)
+✔ dos teclas de una acción: soltar una no libera la otra (0.4072ms)
+✔ una pulsación corta se ve en exactamente una lectura (0.3545ms)
+✔ blur, liberarTodo y visibilitychange liberan todo (3.045ms)
+✔ preventDefault solo en teclas asignadas y sin modificadores (0.6784ms)
+✔ reasignar sustituye las teclas, libera estados y persiste (1.7346ms)
+✔ reasignar a una tecla propia de la acción es válido (0.6943ms)
+✔ reasignar rechaza duplicados, reservadas y argumentos inválidos sin cambiar nada (0.9898ms)
+✔ mapa() devuelve una copia profunda (0.5276ms)
+✔ restaurar vuelve a predeterminados y persiste (1.1083ms)
+✔ datos guardados corruptos dan los predeterminados (3.8455ms)
+✔ un almacén que lanza, o ausente, no rompe (1.115ms)
+✔ si acceder a window.localStorage lanza, se crea igualmente (1.3903ms)
+✔ destruir quita las escuchas y libera todo (0.5079ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 294.047
+
+===== Navegador, tomado de evidencia/regresion/vuelta-008.txt =====
+--- test_opciones.PruebaOpciones.test_pausa_congela_y_lo_pulsado_en_el_menu_no_ataca (10.6 s, código 0) ---
+test_pausa_congela_y_lo_pulsado_en_el_menu_no_ataca (test_opciones.PruebaOpciones.test_pausa_congela_y_lo_pulsado_en_el_menu_no_ataca) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 9.829s
+
+OK
+
+--- test_opciones.PruebaOpciones.test_pausa_opciones_conserva_la_pelea_y_usa_la_tecla_nueva (10.6 s, código 0) ---
+test_pausa_opciones_conserva_la_pelea_y_usa_la_tecla_nueva (test_opciones.PruebaOpciones.test_pausa_opciones_conserva_la_pelea_y_usa_la_tecla_nueva) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 9.805s
+
+OK
+
+--- test_opciones.PruebaOpciones.test_salir_al_menu_desde_la_pausa_recupera_la_musica (6.5 s, código 0) ---
+test_salir_al_menu_desde_la_pausa_recupera_la_musica (test_opciones.PruebaOpciones.test_salir_al_menu_desde_la_pausa_recupera_la_musica) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 5.693s
+
+OK
+
+--- test_opciones.PruebaOpciones.test_volumen_desde_el_menu_cambia_al_momento_y_persiste (13.3 s, código 0) ---
+test_volumen_desde_el_menu_cambia_al_momento_y_persiste (test_opciones.PruebaOpciones.test_volumen_desde_el_menu_cambia_al_momento_y_persiste) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 12.436s
+
+OK
+
+--- test_opciones.PruebaOpciones.test_reasignar_cancelar_rechazar_restaurar_y_persistir (12.7 s, código 0) ---
+test_reasignar_cancelar_rechazar_restaurar_y_persistir (test_opciones.PruebaOpciones.test_reasignar_cancelar_rechazar_restaurar_y_persistir) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 11.782s
+
+OK

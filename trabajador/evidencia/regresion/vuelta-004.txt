@@ -1,0 +1,254 @@
+REGRESIÓN - vuelta-004.txt
+Fecha: 2026-12-16T12:14:22.769Z
+
+===== Node (código de salida 0) =====
+✔ golpe: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (3.5172ms)
+✔ golpe: duración, sin silencio ni saturación (2.4554ms)
+✔ bloqueo: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.2295ms)
+✔ bloqueo: duración, sin silencio ni saturación (0.442ms)
+✔ especial: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.3682ms)
+✔ especial: duración, sin silencio ni saturación (2.0051ms)
+✔ ko: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.3444ms)
+✔ ko: duración, sin silencio ni saturación (3.7034ms)
+✔ menu: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.4385ms)
+✔ menu: duración, sin silencio ni saturación (0.3993ms)
+✔ musica_menu: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.2516ms)
+✔ musica_menu: duración, sin silencio ni saturación (4.6939ms)
+✔ musica_pelea: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.2952ms)
+✔ musica_pelea: duración, sin silencio ni saturación (4.9032ms)
+✔ musica_menu: bucle sin chasquido ni hueco (0.6507ms)
+✔ musica_pelea: bucle sin chasquido ni hueco (0.5317ms)
+✔ los siete archivos son distintos entre sí (3.3905ms)
+✔ el generador es determinista y coincide con los archivos (1217.2266ms)
+✔ a 60 Hz exactos da un paso por cuadro, sin alternar 0 y 2 (3.439ms)
+✔ a 60 Hz con ruido de reloj de ±0.4 ms sigue dando un paso por cuadro (0.9539ms)
+✔ con deltas irregulares simula 60 pasos por segundo (1.8748ms)
+✔ con pantalla de 59.94 Hz la simulación va a 60 Hz (0.4974ms)
+✔ con pantalla de 75 Hz la simulación va a 60 Hz (0.4701ms)
+✔ con pantalla de 120 Hz la simulación va a 60 Hz (0.2669ms)
+✔ con pantalla de 144 Hz la simulación va a 60 Hz (0.5356ms)
+✔ con pantalla de 240 Hz la simulación va a 60 Hz (0.3612ms)
+✔ un cuadro lento da como máximo 5 pasos y descarta el exceso (1.6919ms)
+✔ tras un delta grande (pestaña oculta) no hay salto ni deuda (0.7891ms)
+✔ reiniciar olvida lo acumulado (0.5328ms)
+✔ deltas nulos, negativos o no numéricos no simulan (0.2722ms)
+✔ cámara acotada a [0, 320] y centrada entre ambos (2.2047ms)
+✔ la cámara sigue a los luchadores (2.8448ms)
+✔ al alejarse se detienen en la distancia máxima, con margen a ambos lados (7.9008ms)
+✔ quien no se mueve no es arrastrado por el que huye (2.5948ms)
+✔ saltando hacia atrás y en las esquinas siguen visibles (17.1175ms)
+✔ BUG-006: tendido, la capa de Obsidiana queda en el suelo y no forma un arco sobre el cuerpo (85.1143ms)
+✔ cada archivo de assets/ tiene una fila en CREDITS.md con origen, autor y licencia (8.0243ms)
+✔ CREDITS.md no lista archivos que no existen (5.5607ms)
+✔ origen: acepta un script existente en disco y rechaza uno inexistente (0.8177ms)
+✔ origen: acepta una URL https:// y rechaza otros esquemas (0.3183ms)
+✔ hay sprites para los 8 personajes del juego (3.0592ms)
+✔ cuerpo de brasa coincide con su sprite (22.4653ms)
+✔ cuerpo de tundra coincide con su sprite (14.8158ms)
+✔ cuerpo de voltio coincide con su sprite (5.8339ms)
+✔ cuerpo de marea coincide con su sprite (3.8972ms)
+✔ cuerpo de granito coincide con su sprite (6.6698ms)
+✔ cuerpo de lince coincide con su sprite (5.0104ms)
+✔ cuerpo de ceiba coincide con su sprite (4.4353ms)
+✔ cuerpo de obsidiana coincide con su sprite (7.4712ms)
+✔ las duraciones de movimiento del manifest coinciden con las del core en los 8 personajes (4.2694ms)
+✔ mercado: existe, 960×360 y totalmente opaco (38.782ms)
+✔ mercado: variedad de color en la imagen y en cada ventana de cámara (8.7471ms)
+✔ mercado: el archivo coincide con el generador (229.7512ms)
+✔ puerto: existe, 960×360 y totalmente opaco (22.157ms)
+✔ puerto: variedad de color en la imagen y en cada ventana de cámara (3.4009ms)
+✔ puerto: el archivo coincide con el generador (169.277ms)
+✔ templo: existe, 960×360 y totalmente opaco (22.2776ms)
+✔ templo: variedad de color en la imagen y en cada ventana de cámara (3.5004ms)
+✔ templo: el archivo coincide con el generador (216.7709ms)
+✔ azotea: existe, 960×360 y totalmente opaco (22.8045ms)
+✔ azotea: variedad de color en la imagen y en cada ventana de cámara (3.5874ms)
+✔ azotea: el archivo coincide con el generador (233.2034ms)
+✔ los cuatro fondos son claramente distintos (45.0833ms)
+✔ ningún fondo tiene huecos sin pintar (blanco puro) (16.6493ms)
+✔ BUG-001: trabajador/ es la raíz de un repositorio git válido (163.0673ms)
+✔ el indicador baja con el luchador agachado y queda sobre su cabeza (3.1733ms)
+✔ los 8 personajes caminan en ambos sentidos a su velocidad (12.432ms)
+✔ izquierda y derecha a la vez no mueven; al soltar vuelve a reposo (0.3541ms)
+✔ los 8 saltan y aterrizan exactamente en SUELO; la altura depende del salto (5.9078ms)
+✔ salto direccional avanza y no admite control en el aire (0.3506ms)
+✔ agacharse baja la hurtbox y no permite caminar (1.1324ms)
+✔ cuadro sigue las duraciones y crearPelea admite otras (1.1243ms)
+✔ al cruzar por encima del rival, ambos voltean (3.0161ms)
+✔ caminando uno contra otro no se atraviesan, tampoco contra las paredes (25.5055ms)
+✔ aterrizar sobre el rival acorralado los separa sin salir del escenario (0.9963ms)
+✔ cajas: espejo y solape (0.621ms)
+✔ estrés: invariantes durante miles de ticks con entradas pseudoaleatorias (233.2495ms)
+✔ determinismo: misma semilla y entradas dan estado idéntico, también tras pasar por JSON (3.8276ms)
+✔ core y datos sin DOM, reloj real ni Math.random (12.7985ms)
+✔ PROGRESO.md lista exactamente los 34 criterios del SPEC, sin duplicados (5.6484ms)
+✔ el número de vuelta es el siguiente libre (7.655ms)
+✔ interpreta los totales de node --test y de unittest (2.6695ms)
+✔ el puerto 0 asigna un puerto libre (13.8823ms)
+✔ sirve index.html y módulos JS con el MIME correcto (32.0042ms)
+✔ responde 404 a un recurso inexistente (3.2938ms)
+✔ rechaza path traversal y archivos ocultos (15.1951ms)
+
+Diferencia de siluetas, reposo[0] (dif. simétrica / unión, umbral 0.2)
+          brasa     tundra    voltio    marea     granito   lince     ceiba     obsidiana 
+brasa     0.000     0.449     0.385     0.468     0.426     0.564     0.529     0.526     
+tundra    0.449     0.000     0.528     0.539     0.464     0.367     0.468     0.544     
+voltio    0.385     0.528     0.000     0.583     0.531     0.664     0.604     0.578     
+marea     0.468     0.539     0.583     0.000     0.553     0.604     0.549     0.627     
+granito   0.426     0.464     0.531     0.553     0.000     0.605     0.417     0.408     
+lince     0.564     0.367     0.664     0.604     0.605     0.000     0.588     0.643     
+ceiba     0.529     0.468     0.604     0.549     0.417     0.588     0.000     0.537     
+obsidiana 0.526     0.544     0.578     0.627     0.408     0.643     0.537     0.000     
+Par más parecido: tundra / lince = 0.367
+
+Diferencia de siluetas, especial[1] (dif. simétrica / unión, umbral 0.2)
+          brasa     tundra    voltio    marea     granito   lince     ceiba     obsidiana 
+brasa     0.000     0.622     0.790     0.731     0.572     0.559     0.869     0.687     
+tundra    0.622     0.000     0.794     0.763     0.552     0.472     0.710     0.648     
+voltio    0.790     0.794     0.000     0.740     0.828     0.791     0.828     0.774     
+marea     0.731     0.763     0.740     0.000     0.684     0.807     0.755     0.692     
+granito   0.572     0.552     0.828     0.684     0.000     0.618     0.668     0.659     
+lince     0.559     0.472     0.791     0.807     0.618     0.000     0.844     0.729     
+ceiba     0.869     0.710     0.828     0.755     0.668     0.844     0.000     0.674     
+obsidiana 0.687     0.648     0.774     0.692     0.659     0.729     0.674     0.000     
+Par más parecido: tundra / lince = 0.472
+
+Diferencia de siluetas, especial[2] (dif. simétrica / unión, umbral 0.2)
+          brasa     tundra    voltio    marea     granito   lince     ceiba     obsidiana 
+brasa     0.000     0.675     0.777     0.844     0.615     0.685     0.868     0.709     
+tundra    0.675     0.000     0.824     0.808     0.581     0.495     0.707     0.700     
+voltio    0.777     0.824     0.000     0.715     0.837     0.822     0.822     0.758     
+marea     0.844     0.808     0.715     0.000     0.798     0.756     0.784     0.762     
+granito   0.615     0.581     0.837     0.798     0.000     0.629     0.651     0.692     
+lince     0.685     0.495     0.822     0.756     0.629     0.000     0.826     0.796     
+ceiba     0.868     0.707     0.822     0.784     0.651     0.826     0.000     0.671     
+obsidiana 0.709     0.700     0.758     0.762     0.692     0.796     0.671     0.000     
+Par más parecido: tundra / lince = 0.495
+
+Alcance (px desde el ancla hasta el píxel más adelantado) y caer (ancho x alto)
+                   golpe[1]           patada[1]          golpe_agachado[1]  patada_agachada[1] ataque_aereo[1]    especial[1]        especial[2]        caer               
+brasa              54                 52                 56                 50                 44                 57                 61                 90x31 (2.90)       
+tundra             58                 49                 59                 47                 41                 48                 57                 97x36 (2.69)       
+voltio             57                 57                 59                 55                 48                 62                 62                 107x28 (3.82)      
+marea              49                 51                 50                 47                 41                 45                 62                 110x27 (4.07)      
+granito            47                 58                 47                 59                 51                 61                 61                 103x35 (2.94)      
+lince              61                 55                 62                 54                 43                 62                 62                 96x33 (2.91)       
+ceiba              54                 54                 55                 52                 45                 53                 58                 100x32 (3.13)      
+obsidiana          57                 52                 58                 56                 48                 59                 61                 111x37 (3.00)      
+✔ manifest: formato y personajes obligatorios (3.985ms)
+✔ brasa: 15 animaciones, cuadros, duraciones y tamaño de hoja (0.9368ms)
+✔ brasa: cuadros no vacíos, sin recortes y distintos en cada animación (17.5114ms)
+✔ brasa: pies en la fila 103 en las poses de suelo (5.064ms)
+✔ brasa: agacharse baja, caer termina tendido, golpe y patada se extienden (1.1263ms)
+✔ tundra: 15 animaciones, cuadros, duraciones y tamaño de hoja (0.3658ms)
+✔ tundra: cuadros no vacíos, sin recortes y distintos en cada animación (13.257ms)
+✔ tundra: pies en la fila 103 en las poses de suelo (5.0732ms)
+✔ tundra: agacharse baja, caer termina tendido, golpe y patada se extienden (1.1881ms)
+✔ voltio: 15 animaciones, cuadros, duraciones y tamaño de hoja (1.1485ms)
+✔ voltio: cuadros no vacíos, sin recortes y distintos en cada animación (13.7199ms)
+✔ voltio: pies en la fila 103 en las poses de suelo (4.2413ms)
+✔ voltio: agacharse baja, caer termina tendido, golpe y patada se extienden (0.7773ms)
+✔ marea: 15 animaciones, cuadros, duraciones y tamaño de hoja (0.195ms)
+✔ marea: cuadros no vacíos, sin recortes y distintos en cada animación (11.2106ms)
+✔ marea: pies en la fila 103 en las poses de suelo (7.4454ms)
+✔ marea: agacharse baja, caer termina tendido, golpe y patada se extienden (0.9ms)
+✔ granito: 15 animaciones, cuadros, duraciones y tamaño de hoja (0.1714ms)
+✔ granito: cuadros no vacíos, sin recortes y distintos en cada animación (10.0838ms)
+✔ granito: pies en la fila 103 en las poses de suelo (4.5276ms)
+✔ granito: agacharse baja, caer termina tendido, golpe y patada se extienden (0.6983ms)
+✔ lince: 15 animaciones, cuadros, duraciones y tamaño de hoja (0.2711ms)
+✔ lince: cuadros no vacíos, sin recortes y distintos en cada animación (15.8681ms)
+✔ lince: pies en la fila 103 en las poses de suelo (4.1335ms)
+✔ lince: agacharse baja, caer termina tendido, golpe y patada se extienden (0.8896ms)
+✔ ceiba: 15 animaciones, cuadros, duraciones y tamaño de hoja (0.3055ms)
+✔ ceiba: cuadros no vacíos, sin recortes y distintos en cada animación (11.1482ms)
+✔ ceiba: pies en la fila 103 en las poses de suelo (8.9827ms)
+✔ ceiba: agacharse baja, caer termina tendido, golpe y patada se extienden (0.7536ms)
+✔ obsidiana: 15 animaciones, cuadros, duraciones y tamaño de hoja (0.2561ms)
+✔ obsidiana: cuadros no vacíos, sin recortes y distintos en cada animación (10.4575ms)
+✔ obsidiana: pies en la fila 103 en las poses de suelo (4.7279ms)
+✔ obsidiana: agacharse baja, caer termina tendido, golpe y patada se extienden (0.8018ms)
+✔ siluetas de reposo[0] distintas entre cada par de personajes (21.9671ms)
+✔ siluetas de especial[1] distintas entre cada par de personajes (6.0148ms)
+✔ siluetas de especial[2] distintas entre cada par de personajes (5.8381ms)
+✔ brasa: reposo se mueve de forma visible con los pies fijos (0.8955ms)
+✔ tundra: reposo se mueve de forma visible con los pies fijos (0.6773ms)
+✔ voltio: reposo se mueve de forma visible con los pies fijos (0.6374ms)
+✔ marea: reposo se mueve de forma visible con los pies fijos (0.5515ms)
+✔ granito: reposo se mueve de forma visible con los pies fijos (0.6057ms)
+✔ lince: reposo se mueve de forma visible con los pies fijos (0.5798ms)
+✔ ceiba: reposo se mueve de forma visible con los pies fijos (0.5544ms)
+✔ obsidiana: reposo se mueve de forma visible con los pies fijos (0.6404ms)
+✔ alcance de ataques y proporción del último cuadro de caer (8.7762ms)
+✔ generación determinista y hojas al día (1052.1797ms)
+✔ los predeterminados no repiten teclas ni usan reservadas (5.5499ms)
+✔ cada tecla predeterminada produce el bit de su acción y su jugador (3.1439ms)
+✔ ambos jugadores pulsan varias teclas a la vez (0.6919ms)
+✔ dos teclas de una acción: soltar una no libera la otra (0.6218ms)
+✔ una pulsación corta se ve en exactamente una lectura (0.4794ms)
+✔ blur, liberarTodo y visibilitychange liberan todo (3.7083ms)
+✔ preventDefault solo en teclas asignadas y sin modificadores (0.6941ms)
+✔ reasignar sustituye las teclas, libera estados y persiste (1.8422ms)
+✔ reasignar a una tecla propia de la acción es válido (0.7639ms)
+✔ reasignar rechaza duplicados, reservadas y argumentos inválidos sin cambiar nada (0.9717ms)
+✔ mapa() devuelve una copia profunda (0.5076ms)
+✔ restaurar vuelve a predeterminados y persiste (1.1731ms)
+✔ datos guardados corruptos dan los predeterminados (4.396ms)
+✔ un almacén que lanza, o ausente, no rompe (1.0291ms)
+✔ si acceder a window.localStorage lanza, se crea igualmente (1.3918ms)
+✔ destruir quita las escuchas y libera todo (0.4633ms)
+ℹ tests 148
+ℹ suites 0
+ℹ pass 148
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7555.6208
+
+===== Navegador (código de salida 0) =====
+
+  blur usado: dispatchEvent en window
+
+Medición de fps (M1.1), método de PLAN.md sección 6
+navegador: Chrome del sistema 159.0.8154.59
+modo: headless
+resolución de ventana: 1280x720
+personajes: voltio vs lince, escenario puerto
+flags: --disable-background-timer-throttling --disable-renderer-backgrounding
+calentamiento: 2 s
+duración medida: 10013.5 ms
+cuadros: 601
+fps promedio: 60.02 (umbral >= 58)
+tiempo por cuadro p50: 16.70 ms
+tiempo por cuadro p95: 17.00 ms (umbral <= 20)
+tiempo por cuadro p99: 17.10 ms
+tiempo por cuadro máximo: 17.30 ms
+cuadros > 25 ms: 0
+ticks simulados: 600 (599.2 por 10 s; umbral 600 ± 6)
+estados vistos P1: agacharse, caminar, saltar
+estados vistos P2: agacharse, caminar, saltar
+
+test_las_flechas_no_desplazan_la_pagina (test_controles.PruebaControles.test_las_flechas_no_desplazan_la_pagina) ... ok
+test_perder_el_foco_no_deja_teclas_pegadas (test_controles.PruebaControles.test_perder_el_foco_no_deja_teclas_pegadas) ... ok
+test_reasignar_persiste_tras_dos_recargas (test_controles.PruebaControles.test_reasignar_persiste_tras_dos_recargas) ... ok
+test_fps_con_ambos_moviendose (test_fps.PruebaFps.test_fps_con_ambos_moviendose) ... ok
+test_ambos_caminan_saltan_y_se_agachan_a_la_vez (test_movimiento.PruebaMovimiento.test_ambos_caminan_saltan_y_se_agachan_a_la_vez) ... ok
+test_ambos_voltean_al_cruzarse (test_movimiento.PruebaMovimiento.test_ambos_voltean_al_cruzarse) ... ok
+test_limite_derecho_y_camara_en_320 (test_movimiento.PruebaMovimiento.test_limite_derecho_y_camara_en_320) ... ok
+test_limite_izquierdo_y_camara_en_0 (test_movimiento.PruebaMovimiento.test_limite_izquierdo_y_camara_en_0) ... ok
+test_uno_salta_mientras_el_otro_se_agacha (test_movimiento.PruebaMovimiento.test_uno_salta_mientras_el_otro_se_agacha) ... ok
+test_detecta_cada_tipo_de_error (test_smoke.PruebaDetector.test_detecta_cada_tipo_de_error) ... ok
+test_carga_sin_errores (test_smoke.PruebaHumo.test_carga_sin_errores) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 49.615s
+
+OK
+
+===== TOTALES =====
+Node: 148 pruebas, 148 pasan, 0 fallan, 0 omitidas -> PASA
+Navegador: 11 pruebas, 11 pasan, 0 fallan, 0 omitidas -> PASA
+Total: 159 pruebas, 159 pasan, 0 fallan, 0 omitidas
+
+VEREDICTO: PASA

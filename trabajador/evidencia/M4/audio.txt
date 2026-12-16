@@ -1,0 +1,63 @@
+===== Motor de audio y limitador (picos por bus; 1.0 = fondo de escala) (node --test tests/audio-motor.test.js tests/audio.test.js) =====
+✔ no crea contexto ni carga nada antes del primer gesto (12.8023ms)
+✔ el gesto crea un solo contexto y arranca la música recordada en bucle (9.7913ms)
+✔ cambiar de pista para la anterior; repetirla no reinicia; null calla (8.046ms)
+✔ cambios de pista durante la carga no dejan dos músicas (5.2526ms)
+✔ efectos por evento, sin duplicados en el lote y por el bus de efectos (6.1755ms)
+✔ volumen independiente por bus, limitado y persistente (1.5624ms)
+✔ tolera datos corruptos y un almacén que lanza (1.2174ms)
+✔ fallos de fetch o decode: silencio, un solo warn y ningún error (8.542ms)
+✔ destruir para la música, cierra el contexto y deja de escuchar (7.1975ms)
+✔ atenuar baja la música sin reiniciarla ni tocar el volumen guardado (1.58ms)
+✔ BUG-016: el limitador nunca pasa de 1.0 y no toca un efecto solo (9.4157ms)
+✔ golpe: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (4.2466ms)
+✔ golpe: duración, sin silencio ni saturación (1.9105ms)
+✔ bloqueo: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.3611ms)
+✔ bloqueo: duración, sin silencio ni saturación (0.7243ms)
+✔ especial: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.485ms)
+✔ especial: duración, sin silencio ni saturación (2.9267ms)
+✔ ko: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.5181ms)
+✔ ko: duración, sin silencio ni saturación (3.4956ms)
+✔ menu: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.4278ms)
+✔ menu: duración, sin silencio ni saturación (0.6583ms)
+✔ musica_menu: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.3343ms)
+✔ musica_menu: duración, sin silencio ni saturación (4.2519ms)
+✔ musica_pelea: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.2551ms)
+✔ musica_pelea: duración, sin silencio ni saturación (4.7571ms)
+✔ musica_menu: bucle sin chasquido ni hueco (0.5866ms)
+✔ musica_pelea: bucle sin chasquido ni hueco (0.4074ms)
+✔ los siete archivos son distintos entre sí (3.3048ms)
+✔ el generador es determinista y coincide con los archivos (1180.6522ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1496.1884
+
+===== Navegador, tomado de evidencia/regresion/vuelta-008.txt =====
+--- test_audio (27.0 s, código 0) ---
+test_efecto_ko (test_audio.PruebaAudio.test_efecto_ko) ... ok
+test_pista_de_menu_y_efecto_menu (test_audio.PruebaAudio.test_pista_de_menu_y_efecto_menu) ... ok
+test_pista_de_pelea_y_efectos_de_combate (test_audio.PruebaAudio.test_pista_de_pelea_y_efectos_de_combate) ... ok
+test_volumen_por_bus_y_atenuacion (test_audio.PruebaAudio.test_volumen_por_bus_y_atenuacion) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 25.858s
+
+OK
+[efecto] ko: reproducidos=1 pico_efectos=0.9898
+[limitador] suma de todos los efectos al máximo: {'efectos': 0.9900000095367432, 'salida': 0.9899999499320984}
+[pista] menu: fuentes=1 pico_musica=0.2302
+[efecto] menu: reproducidos=2 pico_efectos=0.8077
+[pista] pelea: fuentes=1 pico_musica=0.4092
+[efecto] golpe: reproducidos=1 pico_efectos=0.7269
+[efecto] bloqueo: reproducidos=1 pico_efectos=0.6884
+[efecto] especial: reproducidos=1 pico_efectos=0.5281
+[bus] ambos: volumen={'musica': 0.6, 'efectos': 0.8} atenuada=False fuentes=1 pico_musica=0.4092 pico_efectos=0.5508
+[bus] música a 0: volumen={'musica': 0, 'efectos': 0.8} atenuada=False fuentes=1 pico_musica=0.0000 pico_efectos=0.5508
+[bus] efectos a 0: volumen={'musica': 0.6, 'efectos': 0} atenuada=False fuentes=1 pico_musica=0.4263 pico_efectos=0.0000
+[bus] atenuada: volumen={'musica': 0.6, 'efectos': 0.8} atenuada=True fuentes=1 pico_musica=0.0849 pico_efectos=0.5681
+[bus] recuperada: volumen={'musica': 0.6, 'efectos': 0.8} atenuada=False fuentes=1 pico_musica=0.4026 pico_efectos=0.5508

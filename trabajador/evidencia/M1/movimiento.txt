@@ -1,0 +1,64 @@
+== node --test (movimiento, camara, bucle, duraciones, cuerpos, indicador) ==
+✔ a 60 Hz exactos da un paso por cuadro, sin alternar 0 y 2 (4.5904ms)
+✔ a 60 Hz con ruido de reloj de ±0.4 ms sigue dando un paso por cuadro (1.1663ms)
+✔ con deltas irregulares simula 60 pasos por segundo (2.195ms)
+✔ con pantalla de 59.94 Hz la simulación va a 60 Hz (0.6102ms)
+✔ con pantalla de 75 Hz la simulación va a 60 Hz (0.4988ms)
+✔ con pantalla de 120 Hz la simulación va a 60 Hz (0.4877ms)
+✔ con pantalla de 144 Hz la simulación va a 60 Hz (0.5052ms)
+✔ con pantalla de 240 Hz la simulación va a 60 Hz (0.3663ms)
+✔ un cuadro lento da como máximo 5 pasos y descarta el exceso (2.4316ms)
+✔ tras un delta grande (pestaña oculta) no hay salto ni deuda (0.8ms)
+✔ reiniciar olvida lo acumulado (0.431ms)
+✔ deltas nulos, negativos o no numéricos no simulan (0.3397ms)
+✔ cámara acotada a [0, 320] y centrada entre ambos (3.1034ms)
+✔ la cámara sigue a los luchadores (3.0414ms)
+✔ al alejarse se detienen en la distancia máxima, con margen a ambos lados (9.2608ms)
+✔ quien no se mueve no es arrastrado por el que huye (5.2697ms)
+✔ saltando hacia atrás y en las esquinas siguen visibles (22.2852ms)
+✔ hay sprites para los 8 personajes del juego (4.355ms)
+✔ cuerpo de brasa coincide con su sprite (25.4914ms)
+✔ cuerpo de tundra coincide con su sprite (16.1028ms)
+✔ cuerpo de voltio coincide con su sprite (5.9812ms)
+✔ cuerpo de marea coincide con su sprite (4.0253ms)
+✔ cuerpo de granito coincide con su sprite (8.0241ms)
+✔ cuerpo de lince coincide con su sprite (5.5859ms)
+✔ cuerpo de ceiba coincide con su sprite (6.2774ms)
+✔ cuerpo de obsidiana coincide con su sprite (9.1443ms)
+✔ las duraciones de movimiento del manifest coinciden con las del core en los 8 personajes (5.9293ms)
+✔ el indicador baja con el luchador agachado y queda sobre su cabeza (4.3112ms)
+✔ los 8 personajes caminan en ambos sentidos a su velocidad (14.0841ms)
+✔ izquierda y derecha a la vez no mueven; al soltar vuelve a reposo (0.5977ms)
+✔ los 8 saltan y aterrizan exactamente en SUELO; la altura depende del salto (7.6479ms)
+✔ salto direccional avanza y no admite control en el aire (0.5701ms)
+✔ agacharse baja la hurtbox y no permite caminar (1.4314ms)
+✔ cuadro sigue las duraciones y crearPelea admite otras (1.1065ms)
+✔ al cruzar por encima del rival, ambos voltean (2.9233ms)
+✔ caminando uno contra otro no se atraviesan, tampoco contra las paredes (28.6959ms)
+✔ aterrizar sobre el rival acorralado los separa sin salir del escenario (0.8261ms)
+✔ cajas: espejo y solape (0.7772ms)
+✔ estrés: invariantes durante miles de ticks con entradas pseudoaleatorias (186.4679ms)
+✔ determinismo: misma semilla y entradas dan estado idéntico, también tras pasar por JSON (3.8133ms)
+✔ core y datos sin DOM, reloj real ni Math.random (12.0714ms)
+ℹ tests 41
+ℹ suites 0
+ℹ pass 41
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 575.7728
+node exit=0
+
+== Playwright: tests/browser/test_movimiento.py ==
+test_ambos_caminan_saltan_y_se_agachan_a_la_vez (test_movimiento.PruebaMovimiento.test_ambos_caminan_saltan_y_se_agachan_a_la_vez) ... ok
+test_ambos_voltean_al_cruzarse (test_movimiento.PruebaMovimiento.test_ambos_voltean_al_cruzarse) ... ok
+test_limite_derecho_y_camara_en_320 (test_movimiento.PruebaMovimiento.test_limite_derecho_y_camara_en_320) ... ok
+test_limite_izquierdo_y_camara_en_0 (test_movimiento.PruebaMovimiento.test_limite_izquierdo_y_camara_en_0) ... ok
+test_uno_salta_mientras_el_otro_se_agacha (test_movimiento.PruebaMovimiento.test_uno_salta_mientras_el_otro_se_agacha) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 19.773s
+
+OK
+browser exit=0

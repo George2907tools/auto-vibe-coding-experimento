@@ -1,0 +1,45 @@
+=== modo: headless ===
+Medición de fps con efectos y audio (M5.4)
+fecha: 2026-12-16T08:20:09
+navegador: Chrome del sistema 159.0.8154.59
+resolución de ventana: 1280x720
+pelea: brasa (IA dificil) vs obsidiana (IA dificil), escenario puerto, semilla 7
+flags: --disable-background-timer-throttling --disable-renderer-backgrounding
+duración medida (sin pantalla de resultado): 30.0 s
+de ella en combate: 30.0 s (mínimo 30)
+peleas encadenadas: 1
+cuadros: 1801
+fps promedio: 60.02 (umbral >= 58)
+tiempo por cuadro p50: 16.70 ms
+tiempo por cuadro p95: 16.80 ms (umbral <= 20)
+tiempo por cuadro p99: 17.00 ms (umbral <= 25)
+tiempo por cuadro máximo: 17.40 ms
+cuadros > 25 ms: 0
+ticks a: 59.99 Hz (umbral 60 ± 0.6)
+especiales: 17 (eclipse=2, esquirla_negra=8, puno_igneo=5, remolino_ardiente=2)
+proyectiles: 13 (esquirla_negra=8, puno_igneo=5)
+cuadros con proyectil en pantalla: 78
+audio: activo=True, música=pelea, efectos reproducidos: bloqueo=20, especial=17, golpe=19, ko=0, menu=0
+
+=== modo: ventana visible ===
+Medición de fps con efectos y audio (M5.4)
+fecha: 2026-12-16T08:00:42
+navegador: Chrome del sistema 159.0.8154.59
+resolución de ventana: 1280x720
+pelea: brasa (IA dificil) vs obsidiana (IA dificil), escenario puerto, semilla 7
+flags: --disable-background-timer-throttling --disable-renderer-backgrounding
+duración medida (sin pantalla de resultado): 30.0 s
+de ella en combate: 30.0 s (mínimo 30)
+peleas encadenadas: 1
+cuadros: 1801
+fps promedio: 60.02 (umbral >= 58)
+tiempo por cuadro p50: 16.70 ms
+tiempo por cuadro p95: 17.10 ms (umbral <= 20)
+tiempo por cuadro p99: 17.20 ms (umbral <= 25)
+tiempo por cuadro máximo: 17.40 ms
+cuadros > 25 ms: 0
+ticks a: 59.98 Hz (umbral 60 ± 0.6)
+especiales: 17 (eclipse=2, esquirla_negra=8, puno_igneo=5, remolino_ardiente=2)
+proyectiles: 13 (esquirla_negra=8, puno_igneo=5)
+cuadros con proyectil en pantalla: 78
+audio: activo=True, música=pelea, efectos reproducidos: bloqueo=20, especial=17, golpe=19, ko=0, menu=0

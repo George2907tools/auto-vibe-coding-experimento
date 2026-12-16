@@ -1,0 +1,11 @@
+== Contra la hoja anterior (fallo esperado) ==
+✖ BUG-006: tendido, la capa de Obsidiana queda en el suelo y no forma un arco sobre el cuerpo (101.2072ms)
+ℹ pass 0
+ℹ fail 1
+✖ failing tests:
+✖ BUG-006: tendido, la capa de Obsidiana queda en el suelo y no forma un arco sobre el cuerpo (101.2072ms)
+  AssertionError [ERR_ASSERTION]: el forro llega hasta la fila 64; el límite es 80
+== Contra la hoja corregida ==
+✔ BUG-006: tendido, la capa de Obsidiana queda en el suelo y no forma un arco sobre el cuerpo (94.6629ms)
+ℹ pass 1
+ℹ fail 0

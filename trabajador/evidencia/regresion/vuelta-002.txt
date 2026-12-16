@@ -1,0 +1,84 @@
+REGRESIÓN - vuelta-002.txt
+Fecha: 2026-12-16T11:58:25.564Z
+
+===== Node (código de salida 0) =====
+✔ golpe: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (3.4198ms)
+✔ golpe: duración, sin silencio ni saturación (2.3566ms)
+✔ bloqueo: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.2146ms)
+✔ bloqueo: duración, sin silencio ni saturación (0.36ms)
+✔ especial: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.3783ms)
+✔ especial: duración, sin silencio ni saturación (2.0699ms)
+✔ ko: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.4013ms)
+✔ ko: duración, sin silencio ni saturación (4.0468ms)
+✔ menu: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.4019ms)
+✔ menu: duración, sin silencio ni saturación (0.5545ms)
+✔ musica_menu: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.404ms)
+✔ musica_menu: duración, sin silencio ni saturación (4.4353ms)
+✔ musica_pelea: cabecera RIFF/WAVE PCM 16 bits mono 22050 Hz (0.2614ms)
+✔ musica_pelea: duración, sin silencio ni saturación (4.3405ms)
+✔ musica_menu: bucle sin chasquido ni hueco (0.5773ms)
+✔ musica_pelea: bucle sin chasquido ni hueco (0.3547ms)
+✔ los siete archivos son distintos entre sí (3.4154ms)
+✔ el generador es determinista y coincide con los archivos (1197.1975ms)
+✔ cada archivo de assets/ tiene una fila en CREDITS.md con origen, autor y licencia (5.2148ms)
+✔ CREDITS.md no lista archivos que no existen (3.8273ms)
+✔ mercado: existe, 960×360 y totalmente opaco (36.2801ms)
+✔ mercado: variedad de color en la imagen y en cada ventana de cámara (9.6294ms)
+✔ mercado: el archivo coincide con el generador (207.6596ms)
+✔ puerto: existe, 960×360 y totalmente opaco (22.9701ms)
+✔ puerto: variedad de color en la imagen y en cada ventana de cámara (3.4144ms)
+✔ puerto: el archivo coincide con el generador (168.7931ms)
+✔ templo: existe, 960×360 y totalmente opaco (22.0867ms)
+✔ templo: variedad de color en la imagen y en cada ventana de cámara (3.3193ms)
+✔ templo: el archivo coincide con el generador (197.8739ms)
+✔ azotea: existe, 960×360 y totalmente opaco (23.4318ms)
+✔ azotea: variedad de color en la imagen y en cada ventana de cámara (3.6542ms)
+✔ azotea: el archivo coincide con el generador (215.4409ms)
+✔ los cuatro fondos son claramente distintos (51.3006ms)
+✔ ningún fondo tiene huecos sin pintar (blanco puro) (20.1362ms)
+✔ BUG-001: trabajador/ es la raíz de un repositorio git válido (156.0251ms)
+✔ PROGRESO.md lista exactamente los 34 criterios del SPEC, sin duplicados (4.0489ms)
+✔ el número de vuelta es el siguiente libre (7.841ms)
+✔ interpreta los totales de node --test y de unittest (2.7012ms)
+✔ el puerto 0 asigna un puerto libre (12.9006ms)
+✔ sirve index.html y módulos JS con el MIME correcto (32.2603ms)
+✔ responde 404 a un recurso inexistente (3.765ms)
+✔ rechaza path traversal y archivos ocultos (14.9287ms)
+✔ manifest: formato y personajes obligatorios (3.5197ms)
+✔ brasa: 15 animaciones, cuadros, duraciones y tamaño de hoja (0.9593ms)
+✔ brasa: cuadros no vacíos, sin recortes y distintos en cada animación (15.9003ms)
+✔ brasa: pies en la fila 103 en las poses de suelo (4.9499ms)
+✔ brasa: agacharse baja, caer termina tendido, golpe y patada se extienden (1.1744ms)
+✔ granito: 15 animaciones, cuadros, duraciones y tamaño de hoja (0.3034ms)
+✔ granito: cuadros no vacíos, sin recortes y distintos en cada animación (14.689ms)
+✔ granito: pies en la fila 103 en las poses de suelo (4.6036ms)
+✔ granito: agacharse baja, caer termina tendido, golpe y patada se extienden (1.1364ms)
+✔ tundra: 15 animaciones, cuadros, duraciones y tamaño de hoja (0.7748ms)
+✔ tundra: cuadros no vacíos, sin recortes y distintos en cada animación (14.5327ms)
+✔ tundra: pies en la fila 103 en las poses de suelo (4.4027ms)
+✔ tundra: agacharse baja, caer termina tendido, golpe y patada se extienden (0.844ms)
+✔ generación determinista y hojas al día (402.7882ms)
+ℹ tests 56
+ℹ suites 0
+ℹ pass 56
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4477.6998
+
+===== Navegador (código de salida 0) =====
+test_detecta_cada_tipo_de_error (test_smoke.PruebaDetector.test_detecta_cada_tipo_de_error) ... ok
+test_carga_sin_errores (test_smoke.PruebaHumo.test_carga_sin_errores) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 6.885s
+
+OK
+
+===== TOTALES =====
+Node: 56 pruebas, 56 pasan, 0 fallan, 0 omitidas -> PASA
+Navegador: 2 pruebas, 2 pasan, 0 fallan, 0 omitidas -> PASA
+Total: 58 pruebas, 58 pasan, 0 fallan, 0 omitidas
+
+VEREDICTO: PASA

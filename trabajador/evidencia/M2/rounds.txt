@@ -1,0 +1,19 @@
+✔ estado inicial serializable (3.421ms)
+✔ secuencia de fases, duraciones y eventos de un combate 2-0 (4.8461ms)
+✔ mejor de 3 con 2-1 (1.9417ms)
+✔ el cronómetro solo baja en la fase pelea y se reinicia cada round (1.008ms)
+✔ a los 99 s gana el mayor porcentaje de vida, no la mayor vida (3.2361ms)
+✔ doble KO y tiempo con igual porcentaje dan un round a cada uno (1.0471ms)
+✔ dos empates seguidos terminan en empate (0.8133ms)
+✔ ninguna combinación de resultados permite un cuarto round (9.7014ms)
+✔ el round siguiente conserva la energía y restablece vida y posición (1.1791ms)
+✔ el perdedor cae (también desde el aire) y el ganador celebra al tocar el suelo (2.5883ms)
+✔ la escena reinicia el combate solo al pulsar Inicio en terminado (2.7947ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 229.6164

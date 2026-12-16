@@ -1,0 +1,12 @@
+✔ cada archivo de assets/ tiene una fila en CREDITS.md con origen, autor y licencia (10.4683ms)
+✔ CREDITS.md no lista archivos que no existen (6.3038ms)
+✔ origen: acepta un script existente en disco y rechaza uno inexistente (0.6102ms)
+✔ origen: acepta una URL https:// y rechaza otros esquemas (0.2846ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 205.6222

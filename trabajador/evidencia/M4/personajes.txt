@@ -1,0 +1,19 @@
+[personajes] Brasa: Boxeo callejero, equilibrada | {"vida":1000,"velocidad":2.2,"salto":9,"fuerza":1,"defensa":1} | ¡Todavía me quedaba fuego para otra!
+[personajes] Tundra: Lucha de agarre, pesado | {"vida":1200,"velocidad":1.5,"salto":7.5,"fuerza":1.25,"defensa":1.2} | El frío no perdona a nadie.
+[personajes] Voltio: Kickboxing veloz | {"vida":850,"velocidad":3,"salto":10,"fuerza":0.9,"defensa":0.85} | Ni me viste llegar.
+[personajes] Marea: Acrobacia aérea | {"vida":900,"velocidad":2.6,"salto":11,"fuerza":0.95,"defensa":0.9} | Fluye o te arrastro.
+[personajes] Granito: Golpeador lento de poder | {"vida":1150,"velocidad":1.4,"salto":7,"fuerza":1.35,"defensa":1.15} | Las montañas no retroceden.
+[personajes] Lince: Artes marciales de garra | {"vida":950,"velocidad":2.8,"salto":10.5,"fuerza":1.05,"defensa":0.9} | Siete vidas y no gasté ninguna.
+[personajes] Ceiba: Capoeira rítmica | {"vida":1000,"velocidad":2.4,"salto":9.5,"fuerza":1,"defensa":1} | Mis raíces aguantan cualquier tormenta.
+[personajes] Obsidiana: Estilo propio oscuro | {"vida":1300,"velocidad":2.2,"salto":9,"fuerza":1.2,"defensa":1.1} | La arena es mía desde antes de que nacieras.
+✔ 8 personajes con nombres únicos, estilo y frase (4.3318ms)
+✔ las estadísticas de los 8 son todas distintas (2.0264ms)
+✔ 7 textos finales distintos, uno por personaje elegible (2.0202ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 196.2435

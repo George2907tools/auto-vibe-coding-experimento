@@ -1,0 +1,23 @@
+# Pruebas de fondos - node --test tests/fondos.test.js
+✔ mercado: existe, 960×360 y totalmente opaco (49.705ms)
+✔ mercado: variedad de color en la imagen y en cada ventana de cámara (9.6769ms)
+✔ mercado: el archivo coincide con el generador (228.1183ms)
+✔ puerto: existe, 960×360 y totalmente opaco (21.5024ms)
+✔ puerto: variedad de color en la imagen y en cada ventana de cámara (3.7516ms)
+✔ puerto: el archivo coincide con el generador (164.2151ms)
+✔ templo: existe, 960×360 y totalmente opaco (22.8603ms)
+✔ templo: variedad de color en la imagen y en cada ventana de cámara (3.1882ms)
+✔ templo: el archivo coincide con el generador (189.6505ms)
+✔ azotea: existe, 960×360 y totalmente opaco (22.4391ms)
+✔ azotea: variedad de color en la imagen y en cada ventana de cámara (10.7782ms)
+✔ azotea: el archivo coincide con el generador (243.9668ms)
+✔ los cuatro fondos son claramente distintos (44.2783ms)
+✔ ningún fondo tiene huecos sin pintar (blanco puro) (20.6225ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1225.8074

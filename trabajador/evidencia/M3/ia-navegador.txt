@@ -1,0 +1,12 @@
+test_combate_contra_la_ia_hasta_el_final_y_revancha (test_ia.PruebaIA.test_combate_contra_la_ia_hasta_el_final_y_revancha) ... ok
+test_ia_contra_ia_usa_especiales (test_ia.PruebaIA.test_ia_contra_ia_usa_especiales) ... ok
+test_nivel_invalido_deja_el_teclado (test_ia.PruebaIA.test_nivel_invalido_deja_el_teclado) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 48.516s
+
+OK
+
+[ia-navegador] IA difícil: {'fase': 'terminado', 'numero': 2, 'faseTick': 0, 'tiempo': 5192, 'victorias': [0, 2], 'ganadoresRound': [1], 'ganador': 1, 'motivo': 'ko'} {'minX': [136.5132018371435, 190.22957484631428], 'maxX': [380, 590.5], 'ataques': [28, 28], 'especiales': ['embestida_glaciar', 'embestida_glaciar', 'embestida_glaciar', 'embestida_glaciar', 'embestida_glaciar', 'embestida_glaciar', 'avalancha', 'embestida_glaciar', 'embestida_glaciar', 'avalancha'], 'vidaMinima': [0, 1068], 'rounds': 2, 'proyectiles': 0}
+
+[ia-navegador] IA contra IA: {'minX': [380, 487.7737934308126], 'maxX': [483.4764199999988, 587.1904272365166], 'ataques': [7, 3], 'especiales': ['embestida_glaciar'], 'vidaMinima': [900, 1029], 'rounds': 1, 'proyectiles': 0}

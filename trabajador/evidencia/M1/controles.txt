@@ -1,0 +1,40 @@
+== node --test tests/teclado.test.js ==
+✔ los predeterminados no repiten teclas ni usan reservadas (7.8281ms)
+✔ cada tecla predeterminada produce el bit de su acción y su jugador (2.9006ms)
+✔ ambos jugadores pulsan varias teclas a la vez (0.9374ms)
+✔ dos teclas de una acción: soltar una no libera la otra (0.6922ms)
+✔ una pulsación corta se ve en exactamente una lectura (0.5741ms)
+✔ blur, liberarTodo y visibilitychange liberan todo (4.3086ms)
+✔ preventDefault solo en teclas asignadas y sin modificadores (0.5992ms)
+✔ reasignar sustituye las teclas, libera estados y persiste (2.1335ms)
+✔ reasignar a una tecla propia de la acción es válido (0.9421ms)
+✔ reasignar rechaza duplicados, reservadas y argumentos inválidos sin cambiar nada (1.3107ms)
+✔ mapa() devuelve una copia profunda (0.5784ms)
+✔ restaurar vuelve a predeterminados y persiste (1.1675ms)
+✔ datos guardados corruptos dan los predeterminados (3.7768ms)
+✔ un almacén que lanza, o ausente, no rompe (0.9687ms)
+✔ si acceder a window.localStorage lanza, se crea igualmente (1.2421ms)
+✔ destruir quita las escuchas y libera todo (0.479ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 244.8968
+node exit=0
+
+== Playwright: tests/browser/test_controles.py ==
+Nota: en headless, traer otra pestana al frente no emite blur; se usa dispatchEvent('blur') en window.
+test_las_flechas_no_desplazan_la_pagina (test_controles.PruebaControles.test_las_flechas_no_desplazan_la_pagina) ... ok
+test_perder_el_foco_no_deja_teclas_pegadas (test_controles.PruebaControles.test_perder_el_foco_no_deja_teclas_pegadas) ... 
+  blur usado: dispatchEvent en window
+ok
+test_reasignar_persiste_tras_dos_recargas (test_controles.PruebaControles.test_reasignar_persiste_tras_dos_recargas) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 11.258s
+
+OK
+browser exit=0

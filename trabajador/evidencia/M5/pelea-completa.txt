@@ -1,0 +1,12 @@
+Pelea completa (M5.2): teclas reales, tiempo real, Versus
+Personajes: brasa contra voltio
+Recorrido: titulo -> menu -> seleccion -> escenarios -> pelea -> resultado -> menu
+Round 1: gana P1 por ko; marcador [1, 0]; vida [1000, 0]
+Round 2: gana P1 por ko; marcador [2, 0]; vida [1000, 0]
+Resultado: gana P1 (brasa)
+Golpes que hicieron daño: 22
+Bloqueos: 1
+Especiales: P1 puno_igneo
+Ataques vistos: P1 puno_igneo, P1 golpe, P1 patada
+Duración: 33.3 s
+Errores (consola, excepciones, peticiones, HTTP >= 400): 0

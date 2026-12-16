@@ -1,0 +1,16 @@
+✔ escalera: 6 rivales sin el jugador y el jefe al final en la azotea (12.5317ms)
+✔ tabla de dificultad completa (0.5613ms)
+✔ flujo: escalera, pelea, resultado, escalera siguiente y final (83.5779ms)
+✔ derrota o empate en Arcade: reintentar la misma pelea o volver al menú (1.8028ms)
+✔ versus: cualquiera de los dos elige revancha, personajes o menú (2.0368ms)
+✔ las teclas sostenidas o aporreadas no saltan la pantalla de resultado (4.8363ms)
+✔ modo directo no cambia de escena y reinicia con Inicio (6.4167ms)
+✔ color alterno distinto y contornos intactos; texto partido en líneas (1.0272ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 341.6575

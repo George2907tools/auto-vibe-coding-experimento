@@ -1,0 +1,33 @@
+===== node --test tests/ui.test.js =====
+✔ la entrada de menú solo marca flancos e ignora lo que ya estaba abajo (3.178ms)
+✔ gestor: el cambio se aplica al terminar el tick y rechaza escenas desconocidas (2.4835ms)
+✔ una tecla sostenida no salta dos pantallas y patada vuelve atrás (1.7553ms)
+✔ Versus: cursores independientes, deshacer, escenario y datos de la pelea (2.5383ms)
+✔ Arcade: solo P1 elige entre 7 y pasa a la escalera con la dificultad pedida (0.9955ms)
+✔ hay 4 escenarios con nombre y las secuencias se muestran con flechas (0.36ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 190.4011
+
+===== unittest tests/browser/test_pantallas.py =====
+test_arcade_ganar_y_pasar_a_la_siguiente (test_pantallas.PruebaPantallas.test_arcade_ganar_y_pasar_a_la_siguiente) ... ok
+test_arcade_perder_contra_el_jefe_y_reintentar (test_pantallas.PruebaPantallas.test_arcade_perder_contra_el_jefe_y_reintentar) ... ok
+test_arcade_vencer_al_jefe_muestra_el_final (test_pantallas.PruebaPantallas.test_arcade_vencer_al_jefe_muestra_el_final) ... ok
+test_los_textos_de_los_finales_caben (test_pantallas.PruebaPantallas.test_los_textos_de_los_finales_caben) ... ok
+test_navegacion_y_versus_completo (test_pantallas.PruebaPantallas.test_navegacion_y_versus_completo) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 140.133s
+
+OK
+[audio] escena=menu {'activo': True, 'musica': 'menu', 'fuentesMusica': 1, 'reproducidos': {'golpe': 0, 'bloqueo': 0, 'especial': 0, 'ko': 0, 'menu': 1}, 'volumen': {'musica': 0.6, 'efectos': 0.8}}
+[audio] escena=pelea {'activo': True, 'musica': 'pelea', 'fuentesMusica': 1, 'reproducidos': {'golpe': 0, 'bloqueo': 0, 'especial': 0, 'ko': 0, 'menu': 16}, 'volumen': {'musica': 0.6, 'efectos': 0.8}}
+[audio] efectos antes {'golpe': 0, 'bloqueo': 0, 'especial': 0, 'ko': 0, 'menu': 16} después {'golpe': 16, 'bloqueo': 0, 'especial': 0, 'ko': 2, 'menu': 16}
+[audio] escena=resultado {'activo': True, 'musica': 'menu', 'fuentesMusica': 1, 'reproducidos': {'golpe': 16, 'bloqueo': 0, 'especial': 0, 'ko': 2, 'menu': 16}, 'volumen': {'musica': 0.6, 'efectos': 0.8}}
+[audio] escena=pelea {'activo': True, 'musica': 'pelea', 'fuentesMusica': 1, 'reproducidos': {'golpe': 16, 'bloqueo': 0, 'especial': 0, 'ko': 2, 'menu': 17}, 'volumen': {'musica': 0.6, 'efectos': 0.8}}
+[audio] escena=menu {'activo': True, 'musica': 'menu', 'fuentesMusica': 1, 'reproducidos': {'golpe': 56, 'bloqueo': 0, 'especial': 0, 'ko': 6, 'menu': 27}, 'volumen': {'musica': 0.6, 'efectos': 0.8}}

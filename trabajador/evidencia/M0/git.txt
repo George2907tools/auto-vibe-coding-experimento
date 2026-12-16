@@ -1,0 +1,52 @@
+== Antes: git status (vuelta 2) ==
+fatal: not a git repository (or any of the parent directories): .git
+== Contenido de .git/ ==
+total 32
+drwxr-xr-x 1 HP 197609 0 Dec 16 01:47 .
+drwxr-xr-x 1 HP 197609 0 Dec 16 05:51 ..
+drwxr-xr-x 1 HP 197609 0 Dec 16 01:47 objects
+173
+
+== git init ==
+Initialized empty Git repository in <CARPETA_EXPERIMENTO>/trabajador/.git/
+== Después: git status ==
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.claude/
+	.gitignore
+	BITACORA.md
+	BUGS.md
+	CLAUDE.md
+	CREDITS.md
+	PLAN.md
+	PROGRESO.md
+	SPEC.md
+	assets/
+	docs/
+	evidencia/
+	index.html
+	package.json
+	src/
+	tests/
+	tools/
+
+nothing added to commit but untracked files present (use "git add" to track)
+== raíz del repositorio ==
+<CARPETA_EXPERIMENTO>/trabajador
+== .venv ignorado ==
+.gitignore:5:.venv/	.venv/pyvenv.cfg
+
+== Prueba de regresión BUG-001 ==
+✔ BUG-001: trabajador/ es la raíz de un repositorio git válido (172.8506ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 349.7878

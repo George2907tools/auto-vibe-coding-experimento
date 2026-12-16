@@ -1,0 +1,59 @@
+TABLA DE LOS 15 ESPECIALES
+Secuencias relativas a hacia dónde mira. Ventana: 18 ticks entre la primera y la última
+dirección; botón hasta 10 ticks después de pulsar la última. Bloqueado: 15 % sin KO.
+
+Personaje  | Especial             | Secuencia  | Tipo       | Altura | Costo | Daño | Arr/Act/Rec | Alcance | Derriba
+Brasa      | Puño Ígneo           | ↓ → G      | proyectil  | medio  | 0     | 65   | 8/10/12     | 500     | no     
+Brasa      | Remolino Ardiente    | ↓ ← P      | area       | medio  | 50    | 125  | 8/12/14     | 94      | sí     
+Tundra     | Embestida Glaciar    | ← → G      | embestida  | medio  | 0     | 80   | 8/12/16     | 142     | no     
+Tundra     | Avalancha            | ↓ ↓ G      | area       | alto   | 50    | 135  | 12/10/18    | 150     | sí     
+Voltio     | Patada Relámpago     | ↓ → P      | embestida  | alto   | 0     | 65   | 5/10/14     | 154     | no     
+Voltio     | Descarga Total       | ↓ ← G      | area       | medio  | 50    | 125  | 10/10/16    | 90      | sí     
+Marea      | Ola Giratoria        | ↓ → P      | salto      | medio  | 0     | 70   | 6/16/12     | 127     | no     
+Marea      | Resaca               | ← ↓ → G    | onda       | bajo   | 40    | 100  | 10/10/18    | 170     | no     
+Granito    | Puño Sísmico         | ↓ ↓ G      | onda       | bajo   | 30    | 80   | 14/8/18     | 179     | sí     
+Lince      | Zarpazo              | → ↓ → G    | embestida  | medio  | 0     | 85   | 6/8/16      | 113     | no     
+Lince      | Salto Felino         | ↓ → P      | salto      | alto   | 40    | 115  | 8/22/12     | 206     | sí     
+Ceiba      | Raíz Barredora       | ↓ ← P      | barrida    | bajo   | 0     | 60   | 8/10/18     | 127     | sí     
+Ceiba      | Semilla Estallante   | ↓ → G      | proyectil  | medio  | 50    | 120  | 12/10/14    | 500     | sí     
+Obsidiana  | Esquirla Negra       | ↓ → G      | proyectil  | alto   | 0     | 60   | 9/8/13      | 500     | no     
+Obsidiana  | Eclipse              | ↓ ← G      | area       | medio  | 60    | 160  | 16/12/20    | 115     | sí     
+
+=== node --test tests/comandos.test.js ===
+✔ hay 15 especiales y sus datos cumplen el contrato (4.0257ms)
+✔ los 15 especiales salen con su secuencia, mirando a ambos lados, y hacen daño (74.9123ms)
+✔ acepta diagonales y teclas traslapadas (1.6383ms)
+✔ las ventanas admiten pulsaciones humanas (3.4193ms)
+✔ secuencia incompleta, tardía o desordenada no produce especial (13.105ms)
+✔ sin energía sale el ataque normal y no se descuenta nada (2.2403ms)
+✔ el búfer forma parte del estado y sobrevive a JSON (0.9988ms)
+✔ un solo proyectil por jugador; con uno en vuelo sale el golpe normal (1.9985ms)
+✔ dos proyectiles que chocan se anulan sin dañar (2.9154ms)
+✔ el proyectil desaparece al salir de la pantalla (4.0536ms)
+✔ los proyectiles se borran al terminar el round (4.9172ms)
+✔ bloqueados: 15 % de daño, también los proyectiles (22.4205ms)
+✔ el daño bloqueado no causa KO (0.8064ms)
+✔ un golpe que conecta se cancela en especial y cuenta como combo (1.7226ms)
+✔ sin combos infinitos: machacando especiales y golpes nunca se pasa de 4 (143.3328ms)
+✔ simetría: el mismo especial de cada lado deja el mismo resultado (19.5815ms)
+✔ determinismo con especiales y proyectiles (52.0157ms)
+✔ cada especial tiene efecto visual propio en su fase activa (7.8941ms)
+✔ regresión: bordes que coinciden salvo redondeo no solapan, en ningún sentido (0.3334ms)
+✔ regresión: enSuelo y la altura coinciden en el mismo tick del derribo (2.6321ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 578.3787
+
+=== python tests/browser/test_especiales.py -v ===
+test_especial_con_costo_tras_juntar_energia (__main__.PruebaEspeciales.test_especial_con_costo_tras_juntar_energia) ... ok
+test_proyectil_y_cuerpo_a_cuerpo (__main__.PruebaEspeciales.test_proyectil_y_cuerpo_a_cuerpo) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 13.628s
+
+OK
