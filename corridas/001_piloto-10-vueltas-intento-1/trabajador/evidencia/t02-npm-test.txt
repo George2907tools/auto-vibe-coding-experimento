@@ -1,0 +1,67 @@
+
+> rudos-pixel-arena@0.1.0 test
+> node --test tests/*.test.js
+
+✔ determinismo: dos generaciones producen archivos byte a byte identicos (12.0394ms)
+✔ los assets del repositorio coinciden con lo que genera el generador (no estan obsoletos) (7.9942ms)
+✔ el validador acepta los assets del repositorio (resultado parcial, 7 de 8 personajes faltan) (520.311ms)
+✔ manifest: formato del PLAN (celda 160x128, hoja 1280x2304, 18 animaciones, filas fijas) (2.533ms)
+✔ regla 2: 10 animaciones obligatorias + 8 extras con frames minimos (2.2982ms)
+✔ regla 3/9: dimensiones de la hoja y ningun pixel opaco en el borde de celda (verificado directamente) (275.6789ms)
+✔ regla 6: frames activos tienen hitbox, todos tienen hurtboxes y las cajas salen del esqueleto (3.0137ms)
+✔ regla 10: el golpe alto alcanza la cabeza agachada (interpretacion de D-020) (2.7342ms)
+✔ animacion: pies en el ancla (sin saltos) en poses de suelo y fall termina tumbada en el suelo (236.8831ms)
+✔ golpe y patada tienen anticipacion, extension y recuperacion (cajas: la hitbox solo en la extension) (2.8064ms)
+✔ negativa regla 2: animacion requerida faltante (485.365ms)
+✔ negativa regla 2: animacion extra faltante (highPunch) y frames insuficientes (548.1614ms)
+✔ negativa regla 3: size distinto del PNG real y archivo inexistente (461.2741ms)
+✔ negativa regla 4: frame vacio (1055.1327ms)
+✔ negativa regla 4: todos los frames identicos (924.5422ms)
+✔ negativa regla 9: pixel opaco en el borde de la celda (3553.6137ms)
+✔ negativa regla 6: frame activo sin hitbox y hitbox en frame no activo (416.2532ms)
+✔ negativa regla 6: frame sin hurtboxes (446.6831ms)
+✔ negativa regla 10: un golpe alto que no llega a la cabeza agachada falla (404.4087ms)
+✔ negativa suelo: una pose de suelo que flota falla (931.8247ms)
+✔ negativa regla 8: archivo sin entrada en CREDITS.md (322.1782ms)
+✔ el repositorio registra los assets generados en CREDITS.md con autor y licencia (0.8965ms)
+✔ el generador FALLA con error claro si una pose se sale del margen de la celda (no recorta) (298.5728ms)
+✔ el generador FALLA tambien por el borde superior (brazos en alto) con mensaje claro (415.3039ms)
+✔ regresion B-002: las poses tumbadas no dejan bufanda ni trenza bajo el suelo ni fuera de la celda (196.3107ms)
+✔ regresion B-003: la regla 10 compara la altura (y) de la cabeza agachada, no la x (410.5035ms)
+✔ existen las carpetas clave (7.0712ms)
+✔ package.json es modulo y tiene los scripts (1.1224ms)
+✔ .gitignore excluye node_modules y no evidencia (1.0394ms)
+✔ index.html: canvas 480x270 interno y favicon explicito (evita 404 de /favicon.ico) (0.8416ms)
+✔ .gitignore excluye .venv/ pero no evidencia/ (1.1237ms)
+✔ helpers e2e: pythonDelEntorno elige ruta por plataforma y da ayuda si falta el venv (75.8708ms)
+✔ crc32 coincide con el vector estandar "123456789" = 0xCBF43926 (3.1716ms)
+✔ ida y vuelta sin perdida (RGBA aleatorio con alfa) (11.1386ms)
+✔ readIHDR devuelve dimensiones y formato (6.1249ms)
+✔ el encoder es determinista (7.5671ms)
+✔ CRC correcto: cada chunk lleva el CRC de tipo+datos (1.2428ms)
+✔ un CRC corrupto se detecta al decodificar (2.7836ms)
+✔ firma invalida y datos truncados se rechazan (3.0716ms)
+✔ el decoder soporta los filtros PNG Sub y Up de otros encoders (1.9461ms)
+✔ PROGRESO.md tiene exactamente los 34 IDs esperados en orden (6.2535ms)
+✔ el texto de cada criterio coincide con SPEC.md (2.3796ms)
+✔ regresion: ambas suites pasan => PASA con subtotales (844.1293ms)
+✔ regresion: navegador con 0 pruebas => FALLA y exit != 0 (583.5081ms)
+✔ regresion: navegador no ejecutable (canal inexistente) => FALLA y exit != 0 (2362.7442ms)
+✔ regresion: la salida va a REGRESION_DIR y no a evidencia/regresion (768.6094ms)
+✔ GET / e /index.html devuelven el HTML con canvas (82.9572ms)
+✔ GET /src/main.js es text/javascript (5.1481ms)
+✔ HEAD no devuelve cuerpo (4.2145ms)
+✔ tipos MIME por extension (28.3193ms)
+✔ 404 para archivos inexistentes (11.2132ms)
+✔ intentos de salir de la raiz no devuelven contenido (13.0896ms)
+✔ .git, node_modules, server y dotfiles no se sirven (7.7113ms)
+✔ metodos distintos de GET/HEAD dan 405 (4.0169ms)
+✔ symlink hacia fuera de la raiz no se sirve (3.8895ms)
+ℹ tests 55
+ℹ suites 0
+ℹ pass 55
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14977.8479

@@ -1,0 +1,13 @@
+✔ fondos: el navegador importa stages.js y carga los 4 fondos sin errores de consola ni de red (7430.793ms)
+✔ KAIRA: el navegador carga kaira.png + kaira.json y dibuja idle en un canvas 480x270 sin errores (7400.0801ms)
+✔ elenco: el navegador carga los 8 personajes y sus efectos sin errores de consola ni de red (9174.8137ms)
+✔ detector: detecta console.error, excepcion no capturada, 404 local y requestfailed (6918.9831ms)
+✔ smoke: el juego abre, el canvas es 480x270, tiene contenido y no hay errores (7024.5527ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9482.0036

@@ -1,0 +1,23 @@
+=== B-004 sin la hurtbox de extremidad: exit 1 (debe ser != 0) ===
+✖ regresion B-004: la extremidad que golpea tiene hurtbox en todos los frames activos de los 4 personajes (1112.9338ms)
+ℹ tests 1
+ℹ pass 0
+ℹ fail 1
+✖ regresion B-004: la extremidad que golpea tiene hurtbox en todos los frames activos de los 4 personajes (1112.9338ms)
+  AssertionError [ERR_ASSERTION]: kaira/punch/1: cubierto 0.00
+
+=== B-005 win antiguo (brazo cercano en alto): exit 1 (debe ser != 0) ===
+✖ regresion B-005: la cara queda a la vista en todos los frames de idle y win (1163.4124ms)
+ℹ tests 1
+ℹ pass 0
+ℹ fail 1
+✖ regresion B-005: la cara queda a la vista en todos los frames de idle y win (1163.4124ms)
+  AssertionError [ERR_ASSERTION]: kaira/win/2: cara tapada (13/16)
+
+=== B-006 special2 sin vista de espalda: exit 1 (debe ser != 0) ===
+✖ regresion B-006: el giro de special2 de KAIRA tiene al menos un frame de espaldas (1126.5ms)
+ℹ tests 1
+ℹ pass 0
+ℹ fail 1
+✖ regresion B-006: el giro de special2 de KAIRA tiene al menos un frame de espaldas (1126.5ms)
+  AssertionError [ERR_ASSERTION]: ningun frame de espaldas

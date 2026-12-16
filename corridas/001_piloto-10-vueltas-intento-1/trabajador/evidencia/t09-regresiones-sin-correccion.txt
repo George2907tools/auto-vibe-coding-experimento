@@ -1,0 +1,10 @@
+== Sin la correccion B-012 (holgura 0) ==
+✖ regresion B-011 y B-012: en la esquina los cuerpos quedan separados y dentro del escenario con todo su ancho (32.4058ms)
+✖ failing tests:
+✖ regresion B-011 y B-012: en la esquina los cuerpos quedan separados y dentro del escenario con todo su ancho (32.4058ms)
+== Sin la correccion B-011 (limite aplicado al centro) ==
+✖ regresion B-011 y B-012: en la esquina los cuerpos quedan separados y dentro del escenario con todo su ancho (15.673ms)
+✖ failing tests:
+✖ regresion B-011 y B-012: en la esquina los cuerpos quedan separados y dentro del escenario con todo su ancho (15.673ms)
+== Con las correcciones ==
+✔ regresion B-011 y B-012: en la esquina los cuerpos quedan separados y dentro del escenario con todo su ancho (83.7063ms)

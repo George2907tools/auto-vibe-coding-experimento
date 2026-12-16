@@ -1,0 +1,14 @@
+✔ audio: Chrome decodifica todos los WAV con decodeAudioData sin errores de consola ni de red (9567.7283ms)
+✔ fondos: el navegador importa stages.js y carga los 4 fondos sin errores de consola ni de red (9799.3817ms)
+✔ KAIRA: el navegador carga kaira.png + kaira.json y dibuja idle en un canvas 480x270 sin errores (10755.5698ms)
+✔ elenco: el navegador carga los 8 personajes y sus efectos sin errores de consola ni de red (12944.9786ms)
+✔ detector: detecta console.error, excepcion no capturada, 404 local y requestfailed (10055.6073ms)
+✔ smoke: el juego abre, el canvas es 480x270, tiene contenido y no hay errores (10146.868ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13432.496

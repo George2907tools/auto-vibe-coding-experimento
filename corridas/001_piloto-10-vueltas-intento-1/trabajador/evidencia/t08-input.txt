@@ -1,0 +1,39 @@
+T-08 entrada (M1.2) - 2026-12-16T07:10:02Z
+$ node --test --test-reporter=spec tests/bindings.test.js tests/inputBuffer.test.js tests/pureza.test.js
+✔ defaults: P1 WASD + F/G, P2 flechas + K/L, Esc y Enter (5.5206ms)
+✔ resolver: ambos jugadores a la vez, sin mezclarse (0.9587ms)
+✔ resolver: izquierda+derecha y arriba+abajo son neutro (0.5364ms)
+✔ asignar: cualquier accion de ambos jugadores, sin modificar el original (1.3319ms)
+✔ asignar: detecta conflictos (mismo jugador, el otro y las globales) e intercambia si se pide (0.8859ms)
+✔ asignar: rechaza teclas reservadas y acciones inexistentes (0.51ms)
+✔ ajustes: la reasignacion persiste, conserva otros campos y restaurar vuelve a los defaults (1.4545ms)
+✔ ajustes: datos danados => defaults sin fallar (1.5293ms)
+✔ ajustes: sin acceso al almacen (lanza al acceder, leer o escribir) sigue funcionando en memoria (1.3603ms)
+✔ teclado: una pulsacion entre dos pasos no se pierde y dura un solo paso (3.5061ms)
+✔ teclado: blur y pestana oculta sueltan todas las teclas (1.0288ms)
+✔ teclado: preventDefault solo en teclas del juego y nunca con Ctrl, Alt o Meta (1.0734ms)
+✔ teclado: usa las teclas vigentes tras reasignar (0.5305ms)
+✔ direcciones relativas a hacia donde mira (4.5797ms)
+✔ flancos: pulso solo en el paso en que se pulsa (0.6731ms)
+✔ historial acotado y ventana de entradas recientes (0.8079ms)
+✔ los modulos puros no referencian DOM, canvas ni audio y se importan en Node (42.4892ms)
+✔ el detector de pureza detecta usos prohibidos e ignora comentarios (0.7223ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 244.1193
+
+$ e2e con teclas reales
+✔ juego con teclado: dos jugadores, salto, agachado, volteo, limites, foco y teclas reasignables (24896.2205ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 25103.7798

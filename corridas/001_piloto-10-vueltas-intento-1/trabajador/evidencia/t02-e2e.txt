@@ -1,0 +1,11 @@
+✔ KAIRA: el navegador carga kaira.png + kaira.json y dibuja idle en un canvas 480x270 sin errores (4976.1073ms)
+✔ detector: detecta console.error, excepcion no capturada, 404 local y requestfailed (4558.391ms)
+✔ smoke: el juego abre, el canvas es 480x270, tiene contenido y no hay errores (4578.0212ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5240.2004

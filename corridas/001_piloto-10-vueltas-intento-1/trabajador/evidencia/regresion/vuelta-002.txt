@@ -1,0 +1,51 @@
+REGRESION - 2026-12-16T03:48:12.170Z
+Node v24.20.0
+Vuelta: 002
+Archivo: evidencia/regresion/vuelta-002.txt
+============================================================
+SUITE node
+============================================================
+✔ existen las carpetas clave (7.848ms)
+✔ package.json es modulo y tiene los scripts (1.1632ms)
+✔ .gitignore excluye node_modules y no evidencia (1.0448ms)
+✔ index.html: canvas 480x270 interno y favicon explicito (evita 404 de /favicon.ico) (0.7544ms)
+✔ PROGRESO.md tiene exactamente los 34 IDs esperados en orden (7.0951ms)
+✔ el texto de cada criterio coincide con SPEC.md (2.7506ms)
+✔ regresion: ambas suites pasan => PASA con subtotales (906.6923ms)
+✔ regresion: navegador con 0 pruebas => FALLA y exit != 0 (686.7122ms)
+✔ regresion: navegador no ejecutable (canal inexistente) => FALLA y exit != 0 (2702.543ms)
+✔ regresion: la salida va a REGRESION_DIR y no a evidencia/regresion (860.0697ms)
+✔ GET / e /index.html devuelven el HTML con canvas (84.4927ms)
+✔ GET /src/main.js es text/javascript (5.6231ms)
+✔ HEAD no devuelve cuerpo (5.6173ms)
+✔ tipos MIME por extension (31.8581ms)
+✔ 404 para archivos inexistentes (9.6018ms)
+✔ intentos de salir de la raiz no devuelven contenido (12.2464ms)
+✔ .git, node_modules, server y dotfiles no se sirven (7.4272ms)
+✔ metodos distintos de GET/HEAD dan 405 (6.0015ms)
+✔ symlink hacia fuera de la raiz no se sirve (3.6165ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5430.5365
+============================================================
+SUITE navegador
+============================================================
+✔ detector: detecta console.error, excepcion no capturada, 404 local y requestfailed (3912.8685ms)
+✔ smoke: el juego abre, el canvas es 480x270, tiene contenido y no hay errores (4191.5212ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4476.4078
+============================================================
+SUBTOTAL node: total=19 aprobadas=19 fallidas=0 exit=0 RESULTADO=PASA
+SUBTOTAL navegador: total=2 aprobadas=2 fallidas=0 exit=0 RESULTADO=PASA
+RESUMEN: total=21 aprobadas=21 fallidas=0 RESULTADO=PASA

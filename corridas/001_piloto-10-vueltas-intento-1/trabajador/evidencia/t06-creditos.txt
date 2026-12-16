@@ -1,0 +1,78 @@
+CREDITOS (T-06): archivo de assets/ -> entrada de CREDITS.md (URL | autor | licencia)
+
+OK    assets/backgrounds/azotea-cielo.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/azotea.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/azotea-lejos.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/azotea.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/azotea-medio.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/azotea.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/azotea-suelo.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/azotea.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/cantera-cielo.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/cantera.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/cantera-lejos.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/cantera.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/cantera-medio.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/cantera.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/cantera-suelo.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/cantera.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/ciudadela-cielo.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/ciudadela.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/ciudadela-lejos.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/ciudadela.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/ciudadela-medio.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/ciudadela.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/ciudadela-suelo.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/ciudadela.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/mercado-cielo.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/mercado.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/mercado-lejos.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/mercado.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/mercado-medio.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/mercado.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/backgrounds/mercado-suelo.png -> scripts/gen/build.js (con scripts/gen/stages.js, stages/mercado.js, pintura.js, src/data/stages.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/manifest.json -> scripts/gen/build.js | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/music/menu.wav -> scripts/gen/build.js (con scripts/gen/audio.js, music.js, synth.js, wav.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/music/pelea.wav -> scripts/gen/build.js (con scripts/gen/audio.js, music.js, synth.js, wav.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sfx/bloqueo.wav -> scripts/gen/build.js (con scripts/gen/audio.js, sfx.js, synth.js, wav.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sfx/campana.wav -> scripts/gen/build.js (con scripts/gen/audio.js, sfx.js, synth.js, wav.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sfx/confirmar.wav -> scripts/gen/build.js (con scripts/gen/audio.js, sfx.js, synth.js, wav.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sfx/especial.wav -> scripts/gen/build.js (con scripts/gen/audio.js, sfx.js, synth.js, wav.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sfx/golpe-fuerte.wav -> scripts/gen/build.js (con scripts/gen/audio.js, sfx.js, synth.js, wav.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sfx/golpe.wav -> scripts/gen/build.js (con scripts/gen/audio.js, sfx.js, synth.js, wav.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sfx/ko.wav -> scripts/gen/build.js (con scripts/gen/audio.js, sfx.js, synth.js, wav.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sfx/menu.wav -> scripts/gen/build.js (con scripts/gen/audio.js, sfx.js, synth.js, wav.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sfx/salto.wav -> scripts/gen/build.js (con scripts/gen/audio.js, sfx.js, synth.js, wav.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/ascua.json -> scripts/gen/build.js (con scripts/gen/chars/ascua.js, skeleton.js, poses.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/ascua.png -> scripts/gen/build.js (con scripts/gen/chars/ascua.js, skeleton.js, poses.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/ceiba.json -> scripts/gen/build.js (con scripts/gen/chars/ceiba.js, skeleton.js, poses.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/ceiba.png -> scripts/gen/build.js (con scripts/gen/chars/ceiba.js, skeleton.js, poses.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-ascua-bola.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-ascua-bola.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-ascua-estela.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-ascua-estela.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-block-spark.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-block-spark.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-ceiba-raiz.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-ceiba-raiz.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-ceiba-savia.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-ceiba-savia.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-hit-spark.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-hit-spark.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-kaira-rafaga.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-kaira-rafaga.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-obsidio-cupula.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-obsidio-cupula.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-obsidio-lanza.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-obsidio-lanza.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-ofira-muda.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-ofira-muda.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-polvo.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-polvo.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-teo-voltio.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-teo-voltio.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-tolo-onda.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-tolo-onda.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-tuerca-iman.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-tuerca-iman.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-tuerca-piston.json -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/fx-tuerca-piston.png -> scripts/gen/build.js (con scripts/gen/fx.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/kaira.json -> scripts/gen/build.js (con scripts/gen/chars/kaira.js, skeleton.js, poses.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/kaira.png -> scripts/gen/build.js (con scripts/gen/chars/kaira.js, skeleton.js, poses.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/obsidio.json -> scripts/gen/build.js (con scripts/gen/chars/obsidio.js, skeleton.js, poses.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/obsidio.png -> scripts/gen/build.js (con scripts/gen/chars/obsidio.js, skeleton.js, poses.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/ofira.json -> scripts/gen/build.js (con scripts/gen/chars/ofira.js, skeleton.js, poses.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/ofira.png -> scripts/gen/build.js (con scripts/gen/chars/ofira.js, skeleton.js, poses.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/teo.json -> scripts/gen/build.js (con scripts/gen/chars/teo.js, skeleton.js, poses.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/teo.png -> scripts/gen/build.js (con scripts/gen/chars/teo.js, skeleton.js, poses.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/tolo.json -> scripts/gen/build.js (con scripts/gen/chars/tolo.js, skeleton.js, poses.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/tolo.png -> scripts/gen/build.js (con scripts/gen/chars/tolo.js, skeleton.js, poses.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/tuerca.json -> scripts/gen/build.js (con scripts/gen/chars/tuerca.js, skeleton.js, poses.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+OK    assets/sprites/tuerca.png -> scripts/gen/build.js (con scripts/gen/chars/tuerca.js, skeleton.js, poses.js, raster.js, png.js) | Proyecto RUDOS (generado por script) | CC0-1.0
+
+archivos: 74; errores: 0

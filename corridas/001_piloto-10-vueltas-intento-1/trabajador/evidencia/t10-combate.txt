@@ -1,0 +1,191 @@
+MATRIZ (8 x 8 personajes x 4 combinaciones jugador/lado = 256 casos por celda; en el aire, 10 alturas por caso)
+
+punch        x pie                 hit: 256
+punch        x pieBloqueando       block: 256
+punch        x agachado            hit: 256
+punch        x agachadoBloqueando  block: 256
+punch        x aire                hit: 256
+kick         x pie                 hit: 256
+kick         x pieBloqueando       block: 256
+kick         x agachado            hit: 256
+kick         x agachadoBloqueando  block: 256
+kick         x aire                hit: 256
+highPunch    x pie                 hit: 256
+highPunch    x pieBloqueando       block: 256
+highPunch    x agachado            hit: 256
+highPunch    x agachadoBloqueando  hit: 256
+highPunch    x aire                hit: 256
+crouchPunch  x pie                 hit: 256
+crouchPunch  x pieBloqueando       hit: 256
+crouchPunch  x agachado            hit: 256
+crouchPunch  x agachadoBloqueando  block: 256
+crouchPunch  x aire                sin contacto: 256
+crouchKick   x pie                 hit: 256
+crouchKick   x pieBloqueando       hit: 256
+crouchKick   x agachado            hit: 256
+crouchKick   x agachadoBloqueando  block: 256
+crouchKick   x aire                sin contacto: 256
+jumpKick     x pie                 hit: 256
+jumpKick     x pieBloqueando       block: 256
+jumpKick     x agachado            hit: 256
+jumpKick     x agachadoBloqueando  hit: 256
+jumpKick     x aire                hit: 256
+
+DATOS BASE (pasos de 1/60 s; dano antes del multiplicador del personaje)
+golpe        altura  inicio  activo  recup   dano    aturd   bloq    retro   pausa   
+punch        mid     5       4       9       40      16      10      12      5       
+kick         mid     9       5       15      70      21      14      20      7       
+highPunch    high    18      6       20      90      26      16      22      9       
+crouchPunch  low     5       4       10      35      15      9       10      5       
+crouchKick   low     10      5       22      65      derriba 14      16      8       
+jumpKick     air     6       16      8       65      20      14      16      7       
+
+POR PERSONAJE (dano ya multiplicado)
+
+KAIRA (dano x0.9)
+  punch        mid     5       4       9       36      16      10      12      5       
+  kick         mid     7       5       12      63      21      14      20      7       
+  highPunch    high    18      6       20      81      26      16      22      9       
+  crouchPunch  low     5       4       10      32      15      9       10      5       
+  crouchKick   low     10      5       22      59      derriba 14      16      8       
+  jumpKick     air     6       19      8       59      20      14      16      7       
+
+TOLO MAZA (dano x1.25)
+  punch        mid     7       4       12      50      16      10      18      7       
+  kick         mid     11      5       18      88      21      14      26      9       
+  highPunch    high    20      6       23      113     26      16      28      11      
+  crouchPunch  low     7       4       13      44      15      9       16      7       
+  crouchKick   low     12      5       25      81      derriba 14      22      10      
+  jumpKick     air     8       16      11      81      20      14      22      9       
+
+TEO CHISPA (dano x0.95)
+  punch        mid     4       4       6       38      16      10      12      5       
+  kick         mid     9       5       15      67      21      14      20      7       
+  highPunch    high    16      6       20      86      26      16      22      9       
+  crouchPunch  low     4       4       7       33      15      9       10      5       
+  crouchKick   low     10      5       22      62      derriba 14      16      8       
+  jumpKick     air     6       16      8       62      20      14      16      7       
+
+OFIRA (dano x1)
+  punch        mid     5       4       9       40      16      10      12      5       
+  kick         mid     9       5       15      70      21      14      20      7       
+  highPunch    high    18      6       20      90      26      16      22      9       
+  crouchPunch  low     4       5       10      35      15      9       10      5       
+  crouchKick   low     8       7       22      65      derriba 14      16      8       
+  jumpKick     air     6       16      8       65      20      14      16      7       
+
+DON CEIBA (dano x1.05)
+  punch        mid     5       4       7       42      16      8       16      5       
+  kick         mid     9       5       13      74      21      12      24      7       
+  highPunch    high    18      6       18      95      26      14      26      9       
+  crouchPunch  low     5       4       8       37      15      7       14      5       
+  crouchKick   low     10      5       20      68      derriba 12      20      8       
+  jumpKick     air     6       16      6       68      20      12      20      7       
+
+ASCUA (dano x1.1)
+  punch        mid     5       4       9       44      18      10      12      5       
+  kick         mid     8       5       15      77      23      14      20      7       
+  highPunch    high    18      6       20      99      28      16      22      9       
+  crouchPunch  low     5       4       10      39      17      9       10      5       
+  crouchKick   low     10      5       22      72      derriba 14      16      8       
+  jumpKick     air     6       16      8       72      22      14      16      7       
+
+TUERCA (dano x1.15)
+  punch        mid     7       6       9       46      16      10      12      5       
+  kick         mid     11      7       15      81      21      14      20      7       
+  highPunch    high    20      8       20      103     26      16      22      9       
+  crouchPunch  low     7       6       10      40      15      9       10      5       
+  crouchKick   low     12      7       22      75      derriba 14      16      8       
+  jumpKick     air     8       18      8       75      20      14      16      7       
+
+OBSIDIO (dano x1.3)
+  punch        mid     6       4       9       52      16      10      15      7       
+  kick         mid     10      5       15      91      21      14      23      9       
+  highPunch    high    19      6       20      117     26      16      25      11      
+  crouchPunch  low     6       4       10      46      15      9       13      7       
+  crouchKick   low     11      5       22      85      derriba 14      19      10      
+  jumpKick     air     7       16      8       85      20      14      19      9       
+
+SEPARACION DE CONTACTO (px desde el ancla): frente de la cabeza en idle, semiancho de pie y agachado
+  kaira     cabeza 18   de pie 19   agachado 17
+  tolo      cabeza 26   de pie 27   agachado 23
+  teo       cabeza 20   de pie 21   agachado 18
+  ofira     cabeza 32   de pie 33   agachado 17
+  ceiba     cabeza 31   de pie 32   agachado 17
+  ascua     cabeza 13   de pie 18   agachado 18
+  tuerca    cabeza 13   de pie 19   agachado 19
+  obsidio   cabeza 19   de pie 23   agachado 23
+
+ALCANCE: mayor distancia entre centros (px) a la que el golpe toca a un rival de pie en idle (min-max entre los 8 rivales)
+         punch        kick         highPunch    crouchPunch  crouchKick   jumpKick     
+kaira    54-75        63-83        66-77        57-74        68-87        70-90        
+tolo     79-91        63-80        78-94        69-88        56-75        66-80        
+teo      59-80        61-81        68-79        60-77        66-85        68-88        
+ofira    70-88        70-90        75-91        63-80        71-90        73-93        
+ceiba    67-85        67-79        85-98        63-80        64-83        74-87        
+ascua    52-74        61-81        64-75        55-72        66-85        68-88        
+tuerca   53-78        68-80        68-79        58-77        64-83        66-86        
+obsidio  61-86        64-87        77-89        68-87        72-91        75-95        
+
+=== node --test tests/combat.test.js tests/collision.test.js ===
+✔ aMundo refleja la caja segun la orientacion y solape ignora el roce (7.203ms)
+✔ las cajas son las del frame vigente, reflejadas; la hitbox solo en frames activos (16.527ms)
+✔ tumbado, levantandose o fuera de combate no tiene hurtboxes (0.6379ms)
+✔ regresion B-013: en contacto las cabezas no se tapan en idle (64 cruces, todos los frames) (631.9862ms)
+✔ regresion B-013: en el juego los dos cuerpos se detienen a la distancia nueva; con un golpe no se redibuja (4.5651ms)
+✔ efectos: chispas y polvo por evento, caducan, y la sacudida no sale del escenario (8.3241ms)
+✔ sombra: mas pequena y tenue cuanto mas alto (0.6822ms)
+✔ matriz highPunch x pie => golpea (64 cruces, ambas orientaciones) (269.6592ms)
+✔ matriz highPunch x pieBloqueando => bloqueado (64 cruces, ambas orientaciones) (200.2537ms)
+✔ matriz highPunch x agachado => golpea (64 cruces, ambas orientaciones) (229.4774ms)
+✔ matriz highPunch x agachadoBloqueando => golpea (64 cruces, ambas orientaciones) (178.6813ms)
+✔ matriz highPunch x aire => golpea (64 cruces, ambas orientaciones) (389.7126ms)
+✔ matriz punch x pie => golpea (64 cruces, ambas orientaciones) (85.0234ms)
+✔ matriz punch x pieBloqueando => bloqueado (64 cruces, ambas orientaciones) (87.6916ms)
+✔ matriz punch x agachado => golpea (64 cruces, ambas orientaciones) (85.0353ms)
+✔ matriz punch x agachadoBloqueando => bloqueado (64 cruces, ambas orientaciones) (103.1379ms)
+✔ matriz punch x aire => golpea (64 cruces, ambas orientaciones) (158.0513ms)
+✔ matriz kick x pie => golpea (64 cruces, ambas orientaciones) (94.1387ms)
+✔ matriz kick x pieBloqueando => bloqueado (64 cruces, ambas orientaciones) (111.6509ms)
+✔ matriz kick x agachado => golpea (64 cruces, ambas orientaciones) (111.309ms)
+✔ matriz kick x agachadoBloqueando => bloqueado (64 cruces, ambas orientaciones) (98.2057ms)
+✔ matriz kick x aire => golpea (64 cruces, ambas orientaciones) (187.9312ms)
+✔ matriz crouchKick x pie => golpea (64 cruces, ambas orientaciones) (145.0954ms)
+✔ matriz crouchKick x pieBloqueando => golpea (64 cruces, ambas orientaciones) (140.4173ms)
+✔ matriz crouchKick x agachado => golpea (64 cruces, ambas orientaciones) (118.5558ms)
+✔ matriz crouchKick x agachadoBloqueando => bloqueado (64 cruces, ambas orientaciones) (75.4486ms)
+✔ matriz crouchKick x aire => sin contacto (64 cruces, ambas orientaciones) (79.2086ms)
+✔ matriz crouchPunch x pie => golpea (64 cruces, ambas orientaciones) (86.655ms)
+✔ matriz crouchPunch x pieBloqueando => golpea (64 cruces, ambas orientaciones) (83.1851ms)
+✔ matriz crouchPunch x agachado => golpea (64 cruces, ambas orientaciones) (68.5178ms)
+✔ matriz crouchPunch x agachadoBloqueando => bloqueado (64 cruces, ambas orientaciones) (69.5645ms)
+✔ matriz crouchPunch x aire => sin contacto (64 cruces, ambas orientaciones) (70.3797ms)
+✔ matriz jumpKick x pie => golpea (64 cruces, ambas orientaciones) (122.725ms)
+✔ matriz jumpKick x pieBloqueando => bloqueado (64 cruces, ambas orientaciones) (62.3707ms)
+✔ matriz jumpKick x agachado => golpea (64 cruces, ambas orientaciones) (83.4875ms)
+✔ matriz jumpKick x agachadoBloqueando => golpea (64 cruces, ambas orientaciones) (62.197ms)
+✔ matriz jumpKick x aire => golpea (64 cruces, ambas orientaciones) (109.7184ms)
+✔ highPunch alcanza la cabeza del agachado (bloqueando o no) con los 8 personajes (8.2352ms)
+✔ datos: seis golpes, fases y frames del sprite coherentes para los 8 personajes (2.6005ms)
+✔ el motor dibuja el frame de la fase y la hitbox solo existe en la fase activa (9.3869ms)
+✔ mantener el boton no repite; el ataque interrumpe el movimiento y no se puede actuar durante el (1.4739ms)
+✔ un golpe impacta una sola vez aunque las cajas sigan solapadas (6.7563ms)
+✔ whiff: un golpe al aire lo anuncia una sola vez y no cambia la vida (0.6335ms)
+✔ golpes simultaneos: ambos reciben y no hay ventaja del jugador 1 (9.6569ms)
+✔ retroceso: empuja al defensor; contra la pared el retroceso pasa al atacante (8.4565ms)
+✔ barrido: derriba; el caido es invulnerable hasta levantarse y recupera el control al terminar getup (7.5474ms)
+✔ golpeado en el aire: cae y termina en el suelo (5.0257ms)
+✔ vida 0: nunca negativa, evento ko y queda en el suelo (5.6663ms)
+✔ bloqueo cuando el rival cruza de lado: "atras" cambia con la posicion (1.7994ms)
+✔ en guardia no se camina hacia atras; sin ataque cerca, atras camina (0.7362ms)
+✔ todos los golpes alcanzan a un rival en contacto en los 64 cruces (49.2387ms)
+✔ fuzz con ataques (48000 pasos): nadie atrapado, sin NaN, vida valida y determinista (872.4723ms)
+✔ constantes usadas por la matriz: cuerpos de los 8 (0.3138ms)
+ℹ tests 53
+ℹ suites 0
+ℹ pass 53
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5020.205

@@ -1,0 +1,39 @@
+VALIDADOR DE ASSETS
+raiz: <CARPETA_EXPERIMENTO>\trabajador
+INFO     regla 10: 64 pares revisados; cabeza agachada mas baja = ceiba (y -65..-47); highPunch cubre kaira y -86..-49; tolo y -73..-29; teo y -84..-46; ofira y -81..-38; ceiba y -97..-49; ascua y -84..-47; tuerca y -87..-45; obsidio y -82..-45
+INFO     regla 5: kaira vs tolo: silueta 57 %, color 100 %
+INFO     regla 5: kaira vs teo: silueta 48 %, color 100 %
+INFO     regla 5: kaira vs ofira: silueta 68 %, color 100 %
+INFO     regla 5: kaira vs ceiba: silueta 64 %, color 100 %
+INFO     regla 5: kaira vs ascua: silueta 38 %, color 100 %
+INFO     regla 5: kaira vs tuerca: silueta 41 %, color 100 %
+INFO     regla 5: kaira vs obsidio: silueta 52 %, color 100 %
+INFO     regla 5: tolo vs teo: silueta 46 %, color 100 %
+INFO     regla 5: tolo vs ofira: silueta 46 %, color 100 %
+INFO     regla 5: tolo vs ceiba: silueta 55 %, color 100 %
+INFO     regla 5: tolo vs ascua: silueta 54 %, color 100 %
+INFO     regla 5: tolo vs tuerca: silueta 58 %, color 100 %
+INFO     regla 5: tolo vs obsidio: silueta 47 %, color 100 %
+INFO     regla 5: teo vs ofira: silueta 60 %, color 100 %
+INFO     regla 5: teo vs ceiba: silueta 52 %, color 100 %
+INFO     regla 5: teo vs ascua: silueta 49 %, color 100 %
+INFO     regla 5: teo vs tuerca: silueta 47 %, color 100 %
+INFO     regla 5: teo vs obsidio: silueta 54 %, color 100 %
+INFO     regla 5: ofira vs ceiba: silueta 61 %, color 100 %
+INFO     regla 5: ofira vs ascua: silueta 62 %, color 100 %
+INFO     regla 5: ofira vs tuerca: silueta 69 %, color 100 %
+INFO     regla 5: ofira vs obsidio: silueta 55 %, color 100 %
+INFO     regla 5: ceiba vs ascua: silueta 66 %, color 100 %
+INFO     regla 5: ceiba vs tuerca: silueta 62 %, color 100 %
+INFO     regla 5: ceiba vs obsidio: silueta 69 %, color 100 %
+INFO     regla 5: ascua vs tuerca: silueta 43 %, color 100 %
+INFO     regla 5: ascua vs obsidio: silueta 55 %, color 100 %
+INFO     regla 5: tuerca vs obsidio: silueta 53 %, color 100 %
+INFO     regla 5: 28 pares revisados; par mas parecido: kaira vs ascua (silueta 38 %, color 100 %)
+INFO     personajes: 8 de 8
+INFO     frames revisados: 596
+PENDIENTE regla 1: 0 de 4 escenarios (T-04)
+PENDIENTE reglas 1 y 7: sin SFX ni musica (T-05)
+errores: 0
+SPRITES (M0.1): 8 personajes sin errores; 901 pies apoyados comprobados
+RESULTADO: PARCIAL - lo generado es valido; faltan fondos y audio (M0.2-M0.4)

@@ -1,0 +1,12 @@
+✔ KAIRA: el navegador carga kaira.png + kaira.json y dibuja idle en un canvas 480x270 sin errores (6538.0134ms)
+✔ elenco: el navegador carga los 4 personajes y sus efectos sin errores de consola ni de red (7177.9727ms)
+✔ detector: detecta console.error, excepcion no capturada, 404 local y requestfailed (6122.4114ms)
+✔ smoke: el juego abre, el canvas es 480x270, tiene contenido y no hay errores (6182.5684ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7484.5656

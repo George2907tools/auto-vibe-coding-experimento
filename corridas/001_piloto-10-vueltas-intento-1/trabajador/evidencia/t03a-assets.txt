@@ -1,0 +1,16 @@
+VALIDADOR DE ASSETS
+raiz: <CARPETA_EXPERIMENTO>\trabajador
+INFO     regla 10: 16 pares; cabeza agachada mas baja = tolo (y -71..-49); highPunch cubre kaira y -86..-49; tolo y -76..-32; ofira y -81..-38; tuerca y -88..-46
+INFO     regla 5: kaira vs tolo: silueta 57 %, color 100 %
+INFO     regla 5: kaira vs ofira: silueta 69 %, color 100 %
+INFO     regla 5: kaira vs tuerca: silueta 42 %, color 100 %
+INFO     regla 5: tolo vs ofira: silueta 47 %, color 100 %
+INFO     regla 5: tolo vs tuerca: silueta 58 %, color 100 %
+INFO     regla 5: ofira vs tuerca: silueta 69 %, color 100 %
+INFO     personajes: 4 de 8 (faltan 4 de 8 personajes)
+INFO     frames revisados: 295
+PENDIENTE regla 1: faltan 4 de 8 personajes (T-03B)
+PENDIENTE regla 1: 0 de 4 escenarios (T-04)
+PENDIENTE reglas 1 y 7: sin SFX ni musica (T-05)
+errores: 0
+RESULTADO: PARCIAL - lo generado es valido; faltan assets, M0.1 NO se declara cumplido

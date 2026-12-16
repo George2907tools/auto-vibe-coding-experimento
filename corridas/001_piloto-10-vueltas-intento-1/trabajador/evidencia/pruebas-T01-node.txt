@@ -1,0 +1,31 @@
+
+> rudos-pixel-arena@0.1.0 test
+> node --test tests/*.test.js
+
+✔ existen las carpetas clave (7.1417ms)
+✔ package.json es modulo y tiene los scripts (1.1418ms)
+✔ .gitignore excluye node_modules y no evidencia (1.079ms)
+✔ index.html: canvas 480x270 interno y favicon explicito (evita 404 de /favicon.ico) (0.8385ms)
+✔ PROGRESO.md tiene exactamente los 34 IDs esperados en orden (6.9247ms)
+✔ el texto de cada criterio coincide con SPEC.md (2.4294ms)
+✔ regresion: ambas suites pasan => PASA con subtotales (926.3583ms)
+✔ regresion: navegador con 0 pruebas => FALLA y exit != 0 (733.7276ms)
+✔ regresion: navegador no ejecutable (canal inexistente) => FALLA y exit != 0 (2819.6367ms)
+✔ regresion: la salida va a REGRESION_DIR y no a evidencia/regresion (852.1441ms)
+✔ GET / e /index.html devuelven el HTML con canvas (86.1323ms)
+✔ GET /src/main.js es text/javascript (5.0692ms)
+✔ HEAD no devuelve cuerpo (4.7207ms)
+✔ tipos MIME por extension (31.0878ms)
+✔ 404 para archivos inexistentes (7.671ms)
+✔ intentos de salir de la raiz no devuelven contenido (13.9737ms)
+✔ .git, node_modules, server y dotfiles no se sirven (8.2731ms)
+✔ metodos distintos de GET/HEAD dan 405 (4.9153ms)
+✔ symlink hacia fuera de la raiz no se sirve (4.1819ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5598.238

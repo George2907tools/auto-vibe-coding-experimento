@@ -1,0 +1,15 @@
+{
+  "name": "rudos-pixel-arena",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "RUDOS: Pixel Arena - juego de peleas 2D en el navegador",
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --test tests/*.test.js",
+    "e2e": "node --test --test-concurrency=1 tests/e2e/*.test.js",
+    "regresion": "node scripts/regresion.js",
+    "assets": "node scripts/gen/build.js",
+    "validar-assets": "node scripts/validar-assets.js"
+  }
+}

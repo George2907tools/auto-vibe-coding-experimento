@@ -1,0 +1,55 @@
+T-09 movimiento y camara (M1.3, M1.4) - 2026-12-16T07:10:28Z
+$ node --test --test-reporter=spec tests/movement.test.js tests/camera.test.js
+✔ objetivo: punto medio acotado a 0..480 (2.6434ms)
+✔ sigue con suavidad y termina en el objetivo (1.155ms)
+✔ nunca deja a un luchador fuera de la pantalla aunque vaya retrasada (0.738ms)
+cobertura del fuzz: {"pared":5166,"pantalla":6743,"cruces":62,"contacto":12429,"ambosEnAire":1846}
+✔ los 8 personajes: nombre, estilo, frase y estadisticas distintas (2.3902ms)
+✔ caminar adelante y atras a la velocidad de cada personaje (21.0916ms)
+✔ agacharse y levantarse: no se mueve y sus cajas bajan (5.072ms)
+✔ salto vertical, adelante y atras segun el salto de cada personaje (21.3617ms)
+✔ en el aire no se cambia de direccion, no se agacha ni se re-salta (1.1331ms)
+✔ todos pueden saltar sobre cualquiera: se cruzan, conservan orientacion en el aire y voltean al caer (57.4221ms)
+✔ los cuerpos se empujan y no se enciman (11.886ms)
+✔ contra las esquinas: empujando nadie atraviesa la pared (11.9802ms)
+✔ caer sobre el rival (tambien arrinconado) separa sin atravesar paredes ni vibrar (11.3057ms)
+✔ regresion B-011 y B-012: en la esquina los cuerpos quedan separados y dentro del escenario con todo su ancho (30.0812ms)
+✔ justo encima del rival (misma x): se separan sin tirones (1.2897ms)
+✔ limite de pantalla: en bordes opuestos ninguno puede alejarse mas (8.3193ms)
+✔ fuzz: 40000 pasos con semilla fija respetan limites y separacion; es determinista (618.1075ms)
+✔ el estado es serializable y una copia evoluciona igual (3.5127ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1060.0413
+
+Medido en simulacion (60 pasos/s):
+personaje | adelante px/paso | adelante px/s | atras px/s | altura salto px | duracion salto pasos | avance salto adelante px | ancho cuerpo px
+kaira | 2.71 | 162.50 | 121.88 | 126.44 | 45 | 178.13 | 34
+tolo | 1.73 | 104.00 | 78.00 | 93.47 | 39 | 98.80 | 46
+teo | 2.49 | 149.50 | 112.12 | 110.00 | 42 | 152.95 | 36
+ofira | 2.38 | 143.00 | 107.25 | 121.00 | 44 | 153.27 | 34
+ceiba | 1.95 | 117.00 | 87.75 | 99.00 | 40 | 114.00 | 34
+ascua | 2.27 | 136.50 | 102.38 | 115.44 | 43 | 142.97 | 36
+tuerca | 1.84 | 110.50 | 82.88 | 87.99 | 38 | 102.28 | 38
+obsidio | 2.06 | 123.50 | 92.62 | 104.45 | 41 | 123.34 | 46
+
+$ e2e con teclas reales
+✔ juego con teclado: dos jugadores, salto, agachado, volteo, limites, foco y teclas reasignables (24837.5335ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 25054.5851
+
+$ npm test (suite completa)
+ℹ tests 174
+ℹ pass 174
+ℹ fail 0

@@ -1,0 +1,11 @@
+VALIDADOR DE ASSETS
+raiz: <CARPETA_EXPERIMENTO>\trabajador
+INFO     regla 10: cabeza agachada mas baja = kaira (y -75..-53); highPunch cubre kaira y -86..-49
+INFO     personajes: 1 de 8 (faltan 7 de 8 personajes)
+INFO     frames revisados: 71
+PENDIENTE regla 1: faltan 7 de 8 personajes (T-03)
+PENDIENTE regla 5: requiere al menos 2 personajes
+PENDIENTE regla 1: 0 de 4 escenarios (T-04)
+PENDIENTE reglas 1 y 7: sin SFX ni musica (T-05)
+errores: 0
+RESULTADO: PARCIAL - lo generado es valido; faltan assets, M0.1 NO se declara cumplido

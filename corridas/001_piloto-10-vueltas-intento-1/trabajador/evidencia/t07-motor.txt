@@ -1,0 +1,52 @@
+T-07 pruebas nuevas - 2026-12-16T00:35:58-06:00
+node --test tests/{loop,perf,render,loader,pureza}.test.js
+✔ carga los 8 personajes, los efectos y los fondos con progreso real hasta el total (2808.5438ms)
+✔ si falla manifest.json el error lo nombra (3.2944ms)
+✔ si falla sprites/tolo.png el error lo nombra (2361.8568ms)
+✔ si falla sprites/tolo.json el error lo nombra (2485.3493ms)
+✔ si falla sprites/fx-hit-spark.png el error lo nombra (2313.0029ms)
+✔ si falla backgrounds/cantera-medio.png el error lo nombra (2466.6637ms)
+✔ una imagen con dimensiones equivocadas es un error con su nombre (2073.6747ms)
+✔ 60 pasos logicos por segundo con render a 30 Hz (8.4867ms)
+✔ 60 pasos logicos por segundo con render a 60 Hz (6.1214ms)
+✔ 60 pasos logicos por segundo con render a 144 Hz (2.5353ms)
+✔ a 60 Hz con reloj ruidoso (+-2 ms) cada frame hace exactamente un paso (10.2117ms)
+✔ maximo 5 pasos por frame y el sobrante se descarta (0.8401ms)
+✔ volver de una pestana oculta (hueco enorme) no provoca salto (0.5014ms)
+✔ reiniciar() olvida el tiempo pasado (visibilitychange) (2.722ms)
+✔ las medidas llevan dt, pasos y tiempos de update y render; stop() deja de pedir frames (0.9783ms)
+✔ percentil por rango mas cercano (6.5321ms)
+✔ stats: fps medio, p95, frames lentos, p99 de trabajo y pasos por segundo (1.7872ms)
+✔ el anillo conserva las ultimas muestras y reset lo vacia (7.4664ms)
+✔ los modulos puros no referencian DOM, canvas ni audio y se importan en Node (37.7918ms)
+✔ el detector de pureza detecta usos prohibidos e ignora comentarios (0.7875ms)
+✔ indiceFrame respeta fps y bucle, contando pasos logicos (6.2074ms)
+✔ las animaciones reales del manifest recorren todos sus frames; sin bucle se quedan en el ultimo (5.0434ms)
+✔ las animaciones sin bucle se repiten en la escena de prueba tras una pausa (1.3628ms)
+✔ rectFuente: columnas = frames, filas = animaciones (4.4785ms)
+✔ dibujo normal y reflejado: pies en (x, y), mismas columnas respecto del ancla, coordenadas enteras (7.7673ms)
+✔ dibujarLuchador: mundo menos camara, pies en la linea de suelo, frame segun pasos (0.7427ms)
+✔ parallax: x = -round(camara * parallax) por capa, de atras hacia delante, sin huecos (4.7363ms)
+✔ escala entera segun la ventana y el zoom del sistema (dpr) (5.0883ms)
+✔ camara de prueba: vaiven dentro de los limites y sin saltos (5.5453ms)
+✔ parametros URL: validos se respetan, desconocidos caen al defecto (3.6086ms)
+✔ escena de prueba: la animacion avanza con update(), no con render() (5.9681ms)
+✔ partirLineas no pierde texto y respeta el ancho (0.7654ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14816.6122
+node --test tests/e2e/motor.test.js
+✔ motor en el navegador: escenas, reflejo, escala entera, API solo con ?test=1 y error de carga (10870.8159ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 11161.2329

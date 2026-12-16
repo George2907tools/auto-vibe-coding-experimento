@@ -1,0 +1,88 @@
+REGRESION - 2026-12-16T04:19:16.620Z
+Node v24.20.0
+Vuelta: 003
+Archivo: evidencia/regresion/vuelta-003.txt
+============================================================
+SUITE node
+============================================================
+✔ determinismo: dos generaciones producen archivos byte a byte identicos (12.4463ms)
+✔ los assets del repositorio coinciden con lo que genera el generador (no estan obsoletos) (9.8735ms)
+✔ el validador acepta los assets del repositorio (resultado parcial, 7 de 8 personajes faltan) (512.4799ms)
+✔ manifest: formato del PLAN (celda 160x128, hoja 1280x2304, 18 animaciones, filas fijas) (2.455ms)
+✔ regla 2: 10 animaciones obligatorias + 8 extras con frames minimos (1.9251ms)
+✔ regla 3/9: dimensiones de la hoja y ningun pixel opaco en el borde de celda (verificado directamente) (267.4625ms)
+✔ regla 6: frames activos tienen hitbox, todos tienen hurtboxes y las cajas salen del esqueleto (3.1051ms)
+✔ regla 10: el golpe alto alcanza la cabeza agachada (interpretacion de D-020) (2.395ms)
+✔ animacion: pies en el ancla (sin saltos) en poses de suelo y fall termina tumbada en el suelo (228.9697ms)
+✔ golpe y patada tienen anticipacion, extension y recuperacion (cajas: la hitbox solo en la extension) (3.2888ms)
+✔ negativa regla 2: animacion requerida faltante (506.738ms)
+✔ negativa regla 2: animacion extra faltante (highPunch) y frames insuficientes (477.4094ms)
+✔ negativa regla 3: size distinto del PNG real y archivo inexistente (578.6284ms)
+✔ negativa regla 4: frame vacio (1116.357ms)
+✔ negativa regla 4: todos los frames identicos (956.2368ms)
+✔ negativa regla 9: pixel opaco en el borde de la celda (3616.9751ms)
+✔ negativa regla 6: frame activo sin hitbox y hitbox en frame no activo (461.4856ms)
+✔ negativa regla 6: frame sin hurtboxes (455.1198ms)
+✔ negativa regla 10: un golpe alto que no llega a la cabeza agachada falla (494.9599ms)
+✔ negativa suelo: una pose de suelo que flota falla (938.7463ms)
+✔ negativa regla 8: archivo sin entrada en CREDITS.md (358.6291ms)
+✔ el repositorio registra los assets generados en CREDITS.md con autor y licencia (1.7685ms)
+✔ el generador FALLA con error claro si una pose se sale del margen de la celda (no recorta) (245.0572ms)
+✔ el generador FALLA tambien por el borde superior (brazos en alto) con mensaje claro (428.0349ms)
+✔ regresion B-002: las poses tumbadas no dejan bufanda ni trenza bajo el suelo ni fuera de la celda (183.3923ms)
+✔ regresion B-003: la regla 10 compara la altura (y) de la cabeza agachada, no la x (424.1517ms)
+✔ existen las carpetas clave (7.2797ms)
+✔ package.json es modulo y tiene los scripts (1.1831ms)
+✔ .gitignore excluye node_modules y no evidencia (1.1361ms)
+✔ index.html: canvas 480x270 interno y favicon explicito (evita 404 de /favicon.ico) (0.8302ms)
+✔ .gitignore excluye .venv/ pero no evidencia/ (1.116ms)
+✔ helpers e2e: pythonDelEntorno elige ruta por plataforma y da ayuda si falta el venv (80.279ms)
+✔ crc32 coincide con el vector estandar "123456789" = 0xCBF43926 (2.9022ms)
+✔ ida y vuelta sin perdida (RGBA aleatorio con alfa) (8.6198ms)
+✔ readIHDR devuelve dimensiones y formato (5.7843ms)
+✔ el encoder es determinista (4.9191ms)
+✔ CRC correcto: cada chunk lleva el CRC de tipo+datos (1.5987ms)
+✔ un CRC corrupto se detecta al decodificar (4.0385ms)
+✔ firma invalida y datos truncados se rechazan (1.5742ms)
+✔ el decoder soporta los filtros PNG Sub y Up de otros encoders (2.1101ms)
+✔ PROGRESO.md tiene exactamente los 34 IDs esperados en orden (7.3321ms)
+✔ el texto de cada criterio coincide con SPEC.md (2.4794ms)
+✔ regresion: ambas suites pasan => PASA con subtotales (841.8748ms)
+✔ regresion: navegador con 0 pruebas => FALLA y exit != 0 (621.5623ms)
+✔ regresion: navegador no ejecutable (canal inexistente) => FALLA y exit != 0 (2382.7841ms)
+✔ regresion: la salida va a REGRESION_DIR y no a evidencia/regresion (822.3624ms)
+✔ GET / e /index.html devuelven el HTML con canvas (74.7802ms)
+✔ GET /src/main.js es text/javascript (16.2188ms)
+✔ HEAD no devuelve cuerpo (4.6194ms)
+✔ tipos MIME por extension (29.0068ms)
+✔ 404 para archivos inexistentes (8.455ms)
+✔ intentos de salir de la raiz no devuelven contenido (11.8534ms)
+✔ .git, node_modules, server y dotfiles no se sirven (5.8555ms)
+✔ metodos distintos de GET/HEAD dan 405 (3.7972ms)
+✔ symlink hacia fuera de la raiz no se sirve (3.1921ms)
+ℹ tests 55
+ℹ suites 0
+ℹ pass 55
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15317.4941
+============================================================
+SUITE navegador
+============================================================
+✔ KAIRA: el navegador carga kaira.png + kaira.json y dibuja idle en un canvas 480x270 sin errores (5325.062ms)
+✔ detector: detecta console.error, excepcion no capturada, 404 local y requestfailed (5052.3766ms)
+✔ smoke: el juego abre, el canvas es 480x270, tiene contenido y no hay errores (4990.0285ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5584.2603
+============================================================
+SUBTOTAL node: total=55 aprobadas=55 fallidas=0 exit=0 RESULTADO=PASA
+SUBTOTAL navegador: total=3 aprobadas=3 fallidas=0 exit=0 RESULTADO=PASA
+RESUMEN: total=58 aprobadas=58 fallidas=0 RESULTADO=PASA

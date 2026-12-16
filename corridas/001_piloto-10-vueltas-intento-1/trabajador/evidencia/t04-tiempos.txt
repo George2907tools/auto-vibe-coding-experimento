@@ -1,0 +1,44 @@
+== ANTES de T-04 (suite Node, npm test) ==
+exit 0, pared 168.7 s
+-- pruebas de mas de 1 s --
+✔ M0.1: el validador acepta los 8 personajes del repositorio sin errores (parcial solo por fondos y audio) (4430.7971ms)
+✔ negativa regla 2: animacion requerida faltante (4309.2457ms)
+✔ negativa regla 2: animacion extra faltante (highPunch) y frames insuficientes (4246.2184ms)
+✔ negativa regla 3: size distinto del PNG real y archivo inexistente (7535.1064ms)
+✔ negativa regla 4: frame vacio (4523.4197ms)
+✔ negativa regla 4: todos los frames identicos (4435.5811ms)
+✔ negativa regla 9: pixel opaco en el borde de la celda (17736.9042ms)
+✔ negativa regla 6: frame activo sin hitbox y hitbox en frame no activo (3916.7899ms)
+✔ negativa regla 6: frame sin hurtboxes (3811.9992ms)
+✔ negativa regla 10: un golpe alto que no llega a la cabeza agachada falla (3592.0938ms)
+✔ negativa suelo: una pose de suelo que flota falla (4375.9621ms)
+✔ negativa regla 8: archivo sin entrada en CREDITS.md (3932.8674ms)
+✔ regresion B-003: la regla 10 compara la altura (y) de la cabeza agachada, no la x (3455.5314ms)
+✔ regla 5: los 8 personajes difieren en silueta (no solo en color) (17859.1563ms)
+✔ negativa regla 5: KAIRA recoloreada (y desplazada 3 px) no cuenta como otro personaje (4989.2293ms)
+✔ negativa regla 10 por pares: basta un rival inalcanzable para fallar (3954.8551ms)
+✔ negativa regla 11: quitar la hurtbox de la pierna que patea hace fallar el validador (3902.8173ms)
+✔ negativa efectos: referencia invalida y pixel en el borde de un fx (4035.8688ms)
+✔ negativa regla 1: con 7 personajes el validador FALLA (exit != 0) (7404.6564ms)
+✔ regresion B-007: sin plantar los pies, la pose anterior de OFIRA en idle y win falla la regla de pies (7367.4842ms)
+✔ negativa regla pies: dato falso (pie en alto marcado apoyado) y guardia sin declarar (3716.45ms)
+✔ solo special2 puede declararse sin ataque (D-025: DON CEIBA se cura) (3855.1711ms)
+✔ regresion: navegador no ejecutable (canal inexistente) => FALLA y exit != 0 (2504.7115ms)
+
+== DESPUES de acelerar (mismas pruebas, antes de agregar escenarios) ==
+exit 0, pared 61 s
+ANTES: ℹ tests 73 ℹ pass 73 ℹ fail 0 
+DESPUES (solo aceleracion): ℹ tests 73 ℹ pass 73 ℹ fail 0 
+
+== FINAL T-04 (con escenarios y 14 pruebas nuevas aprox.) ==
+exit 0, pared 75 s
+ℹ tests 85
+ℹ pass 85
+ℹ fail 0
+ℹ duration_ms 73428.8479
+-- tras quitar la memoria de pintura (B-009) --
+exit 0, pared 75 s
+ℹ tests 86
+ℹ pass 86
+ℹ fail 0
+ℹ duration_ms 72923.9828

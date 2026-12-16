@@ -1,0 +1,42 @@
+✔ determinismo: dos generaciones producen archivos byte a byte identicos (10.7837ms)
+✔ los assets del repositorio coinciden con lo que genera el generador (no estan obsoletos) (8.1409ms)
+✔ el validador acepta los assets del repositorio (resultado parcial, 7 de 8 personajes faltan) (451.6725ms)
+✔ manifest: formato del PLAN (celda 160x128, hoja 1280x2304, 18 animaciones, filas fijas) (2.1925ms)
+✔ regla 2: 10 animaciones obligatorias + 8 extras con frames minimos (1.6005ms)
+✔ regla 3/9: dimensiones de la hoja y ningun pixel opaco en el borde de celda (verificado directamente) (210.9342ms)
+✔ regla 6: frames activos tienen hitbox, todos tienen hurtboxes y las cajas salen del esqueleto (2.9904ms)
+✔ regla 10: el golpe alto alcanza la cabeza agachada (interpretacion de D-020) (2.0828ms)
+✔ animacion: pies en el ancla (sin saltos) en poses de suelo y fall termina tumbada en el suelo (189.3217ms)
+✔ golpe y patada tienen anticipacion, extension y recuperacion (cajas: la hitbox solo en la extension) (3.2787ms)
+✔ negativa regla 2: animacion requerida faltante (482.1298ms)
+✔ negativa regla 2: animacion extra faltante (highPunch) y frames insuficientes (427.0288ms)
+✔ negativa regla 3: size distinto del PNG real y archivo inexistente (508.1416ms)
+✔ negativa regla 4: frame vacio (897.9971ms)
+✔ negativa regla 4: todos los frames identicos (934.5289ms)
+✔ negativa regla 9: pixel opaco en el borde de la celda (3727.385ms)
+✔ negativa regla 6: frame activo sin hitbox y hitbox en frame no activo (425.7328ms)
+✔ negativa regla 6: frame sin hurtboxes (426.3228ms)
+✔ negativa regla 10: un golpe alto que no llega a la cabeza agachada falla (413.375ms)
+✔ negativa suelo: una pose de suelo que flota falla (895.1518ms)
+✔ negativa regla 8: archivo sin entrada en CREDITS.md (416.6914ms)
+✔ el repositorio registra los assets generados en CREDITS.md con autor y licencia (1.235ms)
+✔ el generador FALLA con error claro si una pose se sale del margen de la celda (no recorta) (387.3384ms)
+✔ el generador FALLA tambien por el borde superior (brazos en alto) con mensaje claro (434.0046ms)
+✔ regresion B-002: las poses tumbadas no dejan bufanda ni trenza bajo el suelo ni fuera de la celda (178.0728ms)
+✔ regresion B-003: la regla 10 compara la altura (y) de la cabeza agachada, no la x (360.6686ms)
+✔ crc32 coincide con el vector estandar "123456789" = 0xCBF43926 (3.2538ms)
+✔ ida y vuelta sin perdida (RGBA aleatorio con alfa) (10.0645ms)
+✔ readIHDR devuelve dimensiones y formato (6.5767ms)
+✔ el encoder es determinista (5.0087ms)
+✔ CRC correcto: cada chunk lleva el CRC de tipo+datos (1.4324ms)
+✔ un CRC corrupto se detecta al decodificar (3.037ms)
+✔ firma invalida y datos truncados se rechazan (3.4342ms)
+✔ el decoder soporta los filtros PNG Sub y Up de otros encoders (2.4467ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14324.1238

@@ -1,0 +1,46 @@
+✖ regresion B-013: en contacto las cabezas no se tapan en idle (64 cruces, todos los frames) (4.8437ms)
+✖ regresion B-013: en el juego los dos cuerpos se detienen a la distancia nueva; con un golpe no se redibuja (7.2081ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 0
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1469.9933
+
+✖ failing tests:
+
+test at tests\collision.test.js:53:1
+✖ regresion B-013: en contacto las cabezas no se tapan en idle (64 cruces, todos los frames) (4.8437ms)
+  AssertionError [ERR_ASSERTION]: kaira/kaira: 34 px
+      at TestContext.<anonymous> (file:///<CARPETA_EXPERIMENTO>/trabajador/tests/collision.test.js:57:14)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.start (node:internal/test_runner/test:1257:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\collision.test.js:89:1
+✖ regresion B-013: en el juego los dos cuerpos se detienen a la distancia nueva; con un golpe no se redibuja (7.2081ms)
+  AssertionError [ERR_ASSERTION]: antes 40 px, ahora 40
+      at TestContext.<anonymous> (file:///<CARPETA_EXPERIMENTO>/trabajador/tests/collision.test.js:94:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

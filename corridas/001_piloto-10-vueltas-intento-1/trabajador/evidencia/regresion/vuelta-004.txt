@@ -1,0 +1,100 @@
+REGRESION - 2026-12-16T04:40:44.177Z
+Node v24.20.0
+Vuelta: 004
+Archivo: evidencia/regresion/vuelta-004.txt
+============================================================
+SUITE node
+============================================================
+✔ determinismo: dos generaciones producen archivos byte a byte identicos (49.5771ms)
+✔ los assets del repositorio coinciden con lo que genera el generador (no estan obsoletos) (45.7056ms)
+✔ el validador acepta los assets del repositorio (resultado parcial, 4 de 8 personajes faltan) (1947.05ms)
+✔ manifest: formato del PLAN (celda 160x128, hoja 1280x2304, 18 animaciones, filas fijas) en los 4 personajes y fx (2.9195ms)
+✔ regla 2: 10 animaciones obligatorias + 8 extras con frames minimos en los 4 personajes (2.3484ms)
+✔ regla 3/9: dimensiones de la hoja y ningun pixel opaco en el borde de celda (verificado directamente) (184.7228ms)
+✔ regla 6: frames activos tienen hitbox, todos tienen hurtboxes y las cajas salen del esqueleto (3.8105ms)
+✔ regla 10: el golpe alto alcanza la cabeza agachada (interpretacion de D-020) (2.1902ms)
+✔ animacion: pies en el ancla (sin saltos) en poses de suelo y fall termina tumbada en el suelo (183.503ms)
+✔ golpe y patada tienen anticipacion, extension y recuperacion (cajas: la hitbox solo en la extension) (2.3997ms)
+✔ negativa regla 2: animacion requerida faltante (1972.6113ms)
+✔ negativa regla 2: animacion extra faltante (highPunch) y frames insuficientes (1766.9011ms)
+✔ negativa regla 3: size distinto del PNG real y archivo inexistente (2764.728ms)
+✔ negativa regla 4: frame vacio (2082.0447ms)
+✔ negativa regla 4: todos los frames identicos (2122.4893ms)
+✔ negativa regla 9: pixel opaco en el borde de la celda (8478.6942ms)
+✔ negativa regla 6: frame activo sin hitbox y hitbox en frame no activo (1863.5133ms)
+✔ negativa regla 6: frame sin hurtboxes (1751.9038ms)
+✔ negativa regla 10: un golpe alto que no llega a la cabeza agachada falla (1696.4081ms)
+✔ negativa suelo: una pose de suelo que flota falla (1902.5977ms)
+✔ negativa regla 8: archivo sin entrada en CREDITS.md (1436.5499ms)
+✔ el repositorio registra los assets generados en CREDITS.md con autor y licencia (1.4157ms)
+✔ el generador FALLA con error claro si una pose se sale del margen de la celda (no recorta) (354.899ms)
+✔ el generador FALLA tambien por el borde superior (brazos en alto) con mensaje claro (502.6748ms)
+✔ regresion B-002: las poses tumbadas no dejan bufanda ni trenza bajo el suelo ni fuera de la celda (173.4571ms)
+✔ regresion B-003: la regla 10 compara la altura (y) de la cabeza agachada, no la x (1542.5229ms)
+✔ regla 5: los 4 personajes difieren en silueta (no solo en color) (7007.2623ms)
+✔ negativa regla 5: KAIRA recoloreada (y desplazada 3 px) no cuenta como otro personaje (2709.682ms)
+✔ regla 10 entre todos los pares: el highPunch de cada uno solapa la cabeza agachada de cada rival (0.9644ms)
+✔ negativa regla 10 por pares: basta un rival inalcanzable para fallar (1519.3068ms)
+✔ regresion B-004: la extremidad que golpea tiene hurtbox en todos los frames activos de los 4 personajes (1.9785ms)
+✔ negativa regla 11: quitar la hurtbox de la pierna que patea hace fallar el validador (1368.3676ms)
+✔ regresion B-005: la cara queda a la vista en todos los frames de idle y win (0.4566ms)
+✔ regresion B-006: el giro de special2 de KAIRA tiene al menos un frame de espaldas (0.2483ms)
+✔ cada personaje nuevo tiene poses propias en idle, walk, special, special2 y win (1.0162ms)
+✔ efectos: referencias desde los frames, hitbox propia y el piston llega mas alla de la celda (7.7064ms)
+✔ negativa efectos: referencia invalida y pixel en el borde de un fx (1612.7291ms)
+✔ existen las carpetas clave (6.1496ms)
+✔ package.json es modulo y tiene los scripts (1.5799ms)
+✔ .gitignore excluye node_modules y no evidencia (1.2172ms)
+✔ index.html: canvas 480x270 interno y favicon explicito (evita 404 de /favicon.ico) (1.5446ms)
+✔ .gitignore excluye .venv/ pero no evidencia/ (1.2433ms)
+✔ helpers e2e: pythonDelEntorno elige ruta por plataforma y da ayuda si falta el venv (72.4279ms)
+✔ crc32 coincide con el vector estandar "123456789" = 0xCBF43926 (2.9266ms)
+✔ ida y vuelta sin perdida (RGBA aleatorio con alfa) (9.2531ms)
+✔ readIHDR devuelve dimensiones y formato (5.4114ms)
+✔ el encoder es determinista (5.0792ms)
+✔ CRC correcto: cada chunk lleva el CRC de tipo+datos (1.3603ms)
+✔ un CRC corrupto se detecta al decodificar (2.4034ms)
+✔ firma invalida y datos truncados se rechazan (3.4898ms)
+✔ el decoder soporta los filtros PNG Sub y Up de otros encoders (1.9575ms)
+✔ PROGRESO.md tiene exactamente los 34 IDs esperados en orden (6.8453ms)
+✔ el texto de cada criterio coincide con SPEC.md (2.3987ms)
+✔ regresion: ambas suites pasan => PASA con subtotales (839.3098ms)
+✔ regresion: navegador con 0 pruebas => FALLA y exit != 0 (618.8286ms)
+✔ regresion: navegador no ejecutable (canal inexistente) => FALLA y exit != 0 (2366.2423ms)
+✔ regresion: la salida va a REGRESION_DIR y no a evidencia/regresion (806.096ms)
+✔ GET / e /index.html devuelven el HTML con canvas (75.5131ms)
+✔ GET /src/main.js es text/javascript (6.015ms)
+✔ HEAD no devuelve cuerpo (4.3672ms)
+✔ tipos MIME por extension (29.4233ms)
+✔ 404 para archivos inexistentes (7.6564ms)
+✔ intentos de salir de la raiz no devuelven contenido (14.5696ms)
+✔ .git, node_modules, server y dotfiles no se sirven (6.6121ms)
+✔ metodos distintos de GET/HEAD dan 405 (4.4474ms)
+✔ symlink hacia fuera de la raiz no se sirve (3.7674ms)
+ℹ tests 66
+ℹ suites 0
+ℹ pass 66
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 60578.8832
+============================================================
+SUITE navegador
+============================================================
+✔ KAIRA: el navegador carga kaira.png + kaira.json y dibuja idle en un canvas 480x270 sin errores (6615.4548ms)
+✔ elenco: el navegador carga los 4 personajes y sus efectos sin errores de consola ni de red (7059.0253ms)
+✔ detector: detecta console.error, excepcion no capturada, 404 local y requestfailed (6508.5284ms)
+✔ smoke: el juego abre, el canvas es 480x270, tiene contenido y no hay errores (6188.1103ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7366.0028
+============================================================
+SUBTOTAL node: total=66 aprobadas=66 fallidas=0 exit=0 RESULTADO=PASA
+SUBTOTAL navegador: total=4 aprobadas=4 fallidas=0 exit=0 RESULTADO=PASA
+RESUMEN: total=70 aprobadas=70 fallidas=0 RESULTADO=PASA

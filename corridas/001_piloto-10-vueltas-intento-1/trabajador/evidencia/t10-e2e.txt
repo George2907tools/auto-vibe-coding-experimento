@@ -1,0 +1,22 @@
+
+> rudos-pixel-arena@0.1.0 e2e
+> node --test --test-concurrency=1 tests/e2e/*.test.js
+
+✔ audio: Chrome decodifica todos los WAV con decodeAudioData sin errores de consola ni de red (3318.4213ms)
+✔ fondos: el navegador importa stages.js y carga los 4 fondos sin errores de consola ni de red (3583.5939ms)
+✔ KAIRA: el navegador carga kaira.png + kaira.json y dibuja idle en un canvas 480x270 sin errores (3288.6835ms)
+✔ elenco: el navegador carga los 8 personajes y sus efectos sin errores de consola ni de red (4806.5752ms)
+✔ combate con teclado: golpe, bloqueo de pie y agachado, barrido y cajas (13165.864ms)
+✔ detector: detecta console.error, excepcion no capturada, 404 local y requestfailed (2386.2876ms)
+✔ fps: 20 s en cada escenario (demo) y 20 s de juego con teclado cumplen los umbrales de PLAN 4.3 (117049.9316ms)
+✔ motor en el navegador: escenas, reflejo, escala entera, API solo con ?test=1 y error de carga (9218.125ms)
+✔ juego con teclado: dos jugadores, salto, agachado, volteo, limites, foco y teclas reasignables (24721.8649ms)
+✔ smoke: el juego abre y carga sin parametros, canvas 480x270 con contenido, sin window.__RUDOS__ ni errores (3380.8033ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 186869.2154

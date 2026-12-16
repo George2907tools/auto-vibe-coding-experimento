@@ -1,0 +1,17 @@
+FPS (PLAN 4.3) - 2026-12-16T07:44:22.647Z
+Ventana visible: SI (headless=False)
+Chrome: 159.0.8154.59 (del sistema, channel=chrome). Node v24.20.0. Windows_NT 10.0.26300. CPU: AMD Ryzen 5 7530U with Radeon Graphics x12
+GPU: ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)
+Ventana 1280x720, dpr 1.0000000298023224, canvas CSS 960px x 540px, visibilidad visible
+Flags anadidos: --disable-background-timer-throttling --disable-renderer-backgrounding --disable-backgrounding-occluded-windows (ademas de los de Playwright por defecto). Sin flags que desactiven vsync o el limitador de frames.
+Calentamiento descartado: 2000 ms; medicion: 20000 ms por escenario.
+Filas por escenario: demo automatica (?auto=1). Fila juego: teclado real en mercado, los dos caminando y saltando.
+Umbrales: fps>=58; p95 dt<=20 ms; <=1 % frames >33 ms; p99 update+render<=8 ms; 60±1 pasos/s.
+El tiempo de render es el de CPU en emitir las ordenes de canvas (no incluye la composicion en GPU; esa se refleja en dt).
+
+escenario  | fps | p95 dt ms | % >33ms | p99 upd+render ms | pasos/s | rAF Hz | frames | segundos | dt max ms | render medio ms | resultado
+mercado    | 60.02 | 17.10 | 0.00 | 0.20 | 60.02 | 60.00 | 1200 | 19.99 | 17.40 | 0.088 | PASA
+azotea     | 60.02 | 17.10 | 0.00 | 0.20 | 60.02 | 60.00 | 1200 | 19.99 | 17.80 | 0.080 | PASA
+cantera    | 60.02 | 17.10 | 0.00 | 0.20 | 60.02 | 59.98 | 1200 | 19.99 | 17.40 | 0.089 | PASA
+ciudadela  | 60.02 | 17.10 | 0.00 | 0.20 | 60.02 | 60.03 | 1200 | 19.99 | 17.40 | 0.088 | PASA
+juego      | 60.02 | 17.10 | 0.00 | 0.50 | 60.02 | 60.00 | 1206 | 20.09 | 17.60 | 0.168 | PASA

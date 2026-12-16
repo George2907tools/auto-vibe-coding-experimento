@@ -1,0 +1,69 @@
+T-01 instalacion 2026-12-15T21:27:47-06:00
+node v24.20.0 npm 11.19.0
+$ npm config get registry
+https://registry.npmjs.org/
+--- intento 1: npm install -D playwright --fetch-retries=5 --fetch-retry-mintimeout=20000
+npm error code ECONNRESET
+npm error syscall read
+npm error errno ECONNRESET
+npm error network request to https://registry.npmjs.org/playwright failed, reason: read ECONNRESET
+npm error network This is a problem related to network connectivity.
+npm error network In most cases you are behind a proxy or have bad network settings.
+npm error network
+npm error network If you are behind a proxy, please make sure that the 'proxy' config is set properly.  See: 'npm help config'
+npm error A complete log of this run can be found in: C:\Users\usuario\AppData\Local\npm-cache\_logs\2026-12-16T03_27_51_734Z-debug-0.log
+exit=1
+--- intento 2: npm install -D playwright --fetch-retries=5 --fetch-retry-mintimeout=20000
+npm error code ECONNRESET
+npm error syscall read
+npm error errno ECONNRESET
+npm error network request to https://registry.npmjs.org/playwright failed, reason: read ECONNRESET
+npm error network This is a problem related to network connectivity.
+npm error network In most cases you are behind a proxy or have bad network settings.
+npm error network
+npm error network If you are behind a proxy, please make sure that the 'proxy' config is set properly.  See: 'npm help config'
+npm error A complete log of this run can be found in: C:\Users\usuario\AppData\Local\npm-cache\_logs\2026-12-16T03_33_31_530Z-debug-0.log
+exit=1
+--- intento 3: npm install -D playwright --fetch-retries=5 --fetch-retry-mintimeout=20000
+--- intento 3: interrumpido por limite de tiempo (10 min) del comando en segundo plano, sin resultado (mismo ECONNRESET en curso)
+--- diagnostico: curl -sS -m 20 https://registry.npmjs.org/playwright-core
+curl: (28) Connection timed out after 20001 milliseconds
+http=000
+--- intento 4: npm install -D playwright-core --fetch-retries=1 --fetch-retry-mintimeout=2000 --fetch-timeout=20000
+npm error code ECONNRESET
+npm error syscall read
+npm error errno ECONNRESET
+npm error network request to https://registry.npmjs.org/playwright-core failed, reason: read ECONNRESET
+npm error network This is a problem related to network connectivity.
+npm error network In most cases you are behind a proxy or have bad network settings.
+npm error network
+npm error network If you are behind a proxy, please make sure that the 'proxy' config is set properly.  See: 'npm help config'
+npm error A complete log of this run can be found in: C:\Users\usuario\AppData\Local\npm-cache\_logs\2026-12-16T03_45_50_916Z-debug-0.log
+exit=1
+--- opcion (b): Playwright para Python
+$ py -0p
+ -V:3.12 *        C:\Program Files\Python312\python.exe
+$ python --version
+Python 3.12.10
+$ py -3.12 -m pip install playwright
+Collecting playwright
+  Downloading playwright-1.66.0-py3-none-win_amd64.whl.metadata (3.9 kB)
+Collecting greenlet<4.0.0,>=3.1.1 (from playwright)
+  Downloading greenlet-3.5.6-cp312-cp312-win_amd64.whl.metadata (3.9 kB)
+Downloading playwright-1.66.0-py3-none-win_amd64.whl (42.7 MB)
+   ---------------------------------------- 42.7/42.7 MB 31.2 MB/s eta 0:00:00
+Downloading greenlet-3.5.6-cp312-cp312-win_amd64.whl (324 kB)
+Installing collected packages: greenlet, playwright
+Successfully installed greenlet-3.5.6 playwright-1.66.0
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+exit=0
+--- versiones finales
+OPCION QUE FUNCIONA: (b) Playwright para Python (npm: registry.npmjs.org da ECONNRESET/timeout; PyPI responde 200). Sin navegadores descargados: channel=chrome
+Name: playwright
+Version: 1.66.0
+Summary: A high-level API to automate web browsers
+Chrome: Google Chrome 159.0.8154.59 
+Chrome (playwright): 159.0.8154.59
+OBJECION: M5.2 se cumple con Playwright (Python), no con el paquete npm; las pruebas se envuelven en node:test (tests/e2e/*.test.js -> tests/e2e/py/*.py).

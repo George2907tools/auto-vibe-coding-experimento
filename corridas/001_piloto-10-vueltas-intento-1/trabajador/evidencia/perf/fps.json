@@ -1,0 +1,173 @@
+{
+  "umbrales": {
+    "fpsMin": 58,
+    "p95DtMaxMs": 20,
+    "pctLentosMax": 1,
+    "p99TrabajoMaxMs": 8,
+    "pasos": 60,
+    "pasosTolerancia": 1
+  },
+  "escenarios": {
+    "mercado": {
+      "modo": "auto",
+      "frames": 1200,
+      "segundos": 19.9937,
+      "fps": 60.01890595537594,
+      "dtMedianaMs": 16.69999999999891,
+      "p95DtMs": 17.100000000000364,
+      "maxDtMs": 17.399999999999636,
+      "pctFramesLentos": 0,
+      "p99TrabajoMs": 0.20000000298023224,
+      "updateMediaMs": 0.022249999977648257,
+      "renderMediaMs": 0.08766666653255621,
+      "pasosPorSegundo": 60.01890595537594,
+      "rafHz": 60,
+      "pasosPorSegundoReloj": 59.99130126134392,
+      "entorno": {
+        "visibilidad": "visible",
+        "dpr": 1.0000000298023224,
+        "ventana": [
+          1280,
+          720
+        ],
+        "canvasCss": [
+          "960px",
+          "540px"
+        ],
+        "gpu": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      }
+    },
+    "azotea": {
+      "modo": "auto",
+      "frames": 1200,
+      "segundos": 19.994,
+      "fps": 60.018005401620485,
+      "dtMedianaMs": 16.69999999999891,
+      "p95DtMs": 17.099999999998545,
+      "maxDtMs": 17.799999999999272,
+      "pctFramesLentos": 0,
+      "p99TrabajoMs": 0.20000000298023224,
+      "updateMediaMs": 0.023500000002483527,
+      "renderMediaMs": 0.08033333338797093,
+      "pasosPorSegundo": 60.018005401620485,
+      "rafHz": 59.99803285138193,
+      "pasosPorSegundoReloj": 59.98530360059998,
+      "entorno": {
+        "visibilidad": "visible",
+        "dpr": 1.0000000298023224,
+        "ventana": [
+          1280,
+          720
+        ],
+        "canvasCss": [
+          "960px",
+          "540px"
+        ],
+        "gpu": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      }
+    },
+    "cantera": {
+      "modo": "auto",
+      "frames": 1200,
+      "segundos": 19.994,
+      "fps": 60.018005401620485,
+      "dtMedianaMs": 16.699999999999818,
+      "p95DtMs": 17.099999999998545,
+      "maxDtMs": 17.399999999999636,
+      "pctFramesLentos": 0,
+      "p99TrabajoMs": 0.20000000298023224,
+      "updateMediaMs": 0.021916666726271312,
+      "renderMediaMs": 0.08883333348979552,
+      "pasosPorSegundo": 60.018005401620485,
+      "rafHz": 59.98200539838048,
+      "pasosPorSegundoReloj": 59.984404054936775,
+      "entorno": {
+        "visibilidad": "visible",
+        "dpr": 1.0000000298023224,
+        "ventana": [
+          1280,
+          720
+        ],
+        "canvasCss": [
+          "960px",
+          "540px"
+        ],
+        "gpu": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      }
+    },
+    "ciudadela": {
+      "modo": "auto",
+      "frames": 1200,
+      "segundos": 19.9941,
+      "fps": 60.0177052230408,
+      "dtMedianaMs": 16.69999999999891,
+      "p95DtMs": 17.100000000000364,
+      "maxDtMs": 17.400000000001455,
+      "pctFramesLentos": 0,
+      "p99TrabajoMs": 0.20000000298023224,
+      "updateMediaMs": 0.02050000014404456,
+      "renderMediaMs": 0.08849999989072482,
+      "pasosPorSegundo": 60.0177052230408,
+      "rafHz": 60.033461273496705,
+      "pasosPorSegundoReloj": 59.98410421239265,
+      "entorno": {
+        "visibilidad": "visible",
+        "dpr": 1.0000000298023224,
+        "ventana": [
+          1280,
+          720
+        ],
+        "canvasCss": [
+          "960px",
+          "540px"
+        ],
+        "gpu": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      }
+    },
+    "juego": {
+      "modo": "juego",
+      "frames": 1206,
+      "segundos": 20.094000000000005,
+      "fps": 60.01791579575991,
+      "dtMedianaMs": 16.699999999999818,
+      "p95DtMs": 17.099999999998545,
+      "maxDtMs": 17.600000000000364,
+      "pctFramesLentos": 0,
+      "p99TrabajoMs": 0.5,
+      "updateMediaMs": 0.07669983458261981,
+      "renderMediaMs": 0.16849087874341762,
+      "pasosPorSegundo": 60.01791579575991,
+      "rafHz": 59.99803285138192,
+      "pasosPorSegundoReloj": 60.01194267515923,
+      "entorno": {
+        "visibilidad": "visible",
+        "dpr": 1.0000000298023224,
+        "ventana": [
+          1280,
+          720
+        ],
+        "canvasCss": [
+          "960px",
+          "540px"
+        ],
+        "gpu": "ANGLE (AMD, AMD Radeon (TM) Graphics (0x000015E7) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      }
+    }
+  },
+  "errores": [],
+  "chrome": "159.0.8154.59",
+  "ventanaVisible": true,
+  "motivoHeadless": "",
+  "flags": [
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows"
+  ],
+  "calentamientoMs": 2000,
+  "medicionMs": 20000
+}

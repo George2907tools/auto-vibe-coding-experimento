@@ -1,0 +1,75 @@
+B-007: regla de pies SIN la correccion (char.sinPlantar=true, poses originales)
+errores de pie: 67  -> RESULTADO: FALLA
+[regla pies] kaira/walk/frame 0: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] kaira/walk/frame 1: el pie A apoyado flota 5 px sobre el suelo
+[regla pies] kaira/walk/frame 3: el pie B apoyado flota 4 px sobre el suelo
+[regla pies] kaira/walk/frame 4: el pie B apoyado flota 4 px sobre el suelo
+[regla pies] kaira/getup/frame 1: el pie A apoyado flota 8 px sobre el suelo
+[regla pies] tolo/walk/frame 0: el pie A apoyado flota 5 px sobre el suelo
+[regla pies] tolo/walk/frame 1: el pie A apoyado flota 3 px sobre el suelo
+[regla pies] tolo/walk/frame 3: el pie B apoyado flota 8 px sobre el suelo
+[regla pies] tolo/walk/frame 4: el pie B apoyado flota 6 px sobre el suelo
+[regla pies] tolo/jump/frame 0: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] tolo/crouch/frame 1: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] tolo/punch/frame 1: el pie B apoyado flota 3 px sobre el suelo
+[regla pies] tolo/punch/frame 2: el pie B apoyado flota 3 px sobre el suelo
+[regla pies] tolo/punch/frame 3: el pie B apoyado flota 3 px sobre el suelo
+[regla pies] tolo/win/frame 1: el pie A apoyado flota 3 px sobre el suelo
+[regla pies] tolo/win/frame 2: el pie A apoyado flota 3 px sobre el suelo
+[regla pies] tolo/win/frame 3: el pie A apoyado flota 3 px sobre el suelo
+[regla pies] tolo/crouchBlock/frame 0: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] tolo/crouchBlock/frame 1: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] tolo/crouchPunch/frame 0: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] tolo/crouchPunch/frame 1: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] tolo/crouchPunch/frame 2: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] tolo/crouchKick/frame 1: el pie B apoyado flota 8 px sobre el suelo
+[regla pies] tolo/crouchKick/frame 2: el pie B apoyado flota 7 px sobre el suelo
+[regla pies] tolo/crouchKick/frame 3: el pie B apoyado flota 4 px sobre el suelo
+[regla pies] tolo/crouchKick/frame 4: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] tolo/special2/frame 0: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] tolo/special2/frame 1: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] tolo/special2/frame 2: el pie B apoyado flota 6 px sobre el suelo
+[regla pies] tolo/getup/frame 1: el pie A apoyado flota 9 px sobre el suelo
+[regla pies] tolo/getup/frame 2: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] ofira/idle/frame 0: el pie A apoyado flota 6 px sobre el suelo
+[regla pies] ofira/idle/frame 1: el pie A apoyado flota 6 px sobre el suelo
+[regla pies] ofira/idle/frame 2: el pie A apoyado flota 3 px sobre el suelo
+[regla pies] ofira/idle/frame 3: el pie A apoyado flota 6 px sobre el suelo
+[regla pies] ofira/idle/frame 4: el pie A apoyado flota 6 px sobre el suelo
+[regla pies] ofira/idle/frame 5: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] ofira/walk/frame 1: el pie A apoyado flota 3 px sobre el suelo
+[regla pies] ofira/walk/frame 4: el pie B apoyado flota 6 px sobre el suelo
+[regla pies] ofira/walk/frame 5: el pie B apoyado flota 3 px sobre el suelo
+[regla pies] ofira/walk/frame 6: el pie B apoyado flota 3 px sobre el suelo
+[regla pies] ofira/special/frame 0: el pie A apoyado flota 3 px sobre el suelo
+[regla pies] ofira/special/frame 1: el pie A apoyado flota 3 px sobre el suelo
+[regla pies] ofira/special/frame 2: el pie A apoyado flota 10 px sobre el suelo
+[regla pies] ofira/special/frame 2: el pie B apoyado flota 3 px sobre el suelo
+[regla pies] ofira/special/frame 3: el pie A apoyado flota 13 px sobre el suelo
+[regla pies] ofira/special/frame 3: el pie B apoyado flota 4 px sobre el suelo
+[regla pies] ofira/special/frame 4: el pie A apoyado flota 9 px sobre el suelo
+[regla pies] ofira/special/frame 5: el pie A apoyado flota 6 px sobre el suelo
+[regla pies] ofira/win/frame 0: el pie A apoyado flota 6 px sobre el suelo
+[regla pies] ofira/win/frame 2: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] ofira/win/frame 3: el pie A apoyado flota 6 px sobre el suelo
+[regla pies] ofira/win/frame 4: el pie A apoyado flota 5 px sobre el suelo
+[regla pies] ofira/highPunch/frame 3: el pie A apoyado flota 3 px sobre el suelo
+[regla pies] ofira/highPunch/frame 4: el pie A apoyado flota 3 px sobre el suelo
+[regla pies] ofira/special2/frame 0: el pie A apoyado flota 3 px sobre el suelo
+[regla pies] ofira/special2/frame 1: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] ofira/special2/frame 2: el pie A apoyado flota 5 px sobre el suelo
+[regla pies] ofira/special2/frame 4: el pie B apoyado flota 3 px sobre el suelo
+[regla pies] ofira/special2/frame 5: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] ofira/special2/frame 6: el pie A apoyado flota 4 px sobre el suelo
+[regla pies] ofira/special2/frame 7: el pie A apoyado flota 6 px sobre el suelo
+[regla pies] ofira/getup/frame 1: el pie A apoyado flota 9 px sobre el suelo
+[regla pies] tuerca/crouchKick/frame 0: el pie B apoyado flota 3 px sobre el suelo
+[regla pies] tuerca/crouchKick/frame 1: el pie B apoyado flota 3 px sobre el suelo
+[regla pies] tuerca/crouchKick/frame 3: el pie B apoyado flota 4 px sobre el suelo
+[regla pies] tuerca/getup/frame 1: el pie A apoyado flota 10 px sobre el suelo
+
+RESUMEN por personaje/animacion:
+kaira: walk, getup
+tolo: walk, jump, crouch, punch, win, crouchBlock, crouchPunch, crouchKick, special2, getup
+ofira: idle, walk, special, win, highPunch, special2, getup
+tuerca: crouchKick, getup

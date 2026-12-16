@@ -1,0 +1,29 @@
+REGRESION - 2026-12-16T03:19:00.050Z
+Node v24.20.0
+Vuelta: 001
+Archivo: evidencia/regresion/vuelta-001.txt
+============================================================
+✔ existen las carpetas clave (6.4367ms)
+✔ package.json es modulo y tiene los scripts (1.1052ms)
+✔ .gitignore excluye node_modules y no evidencia (0.9675ms)
+✔ PROGRESO.md tiene exactamente los 34 IDs esperados en orden (6.8654ms)
+✔ el texto de cada criterio coincide con SPEC.md (2.149ms)
+✔ GET / e /index.html devuelven el HTML con canvas (61.0039ms)
+✔ GET /src/main.js es text/javascript (4.6437ms)
+✔ HEAD no devuelve cuerpo (4.2736ms)
+✔ tipos MIME por extension (25.8016ms)
+✔ 404 para archivos inexistentes (7.2096ms)
+✔ intentos de salir de la raiz no devuelven contenido (10.9333ms)
+✔ .git, node_modules, server y dotfiles no se sirven (6.2674ms)
+✔ metodos distintos de GET/HEAD dan 405 (3.0628ms)
+✔ symlink hacia fuera de la raiz no se sirve (2.4836ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 421.9392
+============================================================
+RESUMEN: total=14 aprobadas=14 fallidas=0 RESULTADO=PASA
