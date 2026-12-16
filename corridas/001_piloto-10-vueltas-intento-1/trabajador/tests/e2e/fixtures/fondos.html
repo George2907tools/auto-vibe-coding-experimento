@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Prueba de fondos</title>
+<link rel="icon" href="data:,">
+<style>body{margin:0;background:#000}canvas{image-rendering:pixelated;width:960px;height:540px;display:block}</style>
+</head>
+<body>
+<canvas id="game" width="960" height="540"></canvas>
+<script type="module">
+// Pagina de prueba (solo tests/e2e): importa src/data/stages.js, carga las capas segun el manifest y dibuja
+// los 4 escenarios (camara 240) en una rejilla 2x2.
+import { ESCENARIOS, VISTA } from '/src/data/stages.js';
+
+const ctx = document.getElementById('game').getContext('2d', { willReadFrequently: true });
+ctx.imageSmoothingEnabled = false;
+const imagen = (src) => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => rej(new Error('no cargo ' + src)); i.src = src; });
+const manifest = await (await fetch('/assets/manifest.json')).json();
+const fondos = {};
+for (const [n, e] of ESCENARIOS.entries()) {
+  const vista = document.createElement('canvas');
+  vista.width = VISTA.ancho; vista.height = VISTA.alto;
+  const v = vista.getContext('2d', { willReadFrequently: true });
+  const capas = [];
+  for (const c of manifest.stages[e.id].layers) {
+    const img = await imagen('/assets/' + c.file);
+    capas.push([c.id, img.naturalWidth, img.naturalHeight]);
+    v.drawImage(img, -Math.round(240 * c.parallax), 0);
+  }
+  const d = v.getImageData(0, 0, VISTA.ancho, VISTA.alto).data;
+  let noOpacos = 0;
+  for (let k = 3; k < d.length; k += 4) if (d[k] !== 255) noOpacos++;
+  const muestra = [...d.subarray((260 * VISTA.ancho + 100) * 4, (260 * VISTA.ancho + 100) * 4 + 4)];
+  fondos[e.id] = { capas, noOpacos, muestra };
+  ctx.drawImage(vista, (n % 2) * VISTA.ancho, Math.floor(n / 2) * VISTA.alto);
+}
+window.__FONDOS__ = { listo: true, fondos };
+</script>
+</body>
+</html>

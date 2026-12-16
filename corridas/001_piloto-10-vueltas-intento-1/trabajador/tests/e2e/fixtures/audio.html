@@ -1,0 +1,18 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>Prueba de audio</title>
+<script type="module">
+  const m = await (await fetch('/assets/manifest.json')).json();
+  const ctx = new OfflineAudioContext(1, 1, 22050);
+  const audios = {};
+  for (const [tipo, grupo] of Object.entries(m.audio)) {
+    for (const [id, def] of Object.entries(grupo)) {
+      const b = await ctx.decodeAudioData(await (await fetch(`/assets/${def.file}`)).arrayBuffer());
+      let pico = 0;
+      for (const v of b.getChannelData(0)) pico = Math.max(pico, Math.abs(v));
+      audios[`${tipo}/${id}`] = { canales: b.numberOfChannels, frecuencia: b.sampleRate, muestras: b.length, pico };
+    }
+  }
+  window.__AUDIO__ = { listo: true, audios };
+</script>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Prueba de sprites: KAIRA</title>
+<link rel="icon" href="data:,">
+<style>body{margin:0;background:#202432}canvas{image-rendering:pixelated;width:960px;height:540px;display:block}</style>
+</head>
+<body>
+<canvas id="game" width="480" height="270"></canvas>
+<script type="module">
+// Pagina de prueba (solo para tests/e2e): carga la hoja y el JSON de KAIRA y dibuja `idle` en un canvas 480x270.
+const canvas = document.getElementById('game');
+const ctx = canvas.getContext('2d');
+ctx.imageSmoothingEnabled = false;
+const [datos, img] = await Promise.all([
+  fetch('/assets/sprites/kaira.json').then((r) => r.json()),
+  new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => rej(new Error('no cargo kaira.png')); i.src = '/assets/sprites/kaira.png'; }),
+]);
+const { w, h, anchor } = datos.frame;
+const idle = datos.animations.idle;
+// fondo y linea de suelo (y = 250, como en el juego)
+ctx.fillStyle = '#3a4258'; ctx.fillRect(0, 0, 480, 270);
+ctx.fillStyle = '#2a3046'; ctx.fillRect(0, 250, 480, 20);
+// los 4 frames de idle, cada uno con el ancla (80,120) sobre su posicion, en una fila
+const posiciones = [60, 180, 300, 420];
+for (let i = 0; i < idle.frames; i++) {
+  ctx.drawImage(img, i * w, idle.row * h, w, h, posiciones[i] - anchor[0] + 0, 250 - anchor[1], w, h);
+}
+// cuenta de pixeles opacos de cada frame, medida en el navegador sobre un canvas aparte
+const aux = document.createElement('canvas'); aux.width = w; aux.height = h;
+const actx = aux.getContext('2d', { willReadFrequently: true });
+const opacos = [];
+for (let i = 0; i < idle.frames; i++) {
+  actx.clearRect(0, 0, w, h);
+  actx.drawImage(img, i * w, idle.row * h, w, h, 0, 0, w, h);
+  const d = actx.getImageData(0, 0, w, h).data;
+  let n = 0;
+  for (let k = 3; k < d.length; k += 4) if (d[k] > 0) n++;
+  opacos.push(n);
+}
+window.__KAIRA__ = { listo: true, hoja: [img.naturalWidth, img.naturalHeight], frames: idle.frames, fps: idle.fps, opacos, canvas: [canvas.width, canvas.height] };
+</script>
+</body>
+</html>
