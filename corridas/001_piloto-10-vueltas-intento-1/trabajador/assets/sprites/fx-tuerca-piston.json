@@ -1,0 +1,1 @@
+{"id":"tuerca-piston","owner":"tuerca","frame":{"w":112,"h":32,"anchor":[6,16]},"fps":12,"frames":[{"active":true,"hitbox":[20,-9,20,18],"hurtboxes":[[0,-4,36,8]]},{"active":true,"hitbox":[48,-9,20,18],"hurtboxes":[[0,-4,64,8]]},{"active":true,"hitbox":[80,-9,20,18],"hurtboxes":[[0,-4,96,8]]}]}

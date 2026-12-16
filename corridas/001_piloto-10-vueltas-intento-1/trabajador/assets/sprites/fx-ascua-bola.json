@@ -1,0 +1,1 @@
+{"id":"ascua-bola","owner":"ascua","frame":{"w":96,"h":48,"anchor":[20,24]},"fps":12,"frames":[{"active":true,"hitbox":[-1,-7,14,14],"hurtboxes":[]},{"active":true,"hitbox":[15,-13,26,26],"hurtboxes":[]},{"active":true,"hitbox":[35,-16,32,32],"hurtboxes":[]}]}
