@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RUDOS: Pixel Arena</title>
+  <link rel="icon" href="data:,">
+  <style>
+    html, body { margin: 0; height: 100%; background: #000; }
+    body { display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    /* El tamaño en pantalla lo calcula src/main.js conservando 16:9. */
+    canvas { display: block; flex: none; image-rendering: pixelated; }
+  </style>
+</head>
+<body>
+  <canvas id="juego" width="640" height="360"></canvas>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

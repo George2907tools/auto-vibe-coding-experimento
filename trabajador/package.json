@@ -1,0 +1,10 @@
+{
+  "name": "rudos-pixel-arena",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "servidor": "node tools/servidor.js",
+    "regresion": "node tools/regresion.js"
+  }
+}
